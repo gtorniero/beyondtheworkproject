@@ -2951,6 +2951,40 @@
    "permalink": "https://www.instagram.com/p/DgSl2uxDCyY/",
    "container_id": "17929829790281754",
    "publicado_em": "2026-11-28T12:36:35-03:00"
+  },
+  {
+   "marca": "quiddo",
+   "peca": "Q-R16",
+   "versao": "S03-Q-R16-v1",
+   "pack": "S03",
+   "formato": "reel",
+   "plataforma": "instagram",
+   "agendado": "2026-11-28T19:45:00-03:00",
+   "blobs": [
+    "7cff6cc324d91eae9077f0e05bcf8fcea7085ed5"
+   ],
+   "status": "publicado",
+   "media_id": "17890583640689067",
+   "permalink": "https://www.instagram.com/reel/DgTXgFvuu9p/",
+   "container_id": "18133426447855686",
+   "publicado_em": "2026-11-28T19:50:52-03:00"
+  },
+  {
+   "marca": "sportdna",
+   "peca": "D-R18",
+   "versao": "S03-D-R18-v1",
+   "pack": "S03",
+   "formato": "reel",
+   "plataforma": "instagram",
+   "agendado": "2026-11-28T19:45:00-03:00",
+   "blobs": [
+    "d8d6be412a66d3c2557d6c4a1c635b7a8e0ec036"
+   ],
+   "status": "publicado",
+   "media_id": "18068490605542133",
+   "permalink": "https://www.instagram.com/reel/DgTXlU2tna1/",
+   "container_id": "17929881927281754",
+   "publicado_em": "2026-11-28T19:51:34-03:00"
   }
  ]
 }
