@@ -2985,6 +2985,108 @@
    "permalink": "https://www.instagram.com/reel/DgTXlU2tna1/",
    "container_id": "17929881927281754",
    "publicado_em": "2026-11-28T19:51:34-03:00"
+  },
+  {
+   "marca": "quiddo",
+   "peca": "Q-S19.1",
+   "versao": "SEQ-Q-S19.1-v1",
+   "pack": "STORIES-SEQ",
+   "formato": "story",
+   "plataforma": "instagram",
+   "agendado": "2026-11-29T12:00:00-03:00",
+   "blobs": [
+    "9fc4ae82bb3623175d2c0fcae39fe1466bc15d59"
+   ],
+   "status": "publicado",
+   "media_id": "17992066872089307",
+   "permalink": "https://www.instagram.com/stories/quiddo.app/4041163769203506672",
+   "container_id": "18133510006855686",
+   "publicado_em": "2026-11-29T11:58:11-03:00"
+  },
+  {
+   "marca": "quiddo",
+   "peca": "Q-S19.2",
+   "versao": "SEQ-Q-S19.2-v1",
+   "pack": "STORIES-SEQ",
+   "formato": "story",
+   "plataforma": "instagram",
+   "agendado": "2026-11-29T12:00:00-03:00",
+   "blobs": [
+    "831445d8aa8c9e4dfc268959833c7ecbe56750cc"
+   ],
+   "status": "publicado",
+   "media_id": "17932147107182909",
+   "permalink": "https://www.instagram.com/stories/quiddo.app/4041163841253265044",
+   "container_id": "18133510030855686",
+   "publicado_em": "2026-11-29T11:58:18-03:00"
+  },
+  {
+   "marca": "quiddo",
+   "peca": "Q-S19.3",
+   "versao": "SEQ-Q-S19.3-v1",
+   "pack": "STORIES-SEQ",
+   "formato": "story",
+   "plataforma": "instagram",
+   "agendado": "2026-11-29T12:00:00-03:00",
+   "blobs": [
+    "1491382e15fbea06dc21feb39fdc863b6b11260a"
+   ],
+   "status": "publicado",
+   "media_id": "17894981592458040",
+   "permalink": "https://www.instagram.com/stories/quiddo.app/4041163904830767943",
+   "container_id": "18133510063855686",
+   "publicado_em": "2026-11-29T11:58:26-03:00"
+  },
+  {
+   "marca": "sportdna",
+   "peca": "D-S19",
+   "versao": "S03-D-S19-v2",
+   "pack": "S03",
+   "formato": "story",
+   "plataforma": "instagram",
+   "agendado": "2026-11-29T12:00:00-03:00",
+   "blobs": [
+    "2cb4863871388942ee93071d0b2c1789182272af"
+   ],
+   "status": "publicado",
+   "media_id": "17962038063325562",
+   "permalink": "https://www.instagram.com/stories/sportdna.app/4041163975773282466",
+   "container_id": "17930003442281754",
+   "publicado_em": "2026-11-29T11:58:34-03:00"
+  },
+  {
+   "marca": "sportdna",
+   "peca": "D-S19.2",
+   "versao": "SEQ-D-S19.2-v1",
+   "pack": "STORIES-SEQ",
+   "formato": "story",
+   "plataforma": "instagram",
+   "agendado": "2026-11-29T12:00:00-03:00",
+   "blobs": [
+    "1379ca402f7841378531e2d8ec10555f51e2e7a3"
+   ],
+   "status": "publicado",
+   "media_id": "18007711268801660",
+   "permalink": "https://www.instagram.com/stories/sportdna.app/4041164037077391958",
+   "container_id": "17930003475281754",
+   "publicado_em": "2026-11-29T11:58:41-03:00"
+  },
+  {
+   "marca": "sportdna",
+   "peca": "D-S19.3",
+   "versao": "SEQ-D-S19.3-v1",
+   "pack": "STORIES-SEQ",
+   "formato": "story",
+   "plataforma": "instagram",
+   "agendado": "2026-11-29T12:00:00-03:00",
+   "blobs": [
+    "f2bbbf8f24804e0a5502210f15d579a864b4ed33"
+   ],
+   "status": "publicado",
+   "media_id": "18022958630950837",
+   "permalink": "https://www.instagram.com/stories/sportdna.app/4041164095647726033",
+   "container_id": "17930003532281754",
+   "publicado_em": "2026-11-29T11:58:49-03:00"
   }
  ]
 }
