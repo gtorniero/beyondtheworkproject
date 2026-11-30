@@ -690,6 +690,7 @@ def le_series() -> tuple[dict, int]:
     for nome, g in (d.get("grupos") or {}).items():
         for peca in g.get("pecas", []):
             mapa[(g.get("marca"), peca.upper())] = nome
+    mapa["__prefixos__"] = d.get("prefixos") or {}
     return mapa, int(d.get("janela_dias", 30))
 
 
@@ -700,6 +701,8 @@ def trava_series(itens: list[dict], reg) -> None:
 
     def grupo(marca, peca, it=None):
         g = (it or {}).get("serie") or mapa.get((marca, (peca or "").upper()))
+        if not g:  # série conhecida por prefixo (30/11: o D-RX8 escapou por não estar listado)
+            g = next((n for pre, n in mapa.get("__prefixos__", {}).items() if (peca or "").upper().startswith(pre)), None)
         return f"{marca}:{g}" if g else None
 
     saiu: dict[str, list[tuple[dt.date, str]]] = {}
