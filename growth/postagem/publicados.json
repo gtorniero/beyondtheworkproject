@@ -3400,6 +3400,40 @@
    "permalink": "https://www.instagram.com/stories/sportdna.app/4042613809177312609",
    "container_id": "17930391042281754",
    "publicado_em": "2026-12-01T11:59:08-03:00"
+  },
+  {
+   "marca": "retrozap",
+   "peca": "R-R12",
+   "versao": "S04-R-R12-v3",
+   "pack": "S04",
+   "formato": "reel",
+   "plataforma": "instagram",
+   "agendado": "2026-12-01T19:45:00-03:00",
+   "blobs": [
+    "6b822d4b64fd7dee79368e1d1e433ab2ba982127"
+   ],
+   "status": "publicado",
+   "media_id": "17974018151961993",
+   "permalink": "https://www.instagram.com/reel/DgbF7NKx3vF/",
+   "container_id": "17909111736396278",
+   "publicado_em": "2026-12-01T19:51:33-03:00"
+  },
+  {
+   "marca": "sportdna",
+   "peca": "D-R12",
+   "versao": "S04-D-R12-v3",
+   "pack": "S04",
+   "formato": "reel",
+   "plataforma": "instagram",
+   "agendado": "2026-12-01T19:45:00-03:00",
+   "blobs": [
+    "6feff523055cdcdf2820c264dfa75809cab487f1"
+   ],
+   "status": "publicado",
+   "media_id": "18175038166462345",
+   "permalink": "https://www.instagram.com/reel/DgbGIRbhrYp/",
+   "container_id": "17930448510281754",
+   "publicado_em": "2026-12-01T19:52:55-03:00"
   }
  ]
 }
