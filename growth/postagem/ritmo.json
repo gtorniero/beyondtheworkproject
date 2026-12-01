@@ -1,0 +1,6 @@
+{
+ "como_funciona": "Ritmo reduzido por marca até a data 'ate'. 1/12: o @retrozap.app foi bloqueado pela Meta por parecer página de IA. Por duas semanas sai no máximo 1 quadro de story por dia (o 1º da sequência), nada com voz de IA (rotulo_ia) e no máximo 1 post de feed por dia (reel ou carrossel).",
+ "marcas": {
+  "retrozap": {"ate": "2026-12-15", "stories_por_dia": 1, "sem_voz_ia": true, "feed_por_dia": 1}
+ }
+}

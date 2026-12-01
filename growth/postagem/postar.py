@@ -44,6 +44,7 @@ TRAVA = AQUI / ".postar.lock"
 SEM_FACEBOOK = Path(__file__).with_name("sem_facebook.json")
 SEGURAR = AQUI / "segurar.json"
 SERIES = AQUI / "series.json"
+RITMO = AQUI / "ritmo.json"
 GRAPH = "https://graph.facebook.com/v23.0"
 DONO_REPO = "gtorniero/beyondtheworkproject"
 RAW = f"https://raw.githubusercontent.com/{DONO_REPO}/"
@@ -727,6 +728,32 @@ def trava_series(itens: list[dict], reg) -> None:
             continue
         if not i["problemas"] and i["data"] >= agora().date():
             saiu.setdefault(g, []).append((i["data"], i["peca"]))
+
+
+def trava_ritmo(itens: list[dict]) -> None:
+    """Ritmo reduzido por marca (ritmo.json). 1/12: Retrozap bloqueado por parecer página de IA."""
+    if not RITMO.exists():
+        return
+    regras = (json.loads(RITMO.read_text(encoding="utf-8")).get("marcas") or {})
+    for marca, r in regras.items():
+        ate = dt.date.fromisoformat(r["ate"])
+        dias: dict[tuple, int] = {}
+        for i in sorted((i for i in itens if i["marca"] == marca and i.get("data") and i["data"] <= ate),
+                        key=lambda i: (i["data"], i.get("quadro", 0), i["peca"])):
+            if r.get("sem_voz_ia") and i.get("rotulo_ia"):
+                i["problemas"].append(f"ritmo.json: sem voz de IA no {marca} até {ate:%d/%m} (bloqueio da Meta em 01/12)")
+                continue
+            if i["problemas"] or not i.get("aprovado") or i.get("reserva"):
+                continue
+            tipo = "story" if i["formato"] == "story" else "feed"
+            lim = r.get("stories_por_dia" if tipo == "story" else "feed_por_dia")
+            if lim is None:
+                continue
+            n = dias.get((i["data"], tipo), 0)
+            if n >= lim:
+                i["problemas"].append(f"ritmo.json: no máximo {lim} {tipo} por dia no {marca} até {ate:%d/%m}")
+            else:
+                dias[(i["data"], tipo)] = n + 1
 
 
 def trava_duplicados(itens: list[dict], reg) -> None:
@@ -1494,6 +1521,7 @@ def main() -> int:
         if i.get("cede_para_sequencia") and (i["marca"], f"{i['peca']}.1") in aprovados_seq:
             i["problemas"].append("substituído pela sequência aprovada do mesmo dia (STORIES-SEQ)")
     trava_series(itens, Registro())  # mesma série/fundo (series.json)
+    trava_ritmo(itens)  # ritmo reduzido por marca (ritmo.json)
     trava_duplicados(itens, Registro())  # lê o publicados.json (só leitura)
 
     if a.cobertura:
