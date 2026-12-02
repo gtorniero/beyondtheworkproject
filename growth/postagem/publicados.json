@@ -3553,6 +3553,75 @@
    "permalink": "https://www.instagram.com/stories/sportdna.app/4043338265654134894",
    "container_id": "17930567025281754",
    "publicado_em": "2026-12-02T11:58:29-03:00"
+  },
+  {
+   "marca": "retrozap",
+   "peca": "R-C10",
+   "versao": "S04-R-C10-v3",
+   "pack": "S04",
+   "formato": "carrossel",
+   "plataforma": "instagram",
+   "agendado": "2026-12-02T12:30:00-03:00",
+   "blobs": [
+    "6f939e5db485021457f0770578ffd22dccf96b9a",
+    "a3d5e7c27abc54930f9f2926534111a8453bfa64",
+    "b9a6ef9a99eb4f52a5e9e80c35e1aae6688de22e",
+    "240d87a3f0ca4d9da96e554ed2b93cd31022dcb7",
+    "e4dd14f3ee5e22f7c1aa2c22ed9f8c0353e9a3ac",
+    "522b6f457e2b6cf676a540d0619ac70ed166f2f0",
+    "bf408a9655d67e7f55de31fb115635c782dd9006"
+   ],
+   "status": "publicado",
+   "media_id": "18128277496992788",
+   "permalink": "https://www.instagram.com/p/Dgc5E3Tjl7w/",
+   "container_id": "17909313729396278",
+   "publicado_em": "2026-12-02T12:36:54-03:00"
+  },
+  {
+   "marca": "quiddo",
+   "peca": "QE-C3",
+   "versao": "QE-C3-v3",
+   "pack": "QUIDDO-EDUCACAO",
+   "formato": "carrossel",
+   "plataforma": "instagram",
+   "agendado": "2026-12-02T12:30:00-03:00",
+   "blobs": [
+    "0622853510f79fa3ce482a3ab70ec7c5e76204c3",
+    "9b9108ae23a5607c2136318d098c9a89a57defca",
+    "e5ce39d1c001563448785fd931ca9dc21acae773",
+    "ef53e266cfc0c752b229c7ea1f598ae00c40fe64",
+    "df873964048eaef358bfcb2e2d561540f7601780",
+    "271e309a2ab37da1631c170ef22cc4f148f12af9",
+    "7e597e2af70be1ff794843803e381aa7c62be13a",
+    "ebbe8a6497ed5d7a19d9c507c01c37c82b263e2b"
+   ],
+   "status": "publicado",
+   "media_id": "18113276687344920",
+   "permalink": "https://www.instagram.com/p/Dgc5J9Rjpze/",
+   "container_id": "18133813900855686",
+   "publicado_em": "2026-12-02T12:37:37-03:00"
+  },
+  {
+   "marca": "sportdna",
+   "peca": "D-C10",
+   "versao": "S04-D-C10-v2",
+   "pack": "S04",
+   "formato": "carrossel",
+   "plataforma": "instagram",
+   "agendado": "2026-12-02T12:30:00-03:00",
+   "blobs": [
+    "fa25cb11fc517618ff76230aa81cab6dd4badd8c",
+    "e9a2c2ffa88f95d1d3ecdf609c57b335bad57940",
+    "78014b930fdd7edca0285732e9272b0ee741be0a",
+    "cda35145a670eff7b14cd5b4b309b578acfb22c0",
+    "4ee81249dd279736d4f0af17bb88ea7360626d0b",
+    "6696776fa4d484a751f85320625073d013ddc4c2"
+   ],
+   "status": "publicado",
+   "media_id": "18110316164571456",
+   "permalink": "https://www.instagram.com/p/Dgc5NrejVhX/",
+   "container_id": "17930575410281754",
+   "publicado_em": "2026-12-02T12:38:09-03:00"
   }
  ]
 }
