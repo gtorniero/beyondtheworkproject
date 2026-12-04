@@ -3792,6 +3792,125 @@
    "permalink": "https://www.instagram.com/reel/DggPlq2gC4Z/",
    "container_id": "17930805840281754",
    "publicado_em": "2026-12-03T19:51:54-03:00"
+  },
+  {
+   "marca": "retrozap",
+   "peca": "R-S26",
+   "versao": "X-R-S26-v1",
+   "pack": "S03",
+   "formato": "story",
+   "plataforma": "instagram",
+   "agendado": "2026-12-04T12:00:00-03:00",
+   "blobs": [
+    "ecce226bbb25cc3a9752d1222ff6c6899fdeab6f"
+   ],
+   "status": "publicado",
+   "media_id": "18097551167181536",
+   "permalink": "https://www.instagram.com/stories/retrozap.app/4044787932401070299",
+   "container_id": "17909895180396278",
+   "publicado_em": "2026-12-04T11:58:43-03:00"
+  },
+  {
+   "marca": "quiddo",
+   "peca": "Q-S24.1",
+   "versao": "SEQ-Q-S24.1-v1",
+   "pack": "STORIES-SEQ",
+   "formato": "story",
+   "plataforma": "instagram",
+   "agendado": "2026-12-04T12:00:00-03:00",
+   "blobs": [
+    "b6b5a3a4cde74465d6f4a9ffd0e7327da3bfcb90"
+   ],
+   "status": "publicado",
+   "media_id": "18084266780381230",
+   "permalink": "https://www.instagram.com/stories/quiddo.app/4044787998159492185",
+   "container_id": "18134000383855686",
+   "publicado_em": "2026-12-04T11:58:52-03:00"
+  },
+  {
+   "marca": "quiddo",
+   "peca": "Q-S24.2",
+   "versao": "SEQ-Q-S24.2-v1",
+   "pack": "STORIES-SEQ",
+   "formato": "story",
+   "plataforma": "instagram",
+   "agendado": "2026-12-04T12:00:00-03:00",
+   "blobs": [
+    "88c9750f9af9533e6898731904d4bc68639614d1"
+   ],
+   "status": "publicado",
+   "media_id": "18086940704403079",
+   "permalink": "https://www.instagram.com/stories/quiddo.app/4044788073908565749",
+   "container_id": "18134000449855686",
+   "publicado_em": "2026-12-04T11:59:01-03:00"
+  },
+  {
+   "marca": "quiddo",
+   "peca": "Q-S24.3",
+   "versao": "SEQ-Q-S24.3-v1",
+   "pack": "STORIES-SEQ",
+   "formato": "story",
+   "plataforma": "instagram",
+   "agendado": "2026-12-04T12:00:00-03:00",
+   "blobs": [
+    "d9bc1d64c6410bb3a48d6225729072b28b995e2b"
+   ],
+   "status": "publicado",
+   "media_id": "18116217698231743",
+   "permalink": "https://www.instagram.com/stories/quiddo.app/4044788143492098261",
+   "container_id": "18134000488855686",
+   "publicado_em": "2026-12-04T11:59:08-03:00"
+  },
+  {
+   "marca": "sportdna",
+   "peca": "D-S26",
+   "versao": "X-D-S26-v2",
+   "pack": "S03",
+   "formato": "story",
+   "plataforma": "instagram",
+   "agendado": "2026-12-04T12:00:00-03:00",
+   "blobs": [
+    "ca36f51a6f4a0c41f4fb6c8575c20cd3ab4db26f"
+   ],
+   "status": "publicado",
+   "media_id": "17920781478495027",
+   "permalink": "https://www.instagram.com/stories/sportdna.app/4044788203328886064",
+   "container_id": "17930913894281754",
+   "publicado_em": "2026-12-04T11:59:15-03:00"
+  },
+  {
+   "marca": "sportdna",
+   "peca": "D-S26.2",
+   "versao": "SEQ-D-S26.2-v1",
+   "pack": "STORIES-SEQ",
+   "formato": "story",
+   "plataforma": "instagram",
+   "agendado": "2026-12-04T12:00:00-03:00",
+   "blobs": [
+    "0f7fbfe1c6e380045f9089f0fe90c1551d7568d6"
+   ],
+   "status": "publicado",
+   "media_id": "18135442615751982",
+   "permalink": "https://www.instagram.com/stories/sportdna.app/4044788261704356216",
+   "container_id": "17930913930281754",
+   "publicado_em": "2026-12-04T11:59:24-03:00"
+  },
+  {
+   "marca": "sportdna",
+   "peca": "D-S26.3",
+   "versao": "SEQ-D-S26.3-v1",
+   "pack": "STORIES-SEQ",
+   "formato": "story",
+   "plataforma": "instagram",
+   "agendado": "2026-12-04T12:00:00-03:00",
+   "blobs": [
+    "f2bbbf8f24804e0a5502210f15d579a864b4ed33"
+   ],
+   "status": "publicado",
+   "media_id": "17958269517295323",
+   "permalink": "https://www.instagram.com/stories/sportdna.app/4044788334492128226",
+   "container_id": "17930913984281754",
+   "publicado_em": "2026-12-04T11:59:32-03:00"
   }
  ]
 }
