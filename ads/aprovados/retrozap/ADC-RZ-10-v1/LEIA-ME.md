@@ -1,5 +1,7 @@
 # ADC-RZ-10 · Quem paga o jantar? (recibo real explicado)
 
+> **NÃO USAR (04/12/2026).** Selo de preço do casal no cartão final e narração com voz de IA. A retrospectiva do casal agora é grátis. Substituta: ADC-RZ-10-v3 (em aprovação na Mesa), com selo "casal · grátis", sem voz e música Mixkit. Até a aprovação, não subir nenhuma versão.
+
 Versão aprovada: ADC-RZ-10-v1 · Retrozap · lote vídeo real (14/11)
 
 - **Objetivo:** Tráfego qualificado para o início do produto (teste do conceito viral).

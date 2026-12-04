@@ -1,5 +1,7 @@
 # ADC-RZ-18-SP · Retrospectiva de casal do seu zap · SEM preço
 
+> **SEGURAR (04/12/2026).** Sem preço, mas o rodapé da arte diz "Pagamento único · Pix ou cartão" e a copy também; a retrospectiva do casal agora é grátis. O texto da arte promete "o vídeo de vocês e grupos ilimitados". Nova versão: ADC-RZ-18-SP-v3 (em aprovação na Mesa), só o rodapé trocado por "A retrospectiva do casal é grátis.". Esta aprovação continua registrada; não subir até o Gui decidir.
+
 Versão: ADC-RZ-18-SP-v1 · Retrozap · aprovado na Mesa (rodada 16, 18/11/2026)
 
 > 18/11: a v2 (CTA maior, pedido do Gui) está em aprovação na Mesa: `ads/em-aprovacao/retrozap/ADC-RZ-18-SP-v2/`. Até ela ser aprovada, esta v1 continua valendo.

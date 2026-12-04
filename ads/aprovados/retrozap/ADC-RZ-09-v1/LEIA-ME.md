@@ -1,5 +1,7 @@
 # ADC-RZ-09 · Casal: quantas mensagens vocês trocaram em 2026?
 
+> **ATUALIZADO NO GERENCIADOR (04/12/2026, Codex).** O texto principal foi trocado para "retrospectiva do casal grátis até o resultado" e o título para "Retrospectiva do casal grátis". O vídeo saiu da copy como benefício incluído. URL/UTM e artes preservadas. A copy abaixo é a original, só para histórico.
+
 Versão aprovada: ADC-RZ-09-v1 · Retrozap
 
 - **Objetivo:** Tráfego para o site, para fazer a retrospectiva de casal.

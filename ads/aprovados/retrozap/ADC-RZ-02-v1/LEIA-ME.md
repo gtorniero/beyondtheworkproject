@@ -1,5 +1,7 @@
 # ADC-RZ-02 · Hero Retrozap: Retrospectiva 2026 do seu grupo no WhatsApp
 
+> **ATENÇÃO (04/12/2026).** A copy diz "casal: R$ 8,99". A retrospectiva do casal agora é grátis e não vai preço em copy nova. Não subir com esta copy; texto novo depende do Gui.
+
 Versão aprovada: ADC-RZ-02-v1 · Retrozap
 
 - **Objetivo:** Tráfego para o site, para começar a retrospectiva grátis do 1º grupo.

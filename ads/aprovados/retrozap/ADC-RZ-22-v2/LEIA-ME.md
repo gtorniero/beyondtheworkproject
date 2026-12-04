@@ -1,5 +1,7 @@
 # ADC-RZ-22 · Casal · Vocês contra os casais do Brasil (ranking) · COM preço (preço depois)
 
+> **NÃO USAR (04/12/2026).** Preço do casal na arte (R$ 13,99, pagamento único). A retrospectiva do casal agora é grátis. Substituta: ADC-RZ-22-SP-v2 (em aprovação na Mesa), mesmo look e formatos, sem preço.
+
 Versão: ADC-RZ-22-v2 · Retrozap · aprovado na Mesa (rodada 16, 18/11/2026)
 
 - **Objetivo:** Vender a retrospectiva de casal (R$ 13,99 até 30/11).

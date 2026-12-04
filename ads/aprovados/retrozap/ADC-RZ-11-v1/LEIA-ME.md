@@ -1,5 +1,7 @@
 # ADC-RZ-11 · Quantas mensagens vocês trocaram em 2026?
 
+> **NÃO USAR (04/12/2026).** Selo "casal · R$ 8,99" no cartão final; a retrospectiva do casal agora é grátis. Não usar como substituta da v2 desativada.
+
 Versão aprovada: ADC-RZ-11-v1 · Retrozap · lote vídeo real (14/11)
 
 - **Objetivo:** Tráfego qualificado para o início do produto (teste do conceito viral).

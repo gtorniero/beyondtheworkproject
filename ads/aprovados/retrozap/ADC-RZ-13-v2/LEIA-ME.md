@@ -1,5 +1,7 @@
 # ADC-RZ-13 · Tier list do grupo: quem é o S?
 
+> **NÃO USAR (04/12/2026).** Confirmado desativado no Gerenciador (conferência do Codex em 04/12).
+
 Versão aprovada: ADC-RZ-13-v2 · Retrozap · lote vídeo real (14/11)
 
 - **Objetivo:** Tráfego qualificado para o início do produto (teste do conceito viral).

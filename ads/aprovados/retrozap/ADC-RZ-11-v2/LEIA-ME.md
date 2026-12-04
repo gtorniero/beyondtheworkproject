@@ -1,5 +1,7 @@
 # ADC-RZ-11 · Quantas mensagens vocês trocaram em 2026?
 
+> **NÃO USAR (04/12/2026).** Desativado pelo Codex no Gerenciador em 04/12 (ad120252069039370642): o selo dizia "casal · R$ 13,99" e a retrospectiva do casal agora é grátis. Não substituir pela v1 (R$ 8,99).
+
 Versão aprovada: ADC-RZ-11-v2 · Retrozap · preço de novembro (R$ 13,99)
 
 - **Objetivo:** Tráfego qualificado para o início do produto (teste do conceito viral).

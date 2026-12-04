@@ -1,5 +1,7 @@
 # ADC-RZ-34 · Lançamento · conceito 2: R$ 8,99 até 31/12, o grupo inteiro
 
+> **NÃO USAR (04/12/2026).** Tem preço (R$ 8,99 / R$ 13,99) e a aquisição agora é grátis. Substituta: ADC-RZ-34-v2 (na Mesa).
+
 Versão: ADC-RZ-34-v1 · aguardando aprovação na Mesa · brief do Growth (04/12)
 
 - **CTA:** Na arte: "Teste agora". Botão do anúncio: Saiba mais.

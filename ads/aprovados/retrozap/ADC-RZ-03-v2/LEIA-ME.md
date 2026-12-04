@@ -1,5 +1,7 @@
 # ADC-RZ-03 · Casais: a retrospectiva de vocês dois
 
+> **ATUALIZADO NO GERENCIADOR (04/12/2026, Codex).** O texto principal foi trocado para "retrospectiva do casal grátis até o resultado" e o título para "Retrospectiva do casal grátis". URL/UTM e artes preservadas. A copy abaixo é a aprovada original, só para histórico. Objetivo agora: aquisição grátis (não "produto pago").
+
 Versão aprovada: ADC-RZ-03-v2 · Retrozap
 
 - **Objetivo:** Tráfego para a retrospectiva de casal (produto pago).
