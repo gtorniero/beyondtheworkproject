@@ -1,6 +1,6 @@
 # Retrozap · vídeos de 15 s para enviar no WhatsApp (lançamento 09/12)
 
-Pedido do Gui (04/12). Aguardam aprovação na Mesa. Nada foi publicado nem enviado.
+Pedido do Gui (04/12). WA-GRUPO e WA-CASAL estão na v2, no look do vídeo do próprio app (abertura com figurinhas oficiais, CTA já no início, palpite interativo "Quem você acha que levou?"). Aguardam aprovação na Mesa. Nada foi publicado nem enviado.
 
 | Arquivo | O que é | Primeiro grupo grátis? |
 |---|---|---|
