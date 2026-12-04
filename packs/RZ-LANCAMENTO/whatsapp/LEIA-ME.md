@@ -1,27 +1,26 @@
 # Retrozap · vídeos de 15 s para enviar no WhatsApp (lançamento 09/12)
 
-Pedido do Gui (04/12). WA-GRUPO e WA-CASAL estão na v2, no look do vídeo do próprio app (abertura com figurinhas oficiais, CTA já no início, palpite interativo "Quem você acha que levou?"). Aguardam aprovação na Mesa. Nada foi publicado nem enviado.
+Pedido do Gui (04/12). v2: mesmo roteiro da v1, no look & feel do vídeo do próprio app. Textos alinhados à aquisição centrada em GRÁTIS (atualização do Gui, 04/12). Aguardam aprovação na Mesa; nada foi publicado nem enviado.
 
-| Arquivo | O que é | Primeiro grupo grátis? |
+| Arquivo | O que é | Fechamento |
 |---|---|---|
-| `WA-GRUPO-master-1080x1920.mp4` / `WA-GRUPO-whatsapp.mp4` | A RETROSPECTIVA do seu grupo: letreiro animado, cards reais (resumo, troféus, ranking, procura-se, rádio), reação em emoji, "Faça a sua." | Sim |
-| `WA-CASAL-master-1080x1920.mp4` / `WA-CASAL-whatsapp.mp4` | A RETROSPECTIVA de vocês dois: tema casal oficial (creme, rosa, cereja, vinho), recibo do amor, placar, um contra o outro, boletim, mapa astral | Não (casal é pago; não citar grátis) |
-| `WA-ANO-master-1080x1920.mp4` / `WA-ANO-whatsapp.mp4` | Seu ano ficou nas conversas → Sua RETROSPECTIVA do WhatsApp: grupo e casal alternados | Sim |
+| `WA-GRUPO-master-1080x1920.mp4` / `WA-GRUPO-whatsapp.mp4` | A RETROSPECTIVA do seu grupo: resumo, troféus, ranking contra o Brasil, Procura-se (com reação), as mais faladas | "Faça sua retrospectiva grátis. Comece grátis. retrozap.com.br · O primeiro grupo é grátis." |
+| `WA-CASAL-master-1080x1920.mp4` / `WA-CASAL-whatsapp.mp4` | A RETROSPECTIVA de vocês dois (tema casal oficial): recibo do amor, placar, um contra o outro, boletim, troféus de vocês (grátis) | "A retrospectiva de vocês dois. Comece grátis. retrozap.com.br · A retrospectiva do casal é gratuita." |
+| `WA-ANO-master-1080x1920.mp4` / `WA-ANO-whatsapp.mp4` | Seu ano ficou nas conversas → Sua RETROSPECTIVA do WhatsApp, grupo e casal | "Faça sua retrospectiva grátis. Comece grátis. retrozap.com.br · Do grupo ou de vocês dois." |
 
-- Master: 1080×1920, H.264, 30 fps, 15 s. WhatsApp: 720×1280, cerca de 1 MB.
-- Feito para ler sem som. Música de banco Mixkit (não é música gerada por IA). Sem voz.
-- Cards reais exportados do app, com a conversa de demonstração do site (Turma do Churras; Dani e Cris). Nenhum chat privado, nenhum depoimento.
-- Sem preço. Sem nome ou logo de app de música. "Retrospectiva" é a palavra principal; os troféus são prova visual.
-- Capas: `WA-*-capa.jpg`.
+- Abertura de todos: RETROSPECTIVA + selo + botão "Comece grátis · retrozap.com.br".
+- Master 1080×1920 H.264 30 fps, 15 s. WhatsApp 720×1280 (cerca de 1,5 MB). Capas: `WA-*-capa.jpg`.
+- Leitura sem som. Música de banco Mixkit (não é IA). Sem voz. Cards reais do app (conversa de demonstração do site). Nenhum chat privado nem depoimento. Sem preço.
+- O que é grátis segue o site (main a400379): a retrospectiva (cerimônia) e o Quadro de troféus, no 1º grupo e no casal. Recibo, placar, boletim, mapa astral e vídeo aparecem como prova visual; a copy não diz "tudo grátis" e não promete downloads ou extras grátis.
 
 ## Texto de convite (para mandar junto com o vídeo)
 
-**Grupo:** Fiz a retrospectiva do nosso grupo 😂🏆 Quem vocês acham que levou o troféu de Tagarela? Façam a de vocês: retrozap.com.br (o primeiro grupo é grátis)
+**Grupo:** Fiz a retrospectiva do nosso grupo 😂🏆 Quem vocês acham que levou o troféu de Tagarela? Façam a de vocês, o primeiro grupo é grátis: retrozap.com.br
 
-**Casal:** Olha a retrospectiva de casal do WhatsApp 💌 Recibo do amor, placar e até mapa astral da conversa. Vamos fazer a nossa? retrozap.com.br
+**Casal:** Olha a retrospectiva do WhatsApp de casal 💌 Troféu pra cada um dos dois. Vamos fazer a nossa? É grátis: retrozap.com.br
 
-**Ano:** Seu ano ficou nas conversas. A retrospectiva do WhatsApp mostra tudo, do grupo e do casal 👀 retrozap.com.br (o primeiro grupo é grátis)
+**Ano:** Seu ano ficou nas conversas 👀 Faça sua retrospectiva grátis, do grupo ou de vocês dois: retrozap.com.br
 
 ## Tutorial de exportação
 
-O vídeo oficial "como exportar", do próprio site, já existe e serve de tutorial: https://retrozap.com.br/assets/como-exportar-v1.mp4 (também em https://retrozap.com.br/como-exportar.html).
+Vídeo oficial do site: https://retrozap.com.br/assets/como-exportar-v1.mp4 (também em https://retrozap.com.br/como-exportar.html).

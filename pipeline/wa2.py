@@ -10,7 +10,10 @@ import kvx
 sys.argv = _a
 K = kvx.K; P = W / 'rz' / 'out'; OUT = H / 'out'; OUT.mkdir(exist_ok=True); MK = W.parent / 'mk'; FPS = 30; T = 15.0
 IC = json.loads((H / 'ic' / 'icons.json').read_text())
-def ic(k, casal=False): return 'data:image/svg+xml;base64,' + base64.b64encode(IC[('c|' if casal else 'g|') + k].encode()).decode()
+def ic(k, casal=False):
+    key = ('c|' if casal else 'g|') + k
+    if key not in IC: key = ('g|' if casal else 'c|') + k
+    return 'data:image/svg+xml;base64,' + base64.b64encode(IC[key].encode()).decode()
 def uri(p):
     im = Image.open(p).convert('RGB'); b = io.BytesIO(); im.save(b, 'JPEG', quality=92); return 'data:image/jpeg;base64,' + base64.b64encode(b.getvalue()).decode()
 def logo(c): return K.svg(W / 'n1' / ('rz-logo-c.svg' if c else 'rz-logo-g.svg'), h=50)
@@ -19,26 +22,39 @@ G = dict(noite='#1A0B2E', manga='#FFC23C', chic='#FF4F8B', uva='#A98BFF', pisc='
 C = dict(noite='#5E0B2B', manga='#CC1D59', chic='#FF4F8B', uva='#FFD6E2', pisc='#FFB59A', goi='#FFC9D6', ink='#5E0B2B', paper='#FFF3EC', c=True)
 
 def V(name):
+    """Roteiro = o da v1 (aprovado como roteiro pelo Gui); só o look & feel muda (vídeo do app)."""
+    g, c_ = G, C
+    def card(a, b, img, kick, bg, ray, st, casal=False, react=''):
+        return ('card', a, b, dict(bg=bg, ray=ray, img=P / img, kicker=kick, stickers=st, casal=casal, react=react))
     if name == 'WA-GRUPO':
-        th = G; c = False
-        return th, '1063', 2.0, [
-          ('intro', 0.0, 3.0, dict(bg=th['manga'], fg=th['ink'], kicker='SUA RETROSPECTIVA 2026', sub='do seu grupo de WhatsApp', stamp='1º GRUPO GRÁTIS',
-                                 cta='Faça a sua · retrozap.com.br', icons=['💬', '📚', '😂', '👻', '🔥', '🤬'])),
-          ('counter', 3.0, 5.6, dict(kicker='EM 2026 O GRUPO TROCOU', n=753, label='MENSAGENS', sub='no WhatsApp · 3 por dia', chip='TOP 4% DO BRASIL', chip2='no ranking dos grupos do Retrozap', bars=[(903, '2024'), (935, '2025'), (753, '2026')])),
-          ('guess', 5.6, 9.0, dict(bg=th['pisc'], ray='#5FD3F5', kicker='RETROSPECTIVA · TROFÉU 2 DE 3', icon='🔥', title='PUXA-ASSUNTO', opts=['Pedrão', 'Lu', 'Bia'], pick=1, stat='24 ressurreições', num='2')),
-          ('card', 9.0, 11.0, dict(bg=th['uva'], ray='#B9A2FF', img=P / 'grupo-procura-se.png', kicker='E O GRUPO REAGE', react='😂👻🔥😂💀😂', stickers=['👻', '🔎', '👀'])),
-          ('tiles', 11.0, 12.8, dict(title='MAIS DE 2026', tiles=[('🎧', 15, 'áudios', th['manga']), ('😂', 104, 'risadas', th['pisc']), ('📸', 35, 'figurinhas', th['chic'])])),
-          ('outro', 12.8, 15.0, dict(q='E o seu grupo?', big='Faça a sua.', tag='retrozap.com.br', small='O primeiro grupo é grátis.', icons=['💬', '😂', '👻', '📰', '🔥', '🤬'])),
+        return G, '1063', 2.0, [
+          ('intro', 0.0, 2.6, dict(bg=g['manga'], fg=g['ink'], kicker='SEU WHATSAPP EM 2026', pre='A', sub='do seu grupo', stamp='1º GRUPO GRÁTIS', cta='Comece grátis · retrozap.com.br', icons=['💬', '📚', '😂', '👻', '🔥', '🤬'])),
+          card(2.6, 4.7, 'grupo-resumo.png', 'RETROSPECTIVA 2026', g['chic'], '#FF77A6', ['💬', '🎧', '📸']),
+          card(4.7, 6.8, 'grupo-trofeus.png', 'QUEM LEVOU O QUÊ', g['pisc'], '#5FD3F5', ['😂', '👻', '🤬']),
+          card(6.8, 8.9, 'grupo-ranking.png', 'CONTRA O BRASIL', g['goi'], '#FF9A80', ['📈', '🔥', '⚡']),
+          card(8.9, 11.0, 'grupo-procura-se.png', 'E O GRUPO REAGE', g['uva'], '#B9A2FF', ['👻', '🔎', '👀'], react='😂👻🔥😂💀😂'),
+          card(11.0, 12.6, 'grupo-radio.png', 'AS MAIS FALADAS', g['manga'], '#FFD36E', ['🤙', '🎙️', '💬']),
+          ('outro', 12.6, 15.0, dict(q='Faça sua retrospectiva grátis.', big='Comece grátis.', tag='retrozap.com.br', small='O primeiro grupo é grátis.', icons=['💬', '😂', '👻', '📰', '🔥', '🤬'])),
         ]
-    th = C; c = True
-    return th, '644', 0.0, [
-      ('intro', 0.0, 3.0, dict(bg=th['paper'], fg=th['ink'], kicker='A RETROSPECTIVA 2026', sub='de vocês dois', stamp='SÓ DE VOCÊS DOIS',
-                             cta='Faça a sua · retrozap.com.br', icons=['💘', '💌', '☀️', '🥰', '💞', '🗣️'])),
-      ('counter', 3.0, 5.6, dict(kicker='NA CONVERSA DE VOCÊS', n=3352, label='MENSAGENS', sub='Dani 1.682 · Cris 1.670', chip='CASAL ROMÂNTICO', chip2='a classificação de vocês', bars=None)),
-      ('guess', 5.6, 9.0, dict(bg=th['chic'], ray='#FF77A6', kicker='RETROSPECTIVA · TROFÉU DO CASAL', icon='🥰', title='CORAÇÃO AMBULANTE', opts=['Dani', 'Cris'], pick=0, stat='397 corações × 329', num='♥')),
-      ('card', 9.0, 11.0, dict(bg=th['uva'], ray='#FFC3D3', img=P / 'casal-recibo.png', kicker='O RECIBO DO AMOR', react='😳💌😂😍💘', stickers=['💌', '💘', '👀'])),
-      ('duel', 11.0, 12.8, dict(title='DANI × CRIS', rows=[('🗣️', 'mensagens', 1682, 1670), ('💘', 'corações', 397, 329), ('☀️', 'bom dia', 184, 100)])),
-      ('outro', 12.8, 15.0, dict(q='E vocês dois?', big='Faça a sua.', tag='retrozap.com.br', small='A retrospectiva de casal do WhatsApp.', icons=['💘', '💌', '☀️', '🥰', '💞', '🗣️'])),
+    if name == 'WA-CASAL':
+        return C, '644', 0.0, [
+          ('intro', 0.0, 2.6, dict(bg=c_['paper'], fg=c_['ink'], kicker='O WHATSAPP DE VOCÊS EM 2026', pre='A', sub='de vocês dois', stamp='GRÁTIS PRA VOCÊS DOIS', cta='Comece grátis · retrozap.com.br', icons=['💘', '💌', '☀️', '🥰', '💞', '🗣️'])),
+          card(2.6, 4.9, 'casal-recibo.png', 'O RECIBO DO AMOR', c_['chic'], '#FF77A6', ['💌', '💘', '🍕'], True),
+          card(4.9, 7.1, 'casal-placar.png', 'O PLACAR DE VOCÊS', c_['uva'], '#FFC3D3', ['💞', '🗣️', '👀'], True),
+          card(7.1, 9.2, 'casal-nos-dois.png', 'UM CONTRA O OUTRO', c_['pisc'], '#FFC9B5', ['🥰', '💌', '☀️'], True, react='😳💌😂😍😂💌'),
+          card(9.2, 11.2, 'casal-boletim.png', 'O BOLETIM DO CASAL', c_['goi'], '#FFDCE5', ['🌙', '💘', '👀'], True),
+          card(11.2, 12.6, 'casal-trofeus.png', 'GRÁTIS: OS TROFÉUS DE VOCÊS', c_['chic'], '#FF77A6', ['🏆', '💞', '💌'], True),
+          ('outro', 12.6, 15.0, dict(q='A retrospectiva de vocês dois.', big='Comece grátis.', tag='retrozap.com.br', small='A retrospectiva do casal é gratuita.', icons=['💘', '💌', '☀️', '🥰', '💞', '🗣️'])),
+        ]
+    return G, '801', 0.0, [
+      ('title2', 0.0, 1.5, dict(l1='SEU ANO', l2='FICOU NAS', l3='CONVERSAS.')),
+      ('intro', 1.5, 3.2, dict(bg=g['manga'], fg=g['ink'], kicker='GRUPOS E CASAIS', pre='Sua', sub='do WhatsApp', stamp='GRUPO OU CASAL: GRÁTIS', cta='Comece grátis · retrozap.com.br', icons=['💬', '😂', '👻', '🔥', '🤬', '📚'])),
+      card(3.2, 5.2, 'grupo-resumo.png', 'DO SEU GRUPO', g['chic'], '#FF77A6', ['💬', '🎧', '📸']),
+      card(5.2, 7.2, 'casal-recibo.png', 'DE VOCÊS DOIS', c_['uva'], '#FFC3D3', ['💌', '💘', '🍕'], True),
+      card(7.2, 9.2, 'grupo-trofeus.png', 'QUEM LEVOU O QUÊ', g['pisc'], '#5FD3F5', ['😂', '👻', '🤬'], react='😂🔥🏆😂👀'),
+      card(9.2, 11.0, 'casal-trofeus.png', 'OS TROFÉUS DO CASAL', c_['chic'], '#FF77A6', ['💞', '💘', '🥰'], True),
+      card(11.0, 12.6, 'grupo-ranking.png', 'CONTRA O BRASIL', g['goi'], '#FF9A80', ['📈', '🔥', '⚡']),
+      ('outro', 12.6, 15.0, dict(q='Faça sua retrospectiva grátis.', big='Comece grátis.', tag='retrozap.com.br', small='Do grupo ou de vocês dois.', icons=['💬', '💘', '😂', '💌', '👻', '🥰'])),
     ]
 
 def html(name):
@@ -51,11 +67,13 @@ def html(name):
             ics = ''.join(f'<img class="fi" data-i="{j}" src="{ic(e, c)}">' for j, e in enumerate(d['icons']))
             word = ''.join(f'<span class="ch" data-i="{j}">{x}</span>' for j, x in enumerate('RETROSPECTIVA'))
             B.append(o + f' style="background:{d["bg"]};color:{d["fg"]}"><div class="rip"></div>{ics}<div class="lg" style="filter:{'none' if c else 'brightness(0)'}">{logo(c)}</div>'
-                     f'<div class="kick" style="top:600px">{d["kicker"]}</div>'
-                     f'<div class="word" style="{TI};color:{th["chic"] if not c else th["manga"]};{shadow(th["noite"])}">{word}</div>'
+                     f'<div class="kick" style="top:500px">{d["kicker"]}</div>'
+                     f'<div class="pre" style="{TI}">{d["pre"]}</div><div class="word" style="{TI};color:{th["chic"] if not c else th["manga"]};{shadow(th["noite"])}">{word}</div>'
                      f'<div class="subc" style="background:{th["noite"]};color:{th["paper"] if not c else th["paper"]}">{d["sub"]}</div>'
                      f'<div class="stamp" style="background:{th["chic"]};color:#fff">{d["stamp"]}</div>'
                      f'<div class="cta" style="background:{th["noite"]};color:{th["manga"] if not c else th["paper"]}">👉 {d["cta"]}</div><div class="tap"></div></div>')
+        elif k == 'title2':
+            B.append(o + f' style="background:{G["chic"]};color:{G["noite"]}"><div class="rip"></div><div class="lg" style="filter:brightness(0)">{logo(False)}</div>' + ''.join(f'<div class="big l{j}" style="{TI}">{x}</div>' for j, x in enumerate((d['l1'], d['l2'], d['l3']))) + '</div>')
         elif k == 'counter':
             bars = ''
             if d['bars']:
@@ -75,9 +93,9 @@ def html(name):
                      + ''.join(f'<div class="cf" data-i="{j}" style="background:{[th["manga"], th["chic"], th["noite"], "#fff"][j % 4]}"></div>' for j in range(26)) + '<div class="tap"></div></div>')
         elif k == 'card':
             src = imgcache.setdefault(str(d['img']), uri(d['img']))
-            st = ''.join(f'<img class="st" data-i="{j}" src="{ic(e, c)}">' for j, e in enumerate(d['stickers']))
+            cc = d.get('casal', c); st = ''.join(f'<img class="st" data-i="{j}" src="{ic(e, cc)}">' for j, e in enumerate(d['stickers']))
             rx = ''.join(f'<span class="em" data-i="{j}">{e}</span>' for j, e in enumerate(d['react']))
-            B.append(o + f' style="background:{d["bg"]}"><div class="rays" style="--r:{d["ray"]}"></div><div class="lg">{logo(c)}</div><div class="kick2" style="background:{th["noite"]};color:{th["paper"]}">{d["kicker"]}</div>'
+            kt = C if cc else G; B.append(o + f' style="background:{d["bg"]}"><div class="rays" style="--r:{d["ray"]}"></div><div class="lg">{logo(cc)}</div><div class="kick2" style="background:{kt["noite"]};color:{kt["paper"]}">{d["kicker"]}</div>'
                      f'<img class="pc" src="{src}">{st}<div class="rx">{rx}</div></div>')
         elif k == 'tiles':
             t = ''.join(f'<div class="tile" data-i="{j}" style="background:{col}"><img src="{ic(e, c)}"><div><b class="tn" data-n="{n}" style="{TI}">0</b><span>{lab}</span></div></div>' for j, (e, n, lab, col) in enumerate(d['tiles']))
@@ -96,9 +114,10 @@ def html(name):
 .rip{position:absolute;inset:-200px;background:repeating-radial-gradient(circle at 50% 46%,rgba(0,0,0,0) 0 120px,rgba(0,0,0,.07) 120px 128px)}.rip.dark{background:repeating-radial-gradient(circle at 50% 46%,rgba(255,255,255,0) 0 120px,rgba(255,255,255,.07) 120px 128px)}
 .fi{position:absolute;width:190px;height:190px;filter:drop-shadow(0 16px 30px rgba(0,0,0,.25))}
 .kick{position:absolute;left:0;right:0;text-align:center;font-family:'JetBrains Mono',monospace;font-weight:700;font-size:36px;letter-spacing:.14em}
+.pre{position:absolute;left:0;right:0;top:600px;text-align:center;font-size:90px}.big{position:absolute;left:70px;font-size:166px;line-height:1;letter-spacing:-.05em}.l0{top:600px}.l1{top:790px}.l2{top:980px}
 .word{position:absolute;left:0;right:0;top:710px;text-align:center;font-size:128px;white-space:nowrap}.ch{display:inline-block}
 .subc{position:absolute;left:50%;top:930px;transform:translateX(-50%);padding:16px 40px;border-radius:22px;font-family:'Bricolage Grotesque',sans-serif;font-weight:800;font-size:64px;white-space:nowrap}
-.stamp{position:absolute;right:90px;top:430px;padding:16px 28px;border-radius:18px;font-family:'Bricolage Grotesque',sans-serif;font-weight:800;font-size:42px;transform:rotate(8deg);box-shadow:0 14px 30px rgba(0,0,0,.25)}
+.stamp{position:absolute;right:90px;top:300px;padding:16px 28px;border-radius:18px;font-family:'Bricolage Grotesque',sans-serif;font-weight:800;font-size:42px;transform:rotate(8deg);box-shadow:0 14px 30px rgba(0,0,0,.25)}
 .cta{position:absolute;left:110px;right:110px;top:1500px;height:150px;border-radius:999px;display:flex;align-items:center;justify-content:center;font-family:'Bricolage Grotesque',sans-serif;font-weight:800;font-size:52px;box-shadow:0 18px 40px rgba(0,0,0,.3)}
 .tap{position:absolute;width:150px;height:150px;border-radius:50%;border:10px solid #fff;opacity:0;pointer-events:none}
 .stripe{position:absolute;height:84px;border-radius:42px;opacity:.28}
@@ -122,7 +141,7 @@ def html(name):
 .dh{position:absolute;left:360px;right:80px;top:500px;display:flex;justify-content:space-around;font-family:'Bricolage Grotesque',sans-serif;font-weight:800;font-size:60px}
 .drow{position:absolute;left:60px;right:60px;height:300px;border-radius:44px;background:rgba(255,255,255,.1);display:flex;align-items:center;gap:20px;padding:0 36px}.drow img{width:150px;height:150px}.dl{width:200px;font-size:34px;font-weight:800;line-height:1.1}.drow b{flex:1;text-align:center;font-size:96px}.vs{font-size:60px;opacity:.6}
 .trof{position:absolute;left:50%;top:470px;width:280px;height:280px;margin-left:-140px}
-.oq{position:absolute;left:0;right:0;top:800px;text-align:center;font-size:92px}.ob{position:absolute;left:0;right:0;top:930px;text-align:center;font-size:190px}
+.oq{position:absolute;left:40px;right:40px;top:800px;text-align:center;font-size:66px}.ob{position:absolute;left:0;right:0;top:920px;text-align:center;font-size:160px}
 .otag{position:absolute;left:50%;top:1200px;transform:translateX(-50%) rotate(-3deg);padding:22px 56px;border-radius:24px;font-size:84px;white-space:nowrap}.osm{position:absolute;left:0;right:0;top:1400px;text-align:center;font-size:50px;font-weight:800}"""
     js = r"""
 const E=t=>t<=0?0:t>=1?1:1-Math.pow(1-t,3),EI=t=>t<=0?0:t>=1?1:t*t*(3-2*t),B=t=>{t=Math.min(Math.max(t,0),1);const c=1.70158;return 1+(c+1)*Math.pow(t-1,3)+c*Math.pow(t-1,2)};
@@ -137,9 +156,10 @@ window.seek=function(t){document.querySelectorAll('.sc').forEach(s=>{const a=+s.
  const rip=s.querySelector('.rip');if(rip)rip.style.transform=`scale(${1+0.25*((u*0.4)%1)})`;
  const rays=s.querySelector('.rays');if(rays)rays.style.transform=`rotate(${u*14}deg)`;
  if(k==='intro'){floaters(s,u);s.querySelectorAll('.ch').forEach(c=>{const i=+c.dataset.i,p=(u-0.15-i*0.04)/0.3;c.style.opacity=p<0?0:1;c.style.transform=`translateY(${(1-B(p))*170}px) rotate(${(1-E(p))*(i%2?12:-12)}deg)`;});
-   s.querySelector('.kick').style.opacity=E(u/0.3);const sc=s.querySelector('.subc');sc.style.opacity=E((u-0.8)/0.25);sc.style.transform=`translateX(-50%) scale(${0.7+0.3*B((u-0.8)/0.35)})`;
+   s.querySelector('.kick').style.opacity=E(u/0.3);const pr=s.querySelector('.pre');if(pr)pr.style.opacity=E((u-0.05)/0.25);const sc=s.querySelector('.subc');sc.style.opacity=E((u-0.8)/0.25);sc.style.transform=`translateX(-50%) scale(${0.7+0.3*B((u-0.8)/0.35)})`;
    const st=s.querySelector('.stamp');st.style.transform=`rotate(8deg) scale(${B((u-1.1)/0.35)})`;
    const ct=s.querySelector('.cta');ct.style.transform=`translateY(${(1-E((u-1.3)/0.35))*700}px) scale(${1+0.03*Math.sin(u*9)*(u>1.8?1:0)})`;tap(s,700,1575,2.1,u);}
+ if(k==='title2'){s.querySelectorAll('.big').forEach((e,i)=>{const p=(u-i*0.22)/0.3;e.style.opacity=p<0?0:1;e.style.transform=`translateX(${(1-E(p))*-700}px)`;});}
  if(k==='counter'){s.querySelectorAll('.stripe').forEach(e=>{const i=+e.dataset.i;e.style.transform=`translateX(${((u*(120+i*23)+i*90)%1400)-200}px)`;});
    const n=s.querySelector('.num');n.textContent=fmt(+n.dataset.n*E((u-0.15)/1.3));n.style.transform=`scale(${0.8+0.2*B(u/0.4)})`;
    s.querySelector('.lab').style.opacity=E((u-0.3)/0.3);s.querySelector('.sub2').style.opacity=E((u-0.5)/0.3);const ch=s.querySelector('.chip');ch.style.transform=`translateX(-50%) scale(${B((u-1.3)/0.35)})`;
@@ -194,6 +214,6 @@ def test(name, ts):
 
 if __name__ == '__main__':
     if sys.argv[1:2] == ['test']:
-        test('WA-GRUPO', [0.5, 2.4, 4.6, 7.2, 8.4, 10.2, 12.2, 14.2]); test('WA-CASAL', [2.4, 4.6, 8.4, 10.2, 12.2, 14.2])
+        test('WA-GRUPO', [1.9, 14.4]); test('WA-CASAL', [1.9, 14.4]); test('WA-ANO', [2.9, 14.4])
     else:
-        for n in (sys.argv[1:] or ['WA-GRUPO', 'WA-CASAL']): render(n)
+        for n in (sys.argv[1:] or ['WA-GRUPO', 'WA-CASAL', 'WA-ANO']): render(n)

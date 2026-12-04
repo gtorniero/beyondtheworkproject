@@ -1,6 +1,6 @@
 {
  "pack": "RZ-LANCAMENTO",
- "liberadas": 0,
+ "liberadas": 11,
  "total": 16,
  "pecas": [
   {
@@ -10,8 +10,8 @@
    "dia": "seg 07/12",
    "hora": "18h",
    "versao": "LZ-R-T1-v1",
-   "liberado": false,
-   "status_mesa": "aguardando aprovação na Mesa"
+   "liberado": true,
+   "status_mesa": "aprovado (rodada 2 do S05, 04/12)"
   },
   {
    "peca": "R-T2",
@@ -20,8 +20,8 @@
    "dia": "ter 08/12",
    "hora": "18h",
    "versao": "LZ-R-T2-v1",
-   "liberado": false,
-   "status_mesa": "aguardando aprovação na Mesa"
+   "liberado": true,
+   "status_mesa": "aprovado (rodada 2 do S05, 04/12)"
   },
   {
    "peca": "R-L1",
@@ -31,7 +31,7 @@
    "hora": "19h45",
    "versao": "LZ-R-L1-v1",
    "liberado": false,
-   "status_mesa": "aguardando aprovação na Mesa"
+   "status_mesa": "reprovado (rodada 2 do S05, 04/12)"
   },
   {
    "peca": "R-L2",
@@ -40,8 +40,8 @@
    "dia": "qua 09/12",
    "hora": "12h30",
    "versao": "LZ-R-L2-v1",
-   "liberado": false,
-   "status_mesa": "aguardando aprovação na Mesa"
+   "liberado": true,
+   "status_mesa": "aprovado (rodada 2 do S05, 04/12)"
   },
   {
    "peca": "R-LS1",
@@ -50,8 +50,8 @@
    "dia": "qua 09/12",
    "hora": "12h",
    "versao": "LZ-R-LS1-v1",
-   "liberado": false,
-   "status_mesa": "aguardando aprovação na Mesa"
+   "liberado": true,
+   "status_mesa": "aprovado (rodada 2 do S05, 04/12)"
   },
   {
    "peca": "R-LS2",
@@ -60,8 +60,8 @@
    "dia": "qua 09/12",
    "hora": "12h",
    "versao": "LZ-R-LS2-v1",
-   "liberado": false,
-   "status_mesa": "aguardando aprovação na Mesa"
+   "liberado": true,
+   "status_mesa": "aprovado (rodada 2 do S05, 04/12)"
   },
   {
    "peca": "R-LS3",
@@ -70,8 +70,8 @@
    "dia": "qua 09/12",
    "hora": "12h",
    "versao": "LZ-R-LS3-v1",
-   "liberado": false,
-   "status_mesa": "aguardando aprovação na Mesa"
+   "liberado": true,
+   "status_mesa": "aprovado (rodada 2 do S05, 04/12)"
   },
   {
    "peca": "R-LS4",
@@ -80,8 +80,8 @@
    "dia": "qua 09/12",
    "hora": "12h",
    "versao": "LZ-R-LS4-v1",
-   "liberado": false,
-   "status_mesa": "aguardando aprovação na Mesa"
+   "liberado": true,
+   "status_mesa": "aprovado (rodada 2 do S05, 04/12)"
   },
   {
    "peca": "R-L3",
@@ -89,9 +89,9 @@
    "formato": "reel",
    "dia": "qui 10/12",
    "hora": "19h45",
-   "versao": "LZ-R-L3-v1",
+   "versao": "LZ-R-L3-v2",
    "liberado": false,
-   "status_mesa": "aguardando aprovação na Mesa"
+   "status_mesa": "reprovado (rodada 2 do S05, 04/12)"
   },
   {
    "peca": "R-LS5",
@@ -101,7 +101,7 @@
    "hora": "18h",
    "versao": "LZ-R-LS5-v1",
    "liberado": false,
-   "status_mesa": "aguardando aprovação na Mesa"
+   "status_mesa": "reprovado (rodada 2 do S05, 04/12)"
   },
   {
    "peca": "R-L4",
@@ -110,8 +110,8 @@
    "dia": "sex 11/12",
    "hora": "19h45",
    "versao": "LZ-R-L4-v1",
-   "liberado": false,
-   "status_mesa": "aguardando aprovação na Mesa"
+   "liberado": true,
+   "status_mesa": "aprovado (rodada 2 do S05, 04/12)"
   },
   {
    "peca": "R-LS6",
@@ -120,8 +120,8 @@
    "dia": "sex 11/12",
    "hora": "18h",
    "versao": "LZ-R-LS6-v1",
-   "liberado": false,
-   "status_mesa": "aguardando aprovação na Mesa"
+   "liberado": true,
+   "status_mesa": "aprovado (rodada 2 do S05, 04/12)"
   },
   {
    "peca": "R-L5",
@@ -129,9 +129,9 @@
    "formato": "reel",
    "dia": "sáb 12/12",
    "hora": "19h45",
-   "versao": "LZ-R-L5-v1",
+   "versao": "LZ-R-L5-v2",
    "liberado": false,
-   "status_mesa": "aguardando aprovação na Mesa"
+   "status_mesa": "reprovado (rodada 2 do S05, 04/12)"
   },
   {
    "peca": "R-LS7",
@@ -139,9 +139,9 @@
    "formato": "story",
    "dia": "sáb 12/12",
    "hora": "18h",
-   "versao": "LZ-R-LS7-v1",
+   "versao": "LZ-R-LS7-v2",
    "liberado": false,
-   "status_mesa": "aguardando aprovação na Mesa"
+   "status_mesa": "reprovado (rodada 2 do S05, 04/12)"
   },
   {
    "peca": "R-L6",
@@ -150,8 +150,8 @@
    "dia": "dom 13/12",
    "hora": "19h45",
    "versao": "LZ-R-L6-v1",
-   "liberado": false,
-   "status_mesa": "aguardando aprovação na Mesa"
+   "liberado": true,
+   "status_mesa": "aprovado (rodada 2 do S05, 04/12)"
   },
   {
    "peca": "R-LS8",
@@ -160,8 +160,8 @@
    "dia": "dom 13/12",
    "hora": "18h",
    "versao": "LZ-R-LS8-v1",
-   "liberado": false,
-   "status_mesa": "aguardando aprovação na Mesa"
+   "liberado": true,
+   "status_mesa": "aprovado (rodada 2 do S05, 04/12)"
   }
  ]
 }

@@ -1,6 +1,6 @@
 {
  "pack": "S05",
- "liberadas": 0,
+ "liberadas": 82,
  "total": 85,
  "pecas": [
   {
@@ -10,8 +10,8 @@
    "formato": "carrossel",
    "dia": "ter 08/12",
    "hora": "12h30",
-   "liberado": false,
-   "status_mesa": "pendente"
+   "liberado": true,
+   "status_mesa": "aprovado (rodada 2 do S05, 04/12)"
   },
   {
    "peca": "Q-R17",
@@ -20,8 +20,8 @@
    "formato": "reel",
    "dia": "qua 09/12",
    "hora": "19h45",
-   "liberado": false,
-   "status_mesa": "pendente"
+   "liberado": true,
+   "status_mesa": "aprovado (rodada 2 do S05, 04/12)"
   },
   {
    "peca": "Q-C14",
@@ -30,8 +30,8 @@
    "formato": "carrossel",
    "dia": "qui 10/12",
    "hora": "12h30",
-   "liberado": false,
-   "status_mesa": "pendente"
+   "liberado": true,
+   "status_mesa": "aprovado (rodada 2 do S05, 04/12)"
   },
   {
    "peca": "Q-R18",
@@ -40,8 +40,8 @@
    "formato": "reel",
    "dia": "sex 11/12",
    "hora": "19h45",
-   "liberado": false,
-   "status_mesa": "pendente"
+   "liberado": true,
+   "status_mesa": "aprovado (rodada 2 do S05, 04/12)"
   },
   {
    "peca": "Q-C15",
@@ -50,8 +50,8 @@
    "formato": "carrossel",
    "dia": "sáb 12/12",
    "hora": "12h30",
-   "liberado": false,
-   "status_mesa": "pendente"
+   "liberado": true,
+   "status_mesa": "aprovado (rodada 2 do S05, 04/12)"
   },
   {
    "peca": "Q-R19",
@@ -61,7 +61,7 @@
    "dia": "dom 13/12",
    "hora": "19h45",
    "liberado": false,
-   "status_mesa": "pendente"
+   "status_mesa": "reprovado (rodada 2 do S05, 04/12)"
   },
   {
    "peca": "Q-C16",
@@ -70,8 +70,8 @@
    "formato": "carrossel",
    "dia": "seg 14/12",
    "hora": "12h30",
-   "liberado": false,
-   "status_mesa": "pendente"
+   "liberado": true,
+   "status_mesa": "aprovado (rodada 2 do S05, 04/12)"
   },
   {
    "peca": "Q-S28.1",
@@ -80,8 +80,8 @@
    "formato": "story",
    "dia": "ter 08/12",
    "hora": "12h",
-   "liberado": false,
-   "status_mesa": "pendente"
+   "liberado": true,
+   "status_mesa": "aprovado (rodada 2 do S05, 04/12)"
   },
   {
    "peca": "Q-S28.2",
@@ -90,8 +90,8 @@
    "formato": "story",
    "dia": "ter 08/12",
    "hora": "12h",
-   "liberado": false,
-   "status_mesa": "pendente"
+   "liberado": true,
+   "status_mesa": "aprovado (rodada 2 do S05, 04/12)"
   },
   {
    "peca": "Q-S28.3",
@@ -100,8 +100,8 @@
    "formato": "story",
    "dia": "ter 08/12",
    "hora": "12h",
-   "liberado": false,
-   "status_mesa": "pendente"
+   "liberado": true,
+   "status_mesa": "aprovado (rodada 2 do S05, 04/12)"
   },
   {
    "peca": "Q-S29.1",
@@ -110,8 +110,8 @@
    "formato": "story",
    "dia": "qua 09/12",
    "hora": "12h",
-   "liberado": false,
-   "status_mesa": "pendente"
+   "liberado": true,
+   "status_mesa": "aprovado (rodada 2 do S05, 04/12)"
   },
   {
    "peca": "Q-S29.2",
@@ -120,8 +120,8 @@
    "formato": "story",
    "dia": "qua 09/12",
    "hora": "12h",
-   "liberado": false,
-   "status_mesa": "pendente"
+   "liberado": true,
+   "status_mesa": "aprovado (rodada 2 do S05, 04/12)"
   },
   {
    "peca": "Q-S29.3",
@@ -130,8 +130,8 @@
    "formato": "story",
    "dia": "qua 09/12",
    "hora": "12h",
-   "liberado": false,
-   "status_mesa": "pendente"
+   "liberado": true,
+   "status_mesa": "aprovado (rodada 2 do S05, 04/12)"
   },
   {
    "peca": "Q-S30.1",
@@ -140,8 +140,8 @@
    "formato": "story",
    "dia": "qui 10/12",
    "hora": "12h",
-   "liberado": false,
-   "status_mesa": "pendente"
+   "liberado": true,
+   "status_mesa": "aprovado (rodada 2 do S05, 04/12)"
   },
   {
    "peca": "Q-S30.2",
@@ -150,8 +150,8 @@
    "formato": "story",
    "dia": "qui 10/12",
    "hora": "12h",
-   "liberado": false,
-   "status_mesa": "pendente"
+   "liberado": true,
+   "status_mesa": "aprovado (rodada 2 do S05, 04/12)"
   },
   {
    "peca": "Q-S30.3",
@@ -160,8 +160,8 @@
    "formato": "story",
    "dia": "qui 10/12",
    "hora": "12h",
-   "liberado": false,
-   "status_mesa": "pendente"
+   "liberado": true,
+   "status_mesa": "aprovado (rodada 2 do S05, 04/12)"
   },
   {
    "peca": "Q-S31.1",
@@ -170,8 +170,8 @@
    "formato": "story",
    "dia": "sex 11/12",
    "hora": "12h",
-   "liberado": false,
-   "status_mesa": "pendente"
+   "liberado": true,
+   "status_mesa": "aprovado (rodada 2 do S05, 04/12)"
   },
   {
    "peca": "Q-S31.2",
@@ -180,8 +180,8 @@
    "formato": "story",
    "dia": "sex 11/12",
    "hora": "12h",
-   "liberado": false,
-   "status_mesa": "pendente"
+   "liberado": true,
+   "status_mesa": "aprovado (rodada 2 do S05, 04/12)"
   },
   {
    "peca": "Q-S31.3",
@@ -190,8 +190,8 @@
    "formato": "story",
    "dia": "sex 11/12",
    "hora": "12h",
-   "liberado": false,
-   "status_mesa": "pendente"
+   "liberado": true,
+   "status_mesa": "aprovado (rodada 2 do S05, 04/12)"
   },
   {
    "peca": "Q-S32.1",
@@ -200,8 +200,8 @@
    "formato": "story",
    "dia": "sáb 12/12",
    "hora": "12h",
-   "liberado": false,
-   "status_mesa": "pendente"
+   "liberado": true,
+   "status_mesa": "aprovado (rodada 2 do S05, 04/12)"
   },
   {
    "peca": "Q-S32.2",
@@ -210,8 +210,8 @@
    "formato": "story",
    "dia": "sáb 12/12",
    "hora": "12h",
-   "liberado": false,
-   "status_mesa": "pendente"
+   "liberado": true,
+   "status_mesa": "aprovado (rodada 2 do S05, 04/12)"
   },
   {
    "peca": "Q-S32.3",
@@ -220,8 +220,8 @@
    "formato": "story",
    "dia": "sáb 12/12",
    "hora": "12h",
-   "liberado": false,
-   "status_mesa": "pendente"
+   "liberado": true,
+   "status_mesa": "aprovado (rodada 2 do S05, 04/12)"
   },
   {
    "peca": "Q-S33.1",
@@ -230,8 +230,8 @@
    "formato": "story",
    "dia": "dom 13/12",
    "hora": "12h",
-   "liberado": false,
-   "status_mesa": "pendente"
+   "liberado": true,
+   "status_mesa": "aprovado (rodada 2 do S05, 04/12)"
   },
   {
    "peca": "Q-S33.2",
@@ -240,8 +240,8 @@
    "formato": "story",
    "dia": "dom 13/12",
    "hora": "12h",
-   "liberado": false,
-   "status_mesa": "pendente"
+   "liberado": true,
+   "status_mesa": "aprovado (rodada 2 do S05, 04/12)"
   },
   {
    "peca": "Q-S33.3",
@@ -250,8 +250,8 @@
    "formato": "story",
    "dia": "dom 13/12",
    "hora": "12h",
-   "liberado": false,
-   "status_mesa": "pendente"
+   "liberado": true,
+   "status_mesa": "aprovado (rodada 2 do S05, 04/12)"
   },
   {
    "peca": "Q-S34.1",
@@ -260,8 +260,8 @@
    "formato": "story",
    "dia": "seg 14/12",
    "hora": "12h",
-   "liberado": false,
-   "status_mesa": "pendente"
+   "liberado": true,
+   "status_mesa": "aprovado (rodada 2 do S05, 04/12)"
   },
   {
    "peca": "Q-S34.2",
@@ -270,8 +270,8 @@
    "formato": "story",
    "dia": "seg 14/12",
    "hora": "12h",
-   "liberado": false,
-   "status_mesa": "pendente"
+   "liberado": true,
+   "status_mesa": "aprovado (rodada 2 do S05, 04/12)"
   },
   {
    "peca": "Q-S34.3",
@@ -280,8 +280,8 @@
    "formato": "story",
    "dia": "seg 14/12",
    "hora": "12h",
-   "liberado": false,
-   "status_mesa": "pendente"
+   "liberado": true,
+   "status_mesa": "aprovado (rodada 2 do S05, 04/12)"
   },
   {
    "peca": "R-C13",
@@ -291,7 +291,7 @@
    "dia": "ter 08/12",
    "hora": "12h30",
    "liberado": false,
-   "status_mesa": "pendente"
+   "status_mesa": "reprovado (rodada 2 do S05, 04/12)"
   },
   {
    "peca": "R-R19",
@@ -300,8 +300,8 @@
    "formato": "reel",
    "dia": "qua 09/12",
    "hora": "19h45",
-   "liberado": false,
-   "status_mesa": "pendente"
+   "liberado": true,
+   "status_mesa": "aprovado (rodada 2 do S05, 04/12)"
   },
   {
    "peca": "R-C14",
@@ -311,17 +311,17 @@
    "dia": "qui 10/12",
    "hora": "12h30",
    "liberado": false,
-   "status_mesa": "pendente"
+   "status_mesa": "reprovado (rodada 2 do S05, 04/12)"
   },
   {
    "peca": "R-R20",
    "versao": "S05-R-R20-v2",
    "marca": "Retrozap",
    "formato": "reel",
-   "dia": "sex 11/12",
+   "dia": "seg 14/12",
    "hora": "19h45",
-   "liberado": false,
-   "status_mesa": "pendente"
+   "liberado": true,
+   "status_mesa": "aprovado (rodada 2 do S05, 04/12)"
   },
   {
    "peca": "R-C15",
@@ -330,18 +330,18 @@
    "formato": "carrossel",
    "dia": "sáb 12/12",
    "hora": "12h30",
-   "liberado": false,
-   "status_mesa": "pendente"
+   "liberado": true,
+   "status_mesa": "aprovado (rodada 2 do S05, 04/12)"
   },
   {
    "peca": "R-R21",
    "versao": "S05-R-R21-v2",
    "marca": "Retrozap",
    "formato": "reel",
-   "dia": "dom 13/12",
+   "dia": "ter 15/12",
    "hora": "19h45",
-   "liberado": false,
-   "status_mesa": "pendente"
+   "liberado": true,
+   "status_mesa": "aprovado (rodada 2 do S05, 04/12)"
   },
   {
    "peca": "R-C16",
@@ -350,8 +350,8 @@
    "formato": "carrossel",
    "dia": "seg 14/12",
    "hora": "12h30",
-   "liberado": false,
-   "status_mesa": "pendente"
+   "liberado": true,
+   "status_mesa": "aprovado (rodada 2 do S05, 04/12)"
   },
   {
    "peca": "R-S30.1",
@@ -360,8 +360,8 @@
    "formato": "story",
    "dia": "ter 08/12",
    "hora": "12h",
-   "liberado": false,
-   "status_mesa": "pendente"
+   "liberado": true,
+   "status_mesa": "aprovado (rodada 2 do S05, 04/12)"
   },
   {
    "peca": "R-S30.2",
@@ -370,8 +370,8 @@
    "formato": "story",
    "dia": "ter 08/12",
    "hora": "12h",
-   "liberado": false,
-   "status_mesa": "pendente"
+   "liberado": true,
+   "status_mesa": "aprovado (rodada 2 do S05, 04/12)"
   },
   {
    "peca": "R-S30.3",
@@ -380,8 +380,8 @@
    "formato": "story",
    "dia": "ter 08/12",
    "hora": "12h",
-   "liberado": false,
-   "status_mesa": "pendente"
+   "liberado": true,
+   "status_mesa": "aprovado (rodada 2 do S05, 04/12)"
   },
   {
    "peca": "R-S31.1",
@@ -390,8 +390,8 @@
    "formato": "story",
    "dia": "qua 09/12",
    "hora": "12h",
-   "liberado": false,
-   "status_mesa": "pendente"
+   "liberado": true,
+   "status_mesa": "aprovado (rodada 2 do S05, 04/12)"
   },
   {
    "peca": "R-S31.2",
@@ -400,8 +400,8 @@
    "formato": "story",
    "dia": "qua 09/12",
    "hora": "12h",
-   "liberado": false,
-   "status_mesa": "pendente"
+   "liberado": true,
+   "status_mesa": "aprovado (rodada 2 do S05, 04/12)"
   },
   {
    "peca": "R-S31.3",
@@ -410,8 +410,8 @@
    "formato": "story",
    "dia": "qua 09/12",
    "hora": "12h",
-   "liberado": false,
-   "status_mesa": "pendente"
+   "liberado": true,
+   "status_mesa": "aprovado (rodada 2 do S05, 04/12)"
   },
   {
    "peca": "R-S32.1",
@@ -420,8 +420,8 @@
    "formato": "story",
    "dia": "qui 10/12",
    "hora": "12h",
-   "liberado": false,
-   "status_mesa": "pendente"
+   "liberado": true,
+   "status_mesa": "aprovado (rodada 2 do S05, 04/12)"
   },
   {
    "peca": "R-S32.2",
@@ -430,8 +430,8 @@
    "formato": "story",
    "dia": "qui 10/12",
    "hora": "12h",
-   "liberado": false,
-   "status_mesa": "pendente"
+   "liberado": true,
+   "status_mesa": "aprovado (rodada 2 do S05, 04/12)"
   },
   {
    "peca": "R-S32.3",
@@ -440,8 +440,8 @@
    "formato": "story",
    "dia": "qui 10/12",
    "hora": "12h",
-   "liberado": false,
-   "status_mesa": "pendente"
+   "liberado": true,
+   "status_mesa": "aprovado (rodada 2 do S05, 04/12)"
   },
   {
    "peca": "R-S33.1",
@@ -450,8 +450,8 @@
    "formato": "story",
    "dia": "sex 11/12",
    "hora": "12h",
-   "liberado": false,
-   "status_mesa": "pendente"
+   "liberado": true,
+   "status_mesa": "aprovado (rodada 2 do S05, 04/12)"
   },
   {
    "peca": "R-S33.2",
@@ -460,8 +460,8 @@
    "formato": "story",
    "dia": "sex 11/12",
    "hora": "12h",
-   "liberado": false,
-   "status_mesa": "pendente"
+   "liberado": true,
+   "status_mesa": "aprovado (rodada 2 do S05, 04/12)"
   },
   {
    "peca": "R-S33.3",
@@ -470,8 +470,8 @@
    "formato": "story",
    "dia": "sex 11/12",
    "hora": "12h",
-   "liberado": false,
-   "status_mesa": "pendente"
+   "liberado": true,
+   "status_mesa": "aprovado (rodada 2 do S05, 04/12)"
   },
   {
    "peca": "R-S34.1",
@@ -480,8 +480,8 @@
    "formato": "story",
    "dia": "sáb 12/12",
    "hora": "12h",
-   "liberado": false,
-   "status_mesa": "pendente"
+   "liberado": true,
+   "status_mesa": "aprovado (rodada 2 do S05, 04/12)"
   },
   {
    "peca": "R-S34.2",
@@ -490,8 +490,8 @@
    "formato": "story",
    "dia": "sáb 12/12",
    "hora": "12h",
-   "liberado": false,
-   "status_mesa": "pendente"
+   "liberado": true,
+   "status_mesa": "aprovado (rodada 2 do S05, 04/12)"
   },
   {
    "peca": "R-S34.3",
@@ -500,8 +500,8 @@
    "formato": "story",
    "dia": "sáb 12/12",
    "hora": "12h",
-   "liberado": false,
-   "status_mesa": "pendente"
+   "liberado": true,
+   "status_mesa": "aprovado (rodada 2 do S05, 04/12)"
   },
   {
    "peca": "R-S35.1",
@@ -510,8 +510,8 @@
    "formato": "story",
    "dia": "dom 13/12",
    "hora": "12h",
-   "liberado": false,
-   "status_mesa": "pendente"
+   "liberado": true,
+   "status_mesa": "aprovado (rodada 2 do S05, 04/12)"
   },
   {
    "peca": "R-S35.2",
@@ -520,8 +520,8 @@
    "formato": "story",
    "dia": "dom 13/12",
    "hora": "12h",
-   "liberado": false,
-   "status_mesa": "pendente"
+   "liberado": true,
+   "status_mesa": "aprovado (rodada 2 do S05, 04/12)"
   },
   {
    "peca": "R-S35.3",
@@ -530,8 +530,8 @@
    "formato": "story",
    "dia": "dom 13/12",
    "hora": "12h",
-   "liberado": false,
-   "status_mesa": "pendente"
+   "liberado": true,
+   "status_mesa": "aprovado (rodada 2 do S05, 04/12)"
   },
   {
    "peca": "R-S36.1",
@@ -540,8 +540,8 @@
    "formato": "story",
    "dia": "seg 14/12",
    "hora": "12h",
-   "liberado": false,
-   "status_mesa": "pendente"
+   "liberado": true,
+   "status_mesa": "aprovado (rodada 2 do S05, 04/12)"
   },
   {
    "peca": "R-S36.2",
@@ -550,8 +550,8 @@
    "formato": "story",
    "dia": "seg 14/12",
    "hora": "12h",
-   "liberado": false,
-   "status_mesa": "pendente"
+   "liberado": true,
+   "status_mesa": "aprovado (rodada 2 do S05, 04/12)"
   },
   {
    "peca": "R-S36.3",
@@ -560,8 +560,8 @@
    "formato": "story",
    "dia": "seg 14/12",
    "hora": "12h",
-   "liberado": false,
-   "status_mesa": "pendente"
+   "liberado": true,
+   "status_mesa": "aprovado (rodada 2 do S05, 04/12)"
   },
   {
    "peca": "D-C13",
@@ -570,8 +570,8 @@
    "formato": "carrossel",
    "dia": "ter 08/12",
    "hora": "12h30",
-   "liberado": false,
-   "status_mesa": "pendente"
+   "liberado": true,
+   "status_mesa": "aprovado (rodada 2 do S05, 04/12)"
   },
   {
    "peca": "D-R19",
@@ -580,8 +580,8 @@
    "formato": "reel",
    "dia": "qua 09/12",
    "hora": "19h45",
-   "liberado": false,
-   "status_mesa": "pendente"
+   "liberado": true,
+   "status_mesa": "aprovado (rodada 2 do S05, 04/12)"
   },
   {
    "peca": "D-C14",
@@ -590,8 +590,8 @@
    "formato": "carrossel",
    "dia": "qui 10/12",
    "hora": "12h30",
-   "liberado": false,
-   "status_mesa": "pendente"
+   "liberado": true,
+   "status_mesa": "aprovado (rodada 2 do S05, 04/12)"
   },
   {
    "peca": "D-R20",
@@ -600,8 +600,8 @@
    "formato": "reel",
    "dia": "sex 11/12",
    "hora": "19h45",
-   "liberado": false,
-   "status_mesa": "pendente"
+   "liberado": true,
+   "status_mesa": "aprovado (rodada 2 do S05, 04/12)"
   },
   {
    "peca": "D-C15",
@@ -610,8 +610,8 @@
    "formato": "carrossel",
    "dia": "sáb 12/12",
    "hora": "12h30",
-   "liberado": false,
-   "status_mesa": "pendente"
+   "liberado": true,
+   "status_mesa": "aprovado (rodada 2 do S05, 04/12)"
   },
   {
    "peca": "D-R21",
@@ -620,8 +620,8 @@
    "formato": "reel",
    "dia": "dom 13/12",
    "hora": "19h45",
-   "liberado": false,
-   "status_mesa": "pendente"
+   "liberado": true,
+   "status_mesa": "aprovado (rodada 2 do S05, 04/12)"
   },
   {
    "peca": "D-C16",
@@ -630,8 +630,8 @@
    "formato": "carrossel",
    "dia": "seg 14/12",
    "hora": "12h30",
-   "liberado": false,
-   "status_mesa": "pendente"
+   "liberado": true,
+   "status_mesa": "aprovado (rodada 2 do S05, 04/12)"
   },
   {
    "peca": "D-S30.1",
@@ -640,8 +640,8 @@
    "formato": "story",
    "dia": "ter 08/12",
    "hora": "12h",
-   "liberado": false,
-   "status_mesa": "pendente"
+   "liberado": true,
+   "status_mesa": "aprovado (rodada 2 do S05, 04/12)"
   },
   {
    "peca": "D-S30.2",
@@ -650,8 +650,8 @@
    "formato": "story",
    "dia": "ter 08/12",
    "hora": "12h",
-   "liberado": false,
-   "status_mesa": "pendente"
+   "liberado": true,
+   "status_mesa": "aprovado (rodada 2 do S05, 04/12)"
   },
   {
    "peca": "D-S30.3",
@@ -660,8 +660,8 @@
    "formato": "story",
    "dia": "ter 08/12",
    "hora": "12h",
-   "liberado": false,
-   "status_mesa": "pendente"
+   "liberado": true,
+   "status_mesa": "aprovado (rodada 2 do S05, 04/12)"
   },
   {
    "peca": "D-S31.1",
@@ -670,8 +670,8 @@
    "formato": "story",
    "dia": "qua 09/12",
    "hora": "12h",
-   "liberado": false,
-   "status_mesa": "pendente"
+   "liberado": true,
+   "status_mesa": "aprovado (rodada 2 do S05, 04/12)"
   },
   {
    "peca": "D-S31.2",
@@ -680,8 +680,8 @@
    "formato": "story",
    "dia": "qua 09/12",
    "hora": "12h",
-   "liberado": false,
-   "status_mesa": "pendente"
+   "liberado": true,
+   "status_mesa": "aprovado (rodada 2 do S05, 04/12)"
   },
   {
    "peca": "D-S31.3",
@@ -690,8 +690,8 @@
    "formato": "story",
    "dia": "qua 09/12",
    "hora": "12h",
-   "liberado": false,
-   "status_mesa": "pendente"
+   "liberado": true,
+   "status_mesa": "aprovado (rodada 2 do S05, 04/12)"
   },
   {
    "peca": "D-S32.1",
@@ -700,8 +700,8 @@
    "formato": "story",
    "dia": "qui 10/12",
    "hora": "12h",
-   "liberado": false,
-   "status_mesa": "pendente"
+   "liberado": true,
+   "status_mesa": "aprovado (rodada 2 do S05, 04/12)"
   },
   {
    "peca": "D-S32.2",
@@ -710,8 +710,8 @@
    "formato": "story",
    "dia": "qui 10/12",
    "hora": "12h",
-   "liberado": false,
-   "status_mesa": "pendente"
+   "liberado": true,
+   "status_mesa": "aprovado (rodada 2 do S05, 04/12)"
   },
   {
    "peca": "D-S32.3",
@@ -720,8 +720,8 @@
    "formato": "story",
    "dia": "qui 10/12",
    "hora": "12h",
-   "liberado": false,
-   "status_mesa": "pendente"
+   "liberado": true,
+   "status_mesa": "aprovado (rodada 2 do S05, 04/12)"
   },
   {
    "peca": "D-S33.1",
@@ -730,8 +730,8 @@
    "formato": "story",
    "dia": "sex 11/12",
    "hora": "12h",
-   "liberado": false,
-   "status_mesa": "pendente"
+   "liberado": true,
+   "status_mesa": "aprovado (rodada 2 do S05, 04/12)"
   },
   {
    "peca": "D-S33.2",
@@ -740,8 +740,8 @@
    "formato": "story",
    "dia": "sex 11/12",
    "hora": "12h",
-   "liberado": false,
-   "status_mesa": "pendente"
+   "liberado": true,
+   "status_mesa": "aprovado (rodada 2 do S05, 04/12)"
   },
   {
    "peca": "D-S33.3",
@@ -750,8 +750,8 @@
    "formato": "story",
    "dia": "sex 11/12",
    "hora": "12h",
-   "liberado": false,
-   "status_mesa": "pendente"
+   "liberado": true,
+   "status_mesa": "aprovado (rodada 2 do S05, 04/12)"
   },
   {
    "peca": "D-S34.1",
@@ -760,8 +760,8 @@
    "formato": "story",
    "dia": "sáb 12/12",
    "hora": "12h",
-   "liberado": false,
-   "status_mesa": "pendente"
+   "liberado": true,
+   "status_mesa": "aprovado (rodada 2 do S05, 04/12)"
   },
   {
    "peca": "D-S34.2",
@@ -770,8 +770,8 @@
    "formato": "story",
    "dia": "sáb 12/12",
    "hora": "12h",
-   "liberado": false,
-   "status_mesa": "pendente"
+   "liberado": true,
+   "status_mesa": "aprovado (rodada 2 do S05, 04/12)"
   },
   {
    "peca": "D-S34.3",
@@ -780,8 +780,8 @@
    "formato": "story",
    "dia": "sáb 12/12",
    "hora": "12h",
-   "liberado": false,
-   "status_mesa": "pendente"
+   "liberado": true,
+   "status_mesa": "aprovado (rodada 2 do S05, 04/12)"
   },
   {
    "peca": "D-S35.1",
@@ -790,8 +790,8 @@
    "formato": "story",
    "dia": "dom 13/12",
    "hora": "12h",
-   "liberado": false,
-   "status_mesa": "pendente"
+   "liberado": true,
+   "status_mesa": "aprovado (rodada 2 do S05, 04/12)"
   },
   {
    "peca": "D-S35.2",
@@ -800,8 +800,8 @@
    "formato": "story",
    "dia": "dom 13/12",
    "hora": "12h",
-   "liberado": false,
-   "status_mesa": "pendente"
+   "liberado": true,
+   "status_mesa": "aprovado (rodada 2 do S05, 04/12)"
   },
   {
    "peca": "D-S35.3",
@@ -810,8 +810,8 @@
    "formato": "story",
    "dia": "dom 13/12",
    "hora": "12h",
-   "liberado": false,
-   "status_mesa": "pendente"
+   "liberado": true,
+   "status_mesa": "aprovado (rodada 2 do S05, 04/12)"
   },
   {
    "peca": "D-S36.1",
@@ -820,8 +820,8 @@
    "formato": "story",
    "dia": "seg 14/12",
    "hora": "12h",
-   "liberado": false,
-   "status_mesa": "pendente"
+   "liberado": true,
+   "status_mesa": "aprovado (rodada 2 do S05, 04/12)"
   },
   {
    "peca": "D-S36.2",
@@ -830,8 +830,8 @@
    "formato": "story",
    "dia": "seg 14/12",
    "hora": "12h",
-   "liberado": false,
-   "status_mesa": "pendente"
+   "liberado": true,
+   "status_mesa": "aprovado (rodada 2 do S05, 04/12)"
   },
   {
    "peca": "D-S36.3",
@@ -840,8 +840,8 @@
    "formato": "story",
    "dia": "seg 14/12",
    "hora": "12h",
-   "liberado": false,
-   "status_mesa": "pendente"
+   "liberado": true,
+   "status_mesa": "aprovado (rodada 2 do S05, 04/12)"
   },
   {
    "peca": "D-FX1",
@@ -850,8 +850,8 @@
    "formato": "carrossel",
    "dia": "qua 09/12",
    "hora": "12h30",
-   "liberado": false,
-   "status_mesa": "pendente"
+   "liberado": true,
+   "status_mesa": "aprovado (rodada 2 do S05, 04/12)"
   }
  ]
 }
