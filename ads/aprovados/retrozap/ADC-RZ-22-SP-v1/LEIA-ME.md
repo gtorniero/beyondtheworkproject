@@ -1,6 +1,6 @@
 # ADC-RZ-22-SP · Casal · Vocês contra os casais do Brasil (ranking) · SEM preço
 
-> **SEGURAR (04/12/2026).** Sem preço, mas o rodapé da arte diz "Pagamento único · Pix ou cartão" e a copy também; a retrospectiva do casal agora é grátis. Nova versão: ADC-RZ-22-SP-v2 (em aprovação na Mesa), só o rodapé trocado por "A retrospectiva do casal é grátis.". Esta aprovação continua registrada; não subir até o Gui decidir.
+> **SEGURAR (04/12/2026).** Sem preço, mas o rodapé da arte diz "Pagamento único · Pix ou cartão" e a copy também; a retrospectiva do casal agora é grátis. Nova versão: ADC-RZ-22-SP-v2 (aprovada na Mesa em 04/12), só o rodapé trocado por "A retrospectiva do casal é grátis.". Substituída pela nova versão, aprovada em 04/12: NÃO USAR esta.
 
 Versão: ADC-RZ-22-SP-v1 · Retrozap · aprovado na Mesa (rodada 16, 18/11/2026)
 

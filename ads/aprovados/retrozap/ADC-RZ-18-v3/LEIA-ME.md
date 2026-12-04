@@ -1,6 +1,6 @@
 # ADC-RZ-18 · Retrospectiva de casal do seu zap · COM preço (preço depois)
 
-> **NÃO USAR (04/12/2026).** Preço do casal na arte (R$ 13,99, pagamento único). A retrospectiva do casal agora é grátis. Substituta: ADC-RZ-18-SP-v3 (em aprovação na Mesa), mesmo look e formatos, sem preço.
+> **NÃO USAR (04/12/2026).** Preço do casal na arte (R$ 13,99, pagamento único). A retrospectiva do casal agora é grátis. Substituta: ADC-RZ-18-SP-v3 (aprovada na Mesa em 04/12), mesmo look e formatos, sem preço.
 
 Versão: ADC-RZ-18-v3 · Retrozap · aprovado na Mesa (rodada 16, 18/11/2026)
 

@@ -1,6 +1,6 @@
 # ADC-RZ-20-SP · Casal · Quem paga o jantar? O recibo do amor · SEM preço, casal grátis
 
-Versão: ADC-RZ-20-SP-v2 · Retrozap · **EM APROVAÇÃO na Mesa (04/12/2026)**. Substitui a ADC-RZ-20-SP-v1 (aprovada, mas com "Pagamento único" na arte). Não subir nem ativar antes do "Publicar" do Gui.
+Versão: ADC-RZ-20-SP-v2 · Retrozap · **APROVADO na Mesa (rodada 3, 04/12/2026).** Substitui a ADC-RZ-20-SP-v1 (aprovada, mas com "Pagamento único" na arte). Subir e ativar só com ordem do Gui.
 
 - **Objetivo:** Aquisição grátis: a retrospectiva do casal é grátis.
 - **Público:** Casais de 20 a 40 anos (interesses: relacionamento, presentes criativos, aniversário de namoro, Natal).

@@ -1,6 +1,6 @@
 # ADC-RZ-19-SP · Casal · O mapa astral do WhatsApp de vocês · SEM preço
 
-> **SEGURAR (04/12/2026).** Sem preço, mas o rodapé da arte diz "Pagamento único · Pix ou cartão" e a copy também; a retrospectiva do casal agora é grátis. Nova versão: ADC-RZ-19-SP-v3 (em aprovação na Mesa), só o rodapé trocado por "A retrospectiva do casal é grátis.". Esta aprovação continua registrada; não subir até o Gui decidir.
+> **SEGURAR (04/12/2026).** Sem preço, mas o rodapé da arte diz "Pagamento único · Pix ou cartão" e a copy também; a retrospectiva do casal agora é grátis. Nova versão: ADC-RZ-19-SP-v3 (aprovada na Mesa em 04/12), só o rodapé trocado por "A retrospectiva do casal é grátis.". Substituída pela nova versão, aprovada em 04/12: NÃO USAR esta.
 
 Versão: ADC-RZ-19-SP-v2 · Retrozap · **APROVADO na Mesa em 22/11** (CTA maior). Substitui a v1.
 

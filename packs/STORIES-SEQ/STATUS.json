@@ -288,8 +288,8 @@
   },
   {
    "peca": "R-S27",
-   "liberado": false,
-   "status_mesa": "SEGURADO 04/12: o quadro 3 anunciava a retrospectiva do casal como paga (\"Pagamento único\"). O quadro 3 v2 (R-S27-3-v2.png) está na Mesa; a data não mudou. Só liberar com o \"Publicar\" do Gui.",
+   "liberado": true,
+   "status_mesa": "aprovado (rodada 3, 04/12): o quadro 3 agora é o R-S27-3-v2.png (casal grátis). O quadro 3 antigo, com \"Pagamento único\", NÃO USAR.",
    "status_mesa_anterior": "aprovado (rodada 16, 18/11)"
   },
   {
