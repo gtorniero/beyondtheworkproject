@@ -735,10 +735,12 @@ def trava_ritmo(itens: list[dict]) -> None:
     if not RITMO.exists():
         return
     regras = (json.loads(RITMO.read_text(encoding="utf-8")).get("marcas") or {})
-    for marca, r in regras.items():
+    for marca, periodos in regras.items():
+      for r in (periodos if isinstance(periodos, list) else [periodos]):
         ate = dt.date.fromisoformat(r["ate"])
+        de = dt.date.fromisoformat(r["de"]) if r.get("de") else dt.date.min
         dias: dict[tuple, int] = {}
-        for i in sorted((i for i in itens if i["marca"] == marca and i.get("data") and i["data"] <= ate),
+        for i in sorted((i for i in itens if i["marca"] == marca and i.get("data") and de <= i["data"] <= ate),
                         key=lambda i: (i["data"], i.get("quadro", 0), i["peca"])):
             if r.get("sem_voz_ia") and i.get("rotulo_ia"):
                 i["problemas"].append(f"ritmo.json: sem voz de IA no {marca} até {ate:%d/%m} (bloqueio da Meta em 01/12)")
