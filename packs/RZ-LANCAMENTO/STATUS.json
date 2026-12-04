@@ -1,0 +1,167 @@
+{
+ "pack": "RZ-LANCAMENTO",
+ "liberadas": 0,
+ "total": 16,
+ "pecas": [
+  {
+   "peca": "R-T1",
+   "marca": "Retrozap",
+   "formato": "story",
+   "dia": "seg 07/12",
+   "hora": "18h",
+   "versao": "LZ-R-T1-v1",
+   "liberado": false,
+   "status_mesa": "aguardando aprovação na Mesa"
+  },
+  {
+   "peca": "R-T2",
+   "marca": "Retrozap",
+   "formato": "story",
+   "dia": "ter 08/12",
+   "hora": "18h",
+   "versao": "LZ-R-T2-v1",
+   "liberado": false,
+   "status_mesa": "aguardando aprovação na Mesa"
+  },
+  {
+   "peca": "R-L1",
+   "marca": "Retrozap",
+   "formato": "reel",
+   "dia": "qua 09/12",
+   "hora": "19h45",
+   "versao": "LZ-R-L1-v1",
+   "liberado": false,
+   "status_mesa": "aguardando aprovação na Mesa"
+  },
+  {
+   "peca": "R-L2",
+   "marca": "Retrozap",
+   "formato": "carrossel",
+   "dia": "qua 09/12",
+   "hora": "12h30",
+   "versao": "LZ-R-L2-v1",
+   "liberado": false,
+   "status_mesa": "aguardando aprovação na Mesa"
+  },
+  {
+   "peca": "R-LS1",
+   "marca": "Retrozap",
+   "formato": "story",
+   "dia": "qua 09/12",
+   "hora": "12h",
+   "versao": "LZ-R-LS1-v1",
+   "liberado": false,
+   "status_mesa": "aguardando aprovação na Mesa"
+  },
+  {
+   "peca": "R-LS2",
+   "marca": "Retrozap",
+   "formato": "story",
+   "dia": "qua 09/12",
+   "hora": "12h",
+   "versao": "LZ-R-LS2-v1",
+   "liberado": false,
+   "status_mesa": "aguardando aprovação na Mesa"
+  },
+  {
+   "peca": "R-LS3",
+   "marca": "Retrozap",
+   "formato": "story",
+   "dia": "qua 09/12",
+   "hora": "12h",
+   "versao": "LZ-R-LS3-v1",
+   "liberado": false,
+   "status_mesa": "aguardando aprovação na Mesa"
+  },
+  {
+   "peca": "R-LS4",
+   "marca": "Retrozap",
+   "formato": "story",
+   "dia": "qua 09/12",
+   "hora": "12h",
+   "versao": "LZ-R-LS4-v1",
+   "liberado": false,
+   "status_mesa": "aguardando aprovação na Mesa"
+  },
+  {
+   "peca": "R-L3",
+   "marca": "Retrozap",
+   "formato": "reel",
+   "dia": "qui 10/12",
+   "hora": "19h45",
+   "versao": "LZ-R-L3-v1",
+   "liberado": false,
+   "status_mesa": "aguardando aprovação na Mesa"
+  },
+  {
+   "peca": "R-LS5",
+   "marca": "Retrozap",
+   "formato": "story",
+   "dia": "qui 10/12",
+   "hora": "18h",
+   "versao": "LZ-R-LS5-v1",
+   "liberado": false,
+   "status_mesa": "aguardando aprovação na Mesa"
+  },
+  {
+   "peca": "R-L4",
+   "marca": "Retrozap",
+   "formato": "reel",
+   "dia": "sex 11/12",
+   "hora": "19h45",
+   "versao": "LZ-R-L4-v1",
+   "liberado": false,
+   "status_mesa": "aguardando aprovação na Mesa"
+  },
+  {
+   "peca": "R-LS6",
+   "marca": "Retrozap",
+   "formato": "story",
+   "dia": "sex 11/12",
+   "hora": "18h",
+   "versao": "LZ-R-LS6-v1",
+   "liberado": false,
+   "status_mesa": "aguardando aprovação na Mesa"
+  },
+  {
+   "peca": "R-L5",
+   "marca": "Retrozap",
+   "formato": "reel",
+   "dia": "sáb 12/12",
+   "hora": "19h45",
+   "versao": "LZ-R-L5-v1",
+   "liberado": false,
+   "status_mesa": "aguardando aprovação na Mesa"
+  },
+  {
+   "peca": "R-LS7",
+   "marca": "Retrozap",
+   "formato": "story",
+   "dia": "sáb 12/12",
+   "hora": "18h",
+   "versao": "LZ-R-LS7-v1",
+   "liberado": false,
+   "status_mesa": "aguardando aprovação na Mesa"
+  },
+  {
+   "peca": "R-L6",
+   "marca": "Retrozap",
+   "formato": "reel",
+   "dia": "dom 13/12",
+   "hora": "19h45",
+   "versao": "LZ-R-L6-v1",
+   "liberado": false,
+   "status_mesa": "aguardando aprovação na Mesa"
+  },
+  {
+   "peca": "R-LS8",
+   "marca": "Retrozap",
+   "formato": "story",
+   "dia": "dom 13/12",
+   "hora": "18h",
+   "versao": "LZ-R-LS8-v1",
+   "liberado": false,
+   "status_mesa": "aguardando aprovação na Mesa"
+  }
+ ]
+}
