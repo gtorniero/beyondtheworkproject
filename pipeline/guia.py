@@ -53,7 +53,7 @@ def guia_md(P, pack=C.PACK):
     rows = '\n'.join(f"| {DATAS[p['day']]} | {hora(p)} | {p['brand']} | {p['fmt']} | {p['id']} ({p['version'].split('-')[-1]}) | {p['title']} |" for p in linhas(P))
     return f"""# Guia de publicação · Pack Semanal {C.NUM}
 
-Semana de {C.SEMANA_LONGA} (grade de dezembro: carrossel ter, qui, sáb e seg às 12h30; reel qua, sex e dom às 19h45; stories todo dia às 12h).
+Semana de {C.SEMANA_LONGA} (grade de dezembro, S06: Quiddo e SPORT DNA com reel ter, qui, sáb e seg às 19h45 e carrossel qua, sex e dom às 12h30; Retrozap com carrossel qua, sex e dom e reel qui, sáb e seg, porque ter 15/12 já tem o R-R21 do S05; stories todo dia às 12h).
 Quem publica: o Growth, com `growth/postagem/postar.py` (regra do Gui, 22/11). O DOT não recebe mais nada.
 
 ## Onde está tudo
@@ -62,7 +62,7 @@ Quem publica: o Growth, com `growth/postagem/postar.py` (regra do Gui, 22/11). O
 - Só sai peça com `"liberado": true` no STATUS.json, na versão indicada (a Mesa libera peça a peça).
 - Reels: MP4 1080×1920 com música de banco (Mixkit) já no arquivo, sem narração; capa `-capa.png` (arte 4:5 no centro).
 - Stories: cada um é uma sequência de 3 quadros (`<PECA>.1`, `.2`, `.3`), no mesmo horário, sem adesivo (o CTA está na arte).
-- D-FX1 v2 é candidata do S03 (sem decisão): só sai se o Gui aprovar, e é para FIXAR no perfil.
+- Simulações de conversa levam a etiqueta "simulação" e números inventados levam "dados de exemplo" na arte.
 
 ## Regras
 

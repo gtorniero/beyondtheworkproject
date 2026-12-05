@@ -1,0 +1,837 @@
+{
+ "pack": "S06",
+ "liberadas": 0,
+ "total": 83,
+ "pecas": [
+  {
+   "peca": "Q-R20",
+   "versao": "S06-Q-R20-v1",
+   "marca": "Quiddo",
+   "formato": "reel",
+   "dia": "ter 15/12",
+   "hora": "19h45",
+   "liberado": false,
+   "status_mesa": "pendente"
+  },
+  {
+   "peca": "Q-C17",
+   "versao": "S06-Q-C17-v1",
+   "marca": "Quiddo",
+   "formato": "carrossel",
+   "dia": "qua 16/12",
+   "hora": "12h30",
+   "liberado": false,
+   "status_mesa": "pendente"
+  },
+  {
+   "peca": "Q-R21",
+   "versao": "S06-Q-R21-v1",
+   "marca": "Quiddo",
+   "formato": "reel",
+   "dia": "qui 17/12",
+   "hora": "19h45",
+   "liberado": false,
+   "status_mesa": "pendente"
+  },
+  {
+   "peca": "Q-C18",
+   "versao": "S06-Q-C18-v1",
+   "marca": "Quiddo",
+   "formato": "carrossel",
+   "dia": "sex 18/12",
+   "hora": "12h30",
+   "liberado": false,
+   "status_mesa": "pendente"
+  },
+  {
+   "peca": "Q-R22",
+   "versao": "S06-Q-R22-v1",
+   "marca": "Quiddo",
+   "formato": "reel",
+   "dia": "sáb 19/12",
+   "hora": "19h45",
+   "liberado": false,
+   "status_mesa": "pendente"
+  },
+  {
+   "peca": "Q-C19",
+   "versao": "S06-Q-C19-v1",
+   "marca": "Quiddo",
+   "formato": "carrossel",
+   "dia": "dom 20/12",
+   "hora": "12h30",
+   "liberado": false,
+   "status_mesa": "pendente"
+  },
+  {
+   "peca": "Q-R23",
+   "versao": "S06-Q-R23-v1",
+   "marca": "Quiddo",
+   "formato": "reel",
+   "dia": "seg 21/12",
+   "hora": "19h45",
+   "liberado": false,
+   "status_mesa": "pendente"
+  },
+  {
+   "peca": "Q-S35.1",
+   "versao": "S06-Q-S35.1-v1",
+   "marca": "Quiddo",
+   "formato": "story",
+   "dia": "ter 15/12",
+   "hora": "12h",
+   "liberado": false,
+   "status_mesa": "pendente"
+  },
+  {
+   "peca": "Q-S35.2",
+   "versao": "S06-Q-S35.2-v1",
+   "marca": "Quiddo",
+   "formato": "story",
+   "dia": "ter 15/12",
+   "hora": "12h",
+   "liberado": false,
+   "status_mesa": "pendente"
+  },
+  {
+   "peca": "Q-S35.3",
+   "versao": "S06-Q-S35.3-v1",
+   "marca": "Quiddo",
+   "formato": "story",
+   "dia": "ter 15/12",
+   "hora": "12h",
+   "liberado": false,
+   "status_mesa": "pendente"
+  },
+  {
+   "peca": "Q-S36.1",
+   "versao": "S06-Q-S36.1-v1",
+   "marca": "Quiddo",
+   "formato": "story",
+   "dia": "qua 16/12",
+   "hora": "12h",
+   "liberado": false,
+   "status_mesa": "pendente"
+  },
+  {
+   "peca": "Q-S36.2",
+   "versao": "S06-Q-S36.2-v1",
+   "marca": "Quiddo",
+   "formato": "story",
+   "dia": "qua 16/12",
+   "hora": "12h",
+   "liberado": false,
+   "status_mesa": "pendente"
+  },
+  {
+   "peca": "Q-S36.3",
+   "versao": "S06-Q-S36.3-v1",
+   "marca": "Quiddo",
+   "formato": "story",
+   "dia": "qua 16/12",
+   "hora": "12h",
+   "liberado": false,
+   "status_mesa": "pendente"
+  },
+  {
+   "peca": "Q-S37.1",
+   "versao": "S06-Q-S37.1-v1",
+   "marca": "Quiddo",
+   "formato": "story",
+   "dia": "qui 17/12",
+   "hora": "12h",
+   "liberado": false,
+   "status_mesa": "pendente"
+  },
+  {
+   "peca": "Q-S37.2",
+   "versao": "S06-Q-S37.2-v1",
+   "marca": "Quiddo",
+   "formato": "story",
+   "dia": "qui 17/12",
+   "hora": "12h",
+   "liberado": false,
+   "status_mesa": "pendente"
+  },
+  {
+   "peca": "Q-S37.3",
+   "versao": "S06-Q-S37.3-v1",
+   "marca": "Quiddo",
+   "formato": "story",
+   "dia": "qui 17/12",
+   "hora": "12h",
+   "liberado": false,
+   "status_mesa": "pendente"
+  },
+  {
+   "peca": "Q-S38.1",
+   "versao": "S06-Q-S38.1-v1",
+   "marca": "Quiddo",
+   "formato": "story",
+   "dia": "sex 18/12",
+   "hora": "12h",
+   "liberado": false,
+   "status_mesa": "pendente"
+  },
+  {
+   "peca": "Q-S38.2",
+   "versao": "S06-Q-S38.2-v1",
+   "marca": "Quiddo",
+   "formato": "story",
+   "dia": "sex 18/12",
+   "hora": "12h",
+   "liberado": false,
+   "status_mesa": "pendente"
+  },
+  {
+   "peca": "Q-S38.3",
+   "versao": "S06-Q-S38.3-v1",
+   "marca": "Quiddo",
+   "formato": "story",
+   "dia": "sex 18/12",
+   "hora": "12h",
+   "liberado": false,
+   "status_mesa": "pendente"
+  },
+  {
+   "peca": "Q-S39.1",
+   "versao": "S06-Q-S39.1-v1",
+   "marca": "Quiddo",
+   "formato": "story",
+   "dia": "sáb 19/12",
+   "hora": "12h",
+   "liberado": false,
+   "status_mesa": "pendente"
+  },
+  {
+   "peca": "Q-S39.2",
+   "versao": "S06-Q-S39.2-v1",
+   "marca": "Quiddo",
+   "formato": "story",
+   "dia": "sáb 19/12",
+   "hora": "12h",
+   "liberado": false,
+   "status_mesa": "pendente"
+  },
+  {
+   "peca": "Q-S39.3",
+   "versao": "S06-Q-S39.3-v1",
+   "marca": "Quiddo",
+   "formato": "story",
+   "dia": "sáb 19/12",
+   "hora": "12h",
+   "liberado": false,
+   "status_mesa": "pendente"
+  },
+  {
+   "peca": "Q-S40.1",
+   "versao": "S06-Q-S40.1-v1",
+   "marca": "Quiddo",
+   "formato": "story",
+   "dia": "dom 20/12",
+   "hora": "12h",
+   "liberado": false,
+   "status_mesa": "pendente"
+  },
+  {
+   "peca": "Q-S40.2",
+   "versao": "S06-Q-S40.2-v1",
+   "marca": "Quiddo",
+   "formato": "story",
+   "dia": "dom 20/12",
+   "hora": "12h",
+   "liberado": false,
+   "status_mesa": "pendente"
+  },
+  {
+   "peca": "Q-S40.3",
+   "versao": "S06-Q-S40.3-v1",
+   "marca": "Quiddo",
+   "formato": "story",
+   "dia": "dom 20/12",
+   "hora": "12h",
+   "liberado": false,
+   "status_mesa": "pendente"
+  },
+  {
+   "peca": "Q-S41.1",
+   "versao": "S06-Q-S41.1-v1",
+   "marca": "Quiddo",
+   "formato": "story",
+   "dia": "seg 21/12",
+   "hora": "12h",
+   "liberado": false,
+   "status_mesa": "pendente"
+  },
+  {
+   "peca": "Q-S41.2",
+   "versao": "S06-Q-S41.2-v1",
+   "marca": "Quiddo",
+   "formato": "story",
+   "dia": "seg 21/12",
+   "hora": "12h",
+   "liberado": false,
+   "status_mesa": "pendente"
+  },
+  {
+   "peca": "Q-S41.3",
+   "versao": "S06-Q-S41.3-v1",
+   "marca": "Quiddo",
+   "formato": "story",
+   "dia": "seg 21/12",
+   "hora": "12h",
+   "liberado": false,
+   "status_mesa": "pendente"
+  },
+  {
+   "peca": "R-C17",
+   "versao": "S06-R-C17-v1",
+   "marca": "Retrozap",
+   "formato": "carrossel",
+   "dia": "qua 16/12",
+   "hora": "12h30",
+   "liberado": false,
+   "status_mesa": "pendente"
+  },
+  {
+   "peca": "R-R22",
+   "versao": "S06-R-R22-v1",
+   "marca": "Retrozap",
+   "formato": "reel",
+   "dia": "qui 17/12",
+   "hora": "19h45",
+   "liberado": false,
+   "status_mesa": "pendente"
+  },
+  {
+   "peca": "R-C18",
+   "versao": "S06-R-C18-v1",
+   "marca": "Retrozap",
+   "formato": "carrossel",
+   "dia": "sex 18/12",
+   "hora": "12h30",
+   "liberado": false,
+   "status_mesa": "pendente"
+  },
+  {
+   "peca": "R-R23",
+   "versao": "S06-R-R23-v1",
+   "marca": "Retrozap",
+   "formato": "reel",
+   "dia": "sáb 19/12",
+   "hora": "19h45",
+   "liberado": false,
+   "status_mesa": "pendente"
+  },
+  {
+   "peca": "R-C19",
+   "versao": "S06-R-C19-v1",
+   "marca": "Retrozap",
+   "formato": "carrossel",
+   "dia": "dom 20/12",
+   "hora": "12h30",
+   "liberado": false,
+   "status_mesa": "pendente"
+  },
+  {
+   "peca": "R-R24",
+   "versao": "S06-R-R24-v1",
+   "marca": "Retrozap",
+   "formato": "reel",
+   "dia": "seg 21/12",
+   "hora": "19h45",
+   "liberado": false,
+   "status_mesa": "pendente"
+  },
+  {
+   "peca": "R-S37.1",
+   "versao": "S06-R-S37.1-v1",
+   "marca": "Retrozap",
+   "formato": "story",
+   "dia": "ter 15/12",
+   "hora": "12h",
+   "liberado": false,
+   "status_mesa": "pendente"
+  },
+  {
+   "peca": "R-S37.2",
+   "versao": "S06-R-S37.2-v1",
+   "marca": "Retrozap",
+   "formato": "story",
+   "dia": "ter 15/12",
+   "hora": "12h",
+   "liberado": false,
+   "status_mesa": "pendente"
+  },
+  {
+   "peca": "R-S37.3",
+   "versao": "S06-R-S37.3-v1",
+   "marca": "Retrozap",
+   "formato": "story",
+   "dia": "ter 15/12",
+   "hora": "12h",
+   "liberado": false,
+   "status_mesa": "pendente"
+  },
+  {
+   "peca": "R-S38.1",
+   "versao": "S06-R-S38.1-v1",
+   "marca": "Retrozap",
+   "formato": "story",
+   "dia": "qua 16/12",
+   "hora": "12h",
+   "liberado": false,
+   "status_mesa": "pendente"
+  },
+  {
+   "peca": "R-S38.2",
+   "versao": "S06-R-S38.2-v1",
+   "marca": "Retrozap",
+   "formato": "story",
+   "dia": "qua 16/12",
+   "hora": "12h",
+   "liberado": false,
+   "status_mesa": "pendente"
+  },
+  {
+   "peca": "R-S38.3",
+   "versao": "S06-R-S38.3-v1",
+   "marca": "Retrozap",
+   "formato": "story",
+   "dia": "qua 16/12",
+   "hora": "12h",
+   "liberado": false,
+   "status_mesa": "pendente"
+  },
+  {
+   "peca": "R-S39.1",
+   "versao": "S06-R-S39.1-v1",
+   "marca": "Retrozap",
+   "formato": "story",
+   "dia": "qui 17/12",
+   "hora": "12h",
+   "liberado": false,
+   "status_mesa": "pendente"
+  },
+  {
+   "peca": "R-S39.2",
+   "versao": "S06-R-S39.2-v1",
+   "marca": "Retrozap",
+   "formato": "story",
+   "dia": "qui 17/12",
+   "hora": "12h",
+   "liberado": false,
+   "status_mesa": "pendente"
+  },
+  {
+   "peca": "R-S39.3",
+   "versao": "S06-R-S39.3-v1",
+   "marca": "Retrozap",
+   "formato": "story",
+   "dia": "qui 17/12",
+   "hora": "12h",
+   "liberado": false,
+   "status_mesa": "pendente"
+  },
+  {
+   "peca": "R-S40.1",
+   "versao": "S06-R-S40.1-v1",
+   "marca": "Retrozap",
+   "formato": "story",
+   "dia": "sex 18/12",
+   "hora": "12h",
+   "liberado": false,
+   "status_mesa": "pendente"
+  },
+  {
+   "peca": "R-S40.2",
+   "versao": "S06-R-S40.2-v1",
+   "marca": "Retrozap",
+   "formato": "story",
+   "dia": "sex 18/12",
+   "hora": "12h",
+   "liberado": false,
+   "status_mesa": "pendente"
+  },
+  {
+   "peca": "R-S40.3",
+   "versao": "S06-R-S40.3-v1",
+   "marca": "Retrozap",
+   "formato": "story",
+   "dia": "sex 18/12",
+   "hora": "12h",
+   "liberado": false,
+   "status_mesa": "pendente"
+  },
+  {
+   "peca": "R-S41.1",
+   "versao": "S06-R-S41.1-v1",
+   "marca": "Retrozap",
+   "formato": "story",
+   "dia": "sáb 19/12",
+   "hora": "12h",
+   "liberado": false,
+   "status_mesa": "pendente"
+  },
+  {
+   "peca": "R-S41.2",
+   "versao": "S06-R-S41.2-v1",
+   "marca": "Retrozap",
+   "formato": "story",
+   "dia": "sáb 19/12",
+   "hora": "12h",
+   "liberado": false,
+   "status_mesa": "pendente"
+  },
+  {
+   "peca": "R-S41.3",
+   "versao": "S06-R-S41.3-v1",
+   "marca": "Retrozap",
+   "formato": "story",
+   "dia": "sáb 19/12",
+   "hora": "12h",
+   "liberado": false,
+   "status_mesa": "pendente"
+  },
+  {
+   "peca": "R-S42.1",
+   "versao": "S06-R-S42.1-v1",
+   "marca": "Retrozap",
+   "formato": "story",
+   "dia": "dom 20/12",
+   "hora": "12h",
+   "liberado": false,
+   "status_mesa": "pendente"
+  },
+  {
+   "peca": "R-S42.2",
+   "versao": "S06-R-S42.2-v1",
+   "marca": "Retrozap",
+   "formato": "story",
+   "dia": "dom 20/12",
+   "hora": "12h",
+   "liberado": false,
+   "status_mesa": "pendente"
+  },
+  {
+   "peca": "R-S42.3",
+   "versao": "S06-R-S42.3-v1",
+   "marca": "Retrozap",
+   "formato": "story",
+   "dia": "dom 20/12",
+   "hora": "12h",
+   "liberado": false,
+   "status_mesa": "pendente"
+  },
+  {
+   "peca": "R-S43.1",
+   "versao": "S06-R-S43.1-v1",
+   "marca": "Retrozap",
+   "formato": "story",
+   "dia": "seg 21/12",
+   "hora": "12h",
+   "liberado": false,
+   "status_mesa": "pendente"
+  },
+  {
+   "peca": "R-S43.2",
+   "versao": "S06-R-S43.2-v1",
+   "marca": "Retrozap",
+   "formato": "story",
+   "dia": "seg 21/12",
+   "hora": "12h",
+   "liberado": false,
+   "status_mesa": "pendente"
+  },
+  {
+   "peca": "R-S43.3",
+   "versao": "S06-R-S43.3-v1",
+   "marca": "Retrozap",
+   "formato": "story",
+   "dia": "seg 21/12",
+   "hora": "12h",
+   "liberado": false,
+   "status_mesa": "pendente"
+  },
+  {
+   "peca": "D-R22",
+   "versao": "S06-D-R22-v1",
+   "marca": "SPORT DNA",
+   "formato": "reel",
+   "dia": "ter 15/12",
+   "hora": "19h45",
+   "liberado": false,
+   "status_mesa": "pendente"
+  },
+  {
+   "peca": "D-C17",
+   "versao": "S06-D-C17-v1",
+   "marca": "SPORT DNA",
+   "formato": "carrossel",
+   "dia": "qua 16/12",
+   "hora": "12h30",
+   "liberado": false,
+   "status_mesa": "pendente"
+  },
+  {
+   "peca": "D-R23",
+   "versao": "S06-D-R23-v1",
+   "marca": "SPORT DNA",
+   "formato": "reel",
+   "dia": "qui 17/12",
+   "hora": "19h45",
+   "liberado": false,
+   "status_mesa": "pendente"
+  },
+  {
+   "peca": "D-C18",
+   "versao": "S06-D-C18-v1",
+   "marca": "SPORT DNA",
+   "formato": "carrossel",
+   "dia": "sex 18/12",
+   "hora": "12h30",
+   "liberado": false,
+   "status_mesa": "pendente"
+  },
+  {
+   "peca": "D-R24",
+   "versao": "S06-D-R24-v1",
+   "marca": "SPORT DNA",
+   "formato": "reel",
+   "dia": "sáb 19/12",
+   "hora": "19h45",
+   "liberado": false,
+   "status_mesa": "pendente"
+  },
+  {
+   "peca": "D-C19",
+   "versao": "S06-D-C19-v1",
+   "marca": "SPORT DNA",
+   "formato": "carrossel",
+   "dia": "dom 20/12",
+   "hora": "12h30",
+   "liberado": false,
+   "status_mesa": "pendente"
+  },
+  {
+   "peca": "D-R25",
+   "versao": "S06-D-R25-v1",
+   "marca": "SPORT DNA",
+   "formato": "reel",
+   "dia": "seg 21/12",
+   "hora": "19h45",
+   "liberado": false,
+   "status_mesa": "pendente"
+  },
+  {
+   "peca": "D-S37.1",
+   "versao": "S06-D-S37.1-v1",
+   "marca": "SPORT DNA",
+   "formato": "story",
+   "dia": "ter 15/12",
+   "hora": "12h",
+   "liberado": false,
+   "status_mesa": "pendente"
+  },
+  {
+   "peca": "D-S37.2",
+   "versao": "S06-D-S37.2-v1",
+   "marca": "SPORT DNA",
+   "formato": "story",
+   "dia": "ter 15/12",
+   "hora": "12h",
+   "liberado": false,
+   "status_mesa": "pendente"
+  },
+  {
+   "peca": "D-S37.3",
+   "versao": "S06-D-S37.3-v1",
+   "marca": "SPORT DNA",
+   "formato": "story",
+   "dia": "ter 15/12",
+   "hora": "12h",
+   "liberado": false,
+   "status_mesa": "pendente"
+  },
+  {
+   "peca": "D-S38.1",
+   "versao": "S06-D-S38.1-v1",
+   "marca": "SPORT DNA",
+   "formato": "story",
+   "dia": "qua 16/12",
+   "hora": "12h",
+   "liberado": false,
+   "status_mesa": "pendente"
+  },
+  {
+   "peca": "D-S38.2",
+   "versao": "S06-D-S38.2-v1",
+   "marca": "SPORT DNA",
+   "formato": "story",
+   "dia": "qua 16/12",
+   "hora": "12h",
+   "liberado": false,
+   "status_mesa": "pendente"
+  },
+  {
+   "peca": "D-S38.3",
+   "versao": "S06-D-S38.3-v1",
+   "marca": "SPORT DNA",
+   "formato": "story",
+   "dia": "qua 16/12",
+   "hora": "12h",
+   "liberado": false,
+   "status_mesa": "pendente"
+  },
+  {
+   "peca": "D-S39.1",
+   "versao": "S06-D-S39.1-v1",
+   "marca": "SPORT DNA",
+   "formato": "story",
+   "dia": "qui 17/12",
+   "hora": "12h",
+   "liberado": false,
+   "status_mesa": "pendente"
+  },
+  {
+   "peca": "D-S39.2",
+   "versao": "S06-D-S39.2-v1",
+   "marca": "SPORT DNA",
+   "formato": "story",
+   "dia": "qui 17/12",
+   "hora": "12h",
+   "liberado": false,
+   "status_mesa": "pendente"
+  },
+  {
+   "peca": "D-S39.3",
+   "versao": "S06-D-S39.3-v1",
+   "marca": "SPORT DNA",
+   "formato": "story",
+   "dia": "qui 17/12",
+   "hora": "12h",
+   "liberado": false,
+   "status_mesa": "pendente"
+  },
+  {
+   "peca": "D-S40.1",
+   "versao": "S06-D-S40.1-v1",
+   "marca": "SPORT DNA",
+   "formato": "story",
+   "dia": "sex 18/12",
+   "hora": "12h",
+   "liberado": false,
+   "status_mesa": "pendente"
+  },
+  {
+   "peca": "D-S40.2",
+   "versao": "S06-D-S40.2-v1",
+   "marca": "SPORT DNA",
+   "formato": "story",
+   "dia": "sex 18/12",
+   "hora": "12h",
+   "liberado": false,
+   "status_mesa": "pendente"
+  },
+  {
+   "peca": "D-S40.3",
+   "versao": "S06-D-S40.3-v1",
+   "marca": "SPORT DNA",
+   "formato": "story",
+   "dia": "sex 18/12",
+   "hora": "12h",
+   "liberado": false,
+   "status_mesa": "pendente"
+  },
+  {
+   "peca": "D-S41.1",
+   "versao": "S06-D-S41.1-v1",
+   "marca": "SPORT DNA",
+   "formato": "story",
+   "dia": "sáb 19/12",
+   "hora": "12h",
+   "liberado": false,
+   "status_mesa": "pendente"
+  },
+  {
+   "peca": "D-S41.2",
+   "versao": "S06-D-S41.2-v1",
+   "marca": "SPORT DNA",
+   "formato": "story",
+   "dia": "sáb 19/12",
+   "hora": "12h",
+   "liberado": false,
+   "status_mesa": "pendente"
+  },
+  {
+   "peca": "D-S41.3",
+   "versao": "S06-D-S41.3-v1",
+   "marca": "SPORT DNA",
+   "formato": "story",
+   "dia": "sáb 19/12",
+   "hora": "12h",
+   "liberado": false,
+   "status_mesa": "pendente"
+  },
+  {
+   "peca": "D-S42.1",
+   "versao": "S06-D-S42.1-v1",
+   "marca": "SPORT DNA",
+   "formato": "story",
+   "dia": "dom 20/12",
+   "hora": "12h",
+   "liberado": false,
+   "status_mesa": "pendente"
+  },
+  {
+   "peca": "D-S42.2",
+   "versao": "S06-D-S42.2-v1",
+   "marca": "SPORT DNA",
+   "formato": "story",
+   "dia": "dom 20/12",
+   "hora": "12h",
+   "liberado": false,
+   "status_mesa": "pendente"
+  },
+  {
+   "peca": "D-S42.3",
+   "versao": "S06-D-S42.3-v1",
+   "marca": "SPORT DNA",
+   "formato": "story",
+   "dia": "dom 20/12",
+   "hora": "12h",
+   "liberado": false,
+   "status_mesa": "pendente"
+  },
+  {
+   "peca": "D-S43.1",
+   "versao": "S06-D-S43.1-v1",
+   "marca": "SPORT DNA",
+   "formato": "story",
+   "dia": "seg 21/12",
+   "hora": "12h",
+   "liberado": false,
+   "status_mesa": "pendente"
+  },
+  {
+   "peca": "D-S43.2",
+   "versao": "S06-D-S43.2-v1",
+   "marca": "SPORT DNA",
+   "formato": "story",
+   "dia": "seg 21/12",
+   "hora": "12h",
+   "liberado": false,
+   "status_mesa": "pendente"
+  },
+  {
+   "peca": "D-S43.3",
+   "versao": "S06-D-S43.3-v1",
+   "marca": "SPORT DNA",
+   "formato": "story",
+   "dia": "seg 21/12",
+   "hora": "12h",
+   "liberado": false,
+   "status_mesa": "pendente"
+  }
+ ]
+}

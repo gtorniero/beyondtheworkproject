@@ -78,7 +78,7 @@ mkdir -p out && cp state/*.json out/
 3. Mova o código do pack anterior para `pipeline/arquivo/SNN/` e o estado para `pipeline/state/SNN/`. Em `common.py`, mude `PACK`, `NUM`, `SEMANA`, `SEMANA_LONGA`, `PREV`, `DIAS` e `DATAS` (guia e Mesa leem daí). Escreva as peças em `pipeline/<marca>.py`, seguindo o padrão do S01 (funções por peça, `piece(...)` com id, fmt, day, slot, título, legenda e notas).
 4. Use só dado verdadeiro:
    - Quiddo: CTA "Faça o seu. Teste grátis.", nunca "até 10 pessoas".
-   - Retrozap: dados de exemplo só "Turma do Churras" e "Dani & Cris", com etiqueta.
+   - Retrozap: dados de exemplo só "Turma do Churras" e "Dani & Cris". Etiqueta na tela: desde 04/12 o Gui pediu para tirar "simulação · nomes de exemplo"/"dados de exemplo" da arte (palavras proibidas na tela; ver s05_sem_etiqueta.py); nomes e números seguem fictícios.
    - SPORT DNA: números conferidos no site (repo gtorniero/sportdna).
 5. Pré-visualize com `preview.py`, corrija sobreposições e renderize tudo (em 2 partes paralelas).
 6. Rode `make_tool.py` e republique a Mesa. A Mesa mostra o pack novo; as decisões do S01 continuam no banco.
