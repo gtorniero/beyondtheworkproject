@@ -4284,6 +4284,73 @@
    "permalink": "https://www.instagram.com/stories/sportdna.app/4046237531980670326",
    "container_id": "17931286077281754",
    "publicado_em": "2026-12-06T11:58:49-03:00"
+  },
+  {
+   "marca": "retrozap",
+   "peca": "R-C12",
+   "versao": "S04-R-C12-v3",
+   "pack": "S04",
+   "formato": "carrossel",
+   "plataforma": "instagram",
+   "agendado": "2026-12-06T12:30:00-03:00",
+   "blobs": [
+    "c05ab2261f4a3a44abc23585afb3ecd135bb1cd2",
+    "50affaa8b85b6e19a82d340e7a97685eeabf168e",
+    "b964bc406abe86c734192d6fcd52cf6b14ccc141",
+    "e3f668bb5f0f7244a2a8bcb1fc6597881f8e4c28",
+    "ef4497b78c408eef038692fb0e5079759f582399"
+   ],
+   "status": "publicado",
+   "media_id": "18108326804027089",
+   "permalink": "https://www.instagram.com/p/DgnMDvPGEZ0/",
+   "container_id": "17910555753396278",
+   "publicado_em": "2026-12-06T12:35:12-03:00"
+  },
+  {
+   "marca": "quiddo",
+   "peca": "Q-C12",
+   "versao": "S04-Q-C12-v3",
+   "pack": "S04",
+   "formato": "carrossel",
+   "plataforma": "instagram",
+   "agendado": "2026-12-06T12:30:00-03:00",
+   "blobs": [
+    "45c1804e94b719613d61d05abf45f79321df4a06",
+    "a45d0c533c94317b10848a308526e2435386add4",
+    "4a9f8be4e1b6b81ebe4269ae5064cc095492d04e",
+    "4f3b1337a7742f9c0dd9dc64a938ca85647fa6c7",
+    "d4bbae85d412e8064f86a79c668edd9c15590628",
+    "d6c59be09a852f911db68b21a23dab2db59e209c",
+    "0ef87e90d553a5653f777d758f6f4f6a0b05c16a"
+   ],
+   "status": "publicado",
+   "media_id": "18124593695122126",
+   "permalink": "https://www.instagram.com/p/DgnMILGCfJ6/",
+   "container_id": "18134204014855686",
+   "publicado_em": "2026-12-06T12:35:48-03:00"
+  },
+  {
+   "marca": "sportdna",
+   "peca": "D-C12",
+   "versao": "S04-D-C12-v2",
+   "pack": "S04",
+   "formato": "carrossel",
+   "plataforma": "instagram",
+   "agendado": "2026-12-06T12:30:00-03:00",
+   "blobs": [
+    "d66b730d160512b36956015766c6d02b2365587a",
+    "27898a911c2755af35ad7f99f67ea061987e328e",
+    "04f7722e1755df18489e21ef1507992c70a726f9",
+    "361837183c210210f6fd5890b8a7cc52b20c0367",
+    "72ab3edebfc284d4b8787e4f8911169d6616c575",
+    "9330a8151cd46b778d73f5f29b2dc00fb3202b28",
+    "44a41709a6789ffb826b8841fc926de39f5d90be"
+   ],
+   "status": "publicado",
+   "media_id": "18041529812891381",
+   "permalink": "https://www.instagram.com/p/DgnMNDsj_vM/",
+   "container_id": "17931291621281754",
+   "publicado_em": "2026-12-06T12:36:28-03:00"
   }
  ]
 }
