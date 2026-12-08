@@ -4673,6 +4673,23 @@
    "permalink": "https://www.instagram.com/p/DgsVudPDFWz/",
    "container_id": "17931649500281754",
    "publicado_em": "2026-12-08T12:35:52-03:00"
+  },
+  {
+   "marca": "retrozap",
+   "peca": "R-T2",
+   "versao": "LZ-R-T2-v1",
+   "pack": "RZ-LANCAMENTO",
+   "formato": "story",
+   "plataforma": "instagram",
+   "agendado": "2026-12-08T18:00:00-03:00",
+   "blobs": [
+    "64c7e4e07fb026d04d4891110db00e5e0d26366c"
+   ],
+   "status": "publicado",
+   "media_id": "17930742945442345",
+   "permalink": "https://www.instagram.com/stories/retrozap.app/4047871287912904492",
+   "container_id": "17911094337396278",
+   "publicado_em": "2026-12-08T18:04:48-03:00"
   }
  ]
 }
