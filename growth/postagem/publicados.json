@@ -4627,6 +4627,52 @@
    "permalink": "https://www.instagram.com/stories/sportdna.app/4047686924814385268",
    "container_id": "17931643488281754",
    "publicado_em": "2026-12-08T11:58:32-03:00"
+  },
+  {
+   "marca": "quiddo",
+   "peca": "Q-C13",
+   "versao": "S05-Q-C13-v1",
+   "pack": "S05",
+   "formato": "carrossel",
+   "plataforma": "instagram",
+   "agendado": "2026-12-08T12:30:00-03:00",
+   "blobs": [
+    "b2ede65ccbff56aaf09cec51e8373b6248ca6222",
+    "57735d810a86b6389c3c4b2cc65e3420ab45582e",
+    "e8209e797b9e77994de6f57797c0949bc1fd9e55",
+    "39c172ff0ececc36889dea627ade57194eff943a",
+    "f2a8abd2aea7a51a4b715ac075a1d7acc27781ca",
+    "82e4e3d4782e717bf04db413955beb75a993a97c",
+    "c7559df9c9fff140842c51b4ea9f2861b5e1d830",
+    "3c159bc0b7991065dc9047eab89e8bc2a7af1e81"
+   ],
+   "status": "publicado",
+   "media_id": "17980717325933799",
+   "permalink": "https://www.instagram.com/p/DgsVqQHF4-H/",
+   "container_id": "18134394250855686",
+   "publicado_em": "2026-12-08T12:35:17-03:00"
+  },
+  {
+   "marca": "sportdna",
+   "peca": "D-C13",
+   "versao": "S05-D-C13-v2",
+   "pack": "S05",
+   "formato": "carrossel",
+   "plataforma": "instagram",
+   "agendado": "2026-12-08T12:30:00-03:00",
+   "blobs": [
+    "004a413e4e80e156bcc1dd82d81d22905805993c",
+    "7628a117d6f7af26db9f87dc75b7c646b148fa51",
+    "127e732849a736616fb22d44e76341510653226e",
+    "826d1405044189bbd0f299f9b1c8c0b29cafceab",
+    "31b6d1bf25dcfc62e8d7c2ab253ff5198e79d163",
+    "98a23fabe79c71b047b4266e5ca4e2e83f3687c9"
+   ],
+   "status": "publicado",
+   "media_id": "18111206227967775",
+   "permalink": "https://www.instagram.com/p/DgsVudPDFWz/",
+   "container_id": "17931649500281754",
+   "publicado_em": "2026-12-08T12:35:52-03:00"
   }
  ]
 }
