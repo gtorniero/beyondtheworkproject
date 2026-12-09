@@ -1,7 +1,7 @@
 {
  "pack": "RZ-LANCAMENTO",
- "liberadas": 11,
- "total": 16,
+ "liberadas": 16,
+ "total": 21,
  "pecas": [
   {
    "peca": "R-T1",
@@ -162,6 +162,66 @@
    "versao": "LZ-R-LS8-v1",
    "liberado": true,
    "status_mesa": "aprovado (rodada 2 do S05, 04/12)"
+  },
+  {
+   "peca": "R-LC-GRUPO",
+   "marca": "Retrozap",
+   "formato": "carrossel",
+   "dia": "a definir pelo Growth",
+   "hora": "a definir",
+   "versao": "R-LC-GRUPO-v1",
+   "liberado": true,
+   "status_mesa": "aprovado (rodada 1 do S06, 09/12)",
+   "arquivos": "carrosseis/R-LC-GRUPO-01..10.png",
+   "legenda": "carrosseis/LEIA-ME.md"
+  },
+  {
+   "peca": "R-LC-CASAL",
+   "marca": "Retrozap",
+   "formato": "carrossel",
+   "dia": "a definir pelo Growth",
+   "hora": "a definir",
+   "versao": "R-LC-CASAL-v1",
+   "liberado": true,
+   "status_mesa": "aprovado (rodada 1 do S06, 09/12)",
+   "arquivos": "carrosseis/R-LC-CASAL-01..09.png",
+   "legenda": "carrosseis/LEIA-ME.md"
+  },
+  {
+   "peca": "WA-ANO",
+   "marca": "Retrozap",
+   "formato": "reel",
+   "dia": "a definir pelo Growth",
+   "hora": "a definir",
+   "versao": "WA-ANO-v7",
+   "liberado": true,
+   "status_mesa": "aprovado (rodada 1 do S06, 09/12)",
+   "arquivos": "whatsapp/WA-ANO-master-1080x1920.mp4 (Reel que fala dos dois)",
+   "legenda": "whatsapp/LEIA-ME.md"
+  },
+  {
+   "peca": "WA-GRUPO",
+   "marca": "Retrozap",
+   "formato": "reel",
+   "dia": "a definir pelo Growth",
+   "hora": "a definir",
+   "versao": "WA-GRUPO-v7",
+   "liberado": true,
+   "status_mesa": "aprovado (rodada 1 do S06, 09/12)",
+   "arquivos": "whatsapp/WA-GRUPO-master-1080x1920.mp4",
+   "legenda": "whatsapp/LEIA-ME.md"
+  },
+  {
+   "peca": "WA-CASAL",
+   "marca": "Retrozap",
+   "formato": "reel",
+   "dia": "a definir pelo Growth",
+   "hora": "a definir",
+   "versao": "WA-CASAL-v7",
+   "liberado": true,
+   "status_mesa": "aprovado (rodada 1 do S06, 09/12)",
+   "arquivos": "whatsapp/WA-CASAL-master-1080x1920.mp4",
+   "legenda": "whatsapp/LEIA-ME.md"
   }
  ]
 }

@@ -1,4 +1,4 @@
-# Retrozap · carrosséis de lançamento (grupo e casal) · EM APROVAÇÃO na Mesa
+# Retrozap · carrosséis de lançamento (grupo e casal) · APROVADO na Mesa (rodada 1 do S06, 09/12)
 
 Pedido no chat (08/12) para o lançamento de quarta, 09/12: um carrossel de grupos e um de casais, no mesmo look dos Reels de lançamento (v7). Os dois mostram o passo a passo, como sai a retrospectiva e os cards ilustrados. Junto com eles vai o Reel que fala dos dois, que já está pronto: o **WA-ANO v7** (pasta `../whatsapp`).
 
