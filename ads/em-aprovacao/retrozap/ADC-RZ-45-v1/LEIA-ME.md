@@ -11,5 +11,5 @@ Versão: ADC-RZ-45-v1 · Retrozap · **EM PRODUÇÃO / para a Mesa** (pedido do 
 - Sem preço. As imagens do recibo, placar, boletim e mapa astral aparecem como exemplo; a copy não diz que elas são grátis.
 
 ## Arquivos
--  (1080×1350)
--  (1080×1920)
+- `ADC-RZ-45-v1_feed-4x5.png` (1080×1350)
+- `ADC-RZ-45-v1_stories-reels-9x16.png` (1080×1920)
