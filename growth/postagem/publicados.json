@@ -5120,6 +5120,77 @@
    "permalink": "https://www.instagram.com/stories/sportdna.app/4049136937524831815",
    "container_id": "17931997137281754",
    "publicado_em": "2026-12-10T11:59:29-03:00"
+  },
+  {
+   "marca": "retrozap",
+   "peca": "R-LC-CASAL",
+   "versao": "R-LC-CASAL-v1",
+   "pack": "RZ-LANCAMENTO",
+   "formato": "carrossel",
+   "plataforma": "instagram",
+   "agendado": "2026-12-10T12:30:00-03:00",
+   "blobs": [
+    "372dce6b0b395edd6a982ee2997488464747075f",
+    "8dc6bd27e89fc7ed586c25ebbc6ebc877c662904",
+    "3bc27a43b4e2cac813b2431717ef43991d58b2c9",
+    "3a21778a4e8d1baacbc6d9943b9664b9a5ef163b",
+    "26609ce1f8d0320bf0847f0c14f5417de42ac90e",
+    "6d29294044c9d523e8310bbbd7d3de19132c587a",
+    "921f88a9106771a4ff936f0cc516708416f00fe1",
+    "bd5017693be57181bf847c44cf3879ef74607123",
+    "aed44248e795055a58fc02ec0745ada2bfe6be08"
+   ],
+   "status": "publicado",
+   "media_id": "18098568314681318",
+   "permalink": "https://www.instagram.com/p/DgxfQ_IDBN1/",
+   "container_id": "17911483134396278",
+   "publicado_em": "2026-12-10T12:35:24-03:00"
+  },
+  {
+   "marca": "quiddo",
+   "peca": "Q-C14",
+   "versao": "S05-Q-C14-v1",
+   "pack": "S05",
+   "formato": "carrossel",
+   "plataforma": "instagram",
+   "agendado": "2026-12-10T12:30:00-03:00",
+   "blobs": [
+    "f150f5f82010063723ca2629c05dccbd7d85f805",
+    "95e95400a1f433f3eaea1d25299d76d7e8c45883",
+    "d4309ccffe6698bb6cab8fd5cdb15e18807b45a2",
+    "0cf3ebd52c664987d3923b6ce0cd89b038b187bd",
+    "8ce3b321bcc9728632056be1f07b0d99723142b7",
+    "843f56753c12b302f61f11336b1d666590da9112",
+    "4a8da17ae17ccefbbd1ce5438fc87c3ab9cdd34a",
+    "3c159bc0b7991065dc9047eab89e8bc2a7af1e81"
+   ],
+   "status": "publicado",
+   "media_id": "18132627646869592",
+   "permalink": "https://www.instagram.com/p/DgxfWQWj8zy/",
+   "container_id": "18134605768855686",
+   "publicado_em": "2026-12-10T12:36:10-03:00"
+  },
+  {
+   "marca": "sportdna",
+   "peca": "D-C14",
+   "versao": "S05-D-C14-v1",
+   "pack": "S05",
+   "formato": "carrossel",
+   "plataforma": "instagram",
+   "agendado": "2026-12-10T12:30:00-03:00",
+   "blobs": [
+    "258c57afbf89f6fee9017a92b077041471289cf0",
+    "be2da5ad3558b4b61d379093989187a2a144d0ce",
+    "3b1fb88a2a674a21a466c9113676b92235b03a6b",
+    "3db90862fb2bbb05949f41135906fe656c093b81",
+    "724d7e0f485d5d182bff2df2c7a7eb6fd8928eb5",
+    "cb82a7eaf0ac2c54b3ffa049908779f821b62789"
+   ],
+   "status": "publicado",
+   "media_id": "18027903416714653",
+   "permalink": "https://www.instagram.com/p/DgxfamlGKG9/",
+   "container_id": "17932002390281754",
+   "publicado_em": "2026-12-10T12:36:44-03:00"
   }
  ]
 }
