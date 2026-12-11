@@ -5361,6 +5361,57 @@
    "permalink": "https://www.instagram.com/stories/retrozap.app/4050045557007750039",
    "container_id": "17911793499396278",
    "publicado_em": "2026-12-11T18:04:46-03:00"
+  },
+  {
+   "marca": "retrozap",
+   "peca": "R-L4",
+   "versao": "LZ-R-L4-v1",
+   "pack": "RZ-LANCAMENTO",
+   "formato": "reel",
+   "plataforma": "instagram",
+   "agendado": "2026-12-11T19:45:00-03:00",
+   "blobs": [
+    "ca26f1a436447fc3d5b00d8cb730a0bd94173c55"
+   ],
+   "status": "publicado",
+   "media_id": "18102468665554032",
+   "permalink": "https://www.instagram.com/reel/Dg01yDxqZla/",
+   "container_id": "17911804377396278",
+   "publicado_em": "2026-12-11T19:50:23-03:00"
+  },
+  {
+   "marca": "quiddo",
+   "peca": "Q-R18",
+   "versao": "S05-Q-R18-v1",
+   "pack": "S05",
+   "formato": "reel",
+   "plataforma": "instagram",
+   "agendado": "2026-12-11T19:45:00-03:00",
+   "blobs": [
+    "ac196048ff198240702ae4ff63c90fe0f4d936a6"
+   ],
+   "status": "publicado",
+   "media_id": "18039203360899394",
+   "permalink": "https://www.instagram.com/reel/Dg013HthqcA/",
+   "container_id": "18134753143855686",
+   "publicado_em": "2026-12-11T19:51:08-03:00"
+  },
+  {
+   "marca": "sportdna",
+   "peca": "D-R20",
+   "versao": "S05-D-R20-v1",
+   "pack": "S05",
+   "formato": "reel",
+   "plataforma": "instagram",
+   "agendado": "2026-12-11T19:45:00-03:00",
+   "blobs": [
+    "9c8ff7a4bc37cb92022c646ffd820900e074fa8f"
+   ],
+   "status": "publicado",
+   "media_id": "18491510011113704",
+   "permalink": "https://www.instagram.com/reel/Dg018t7TZ0L/",
+   "container_id": "17932267773281754",
+   "publicado_em": "2026-12-11T19:51:52-03:00"
   }
  ]
 }
