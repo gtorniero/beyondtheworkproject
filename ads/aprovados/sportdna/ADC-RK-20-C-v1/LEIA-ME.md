@@ -1,5 +1,7 @@
 # ADC-RK-20-C-v1 · RACKET DNA · Não compre raquete sem este teste de 3 minutos
 
+> **Aprovado pelo Gui na Mesa em 11/12 (S06, rodada 2).** Pronto para subir; nada foi enviado à conta de anúncios.
+
 Versão: ADC-RK-20-C-v1 · **PARA A MESA** (pedido do usuário no chat, 10/12/2026: novos CTAs e variações para baixar o CPA). Não subir nem ativar antes do "Publicar" do Gui.
 
 - **Campanha sugerida:** RACKET DNA | Compra | Escolher raquete

@@ -158,3 +158,15 @@ Cada pasta tem os arquivos nomeados por posicionamento e um LEIA-ME.md com copy,
 | sportdna | ADC-RN-09 | v1 | atual | TÊNIS DNA · Como o motor escolhe o seu tênis | https://github.com/gtorniero/beyondtheworkproject/tree/social/ads/aprovados/sportdna/ADC-RN-09-v1 |
 | retrozap | ADC-RZ-15 | v1 | atual | A retrospectiva do seu grupo, passo a passo (carrossel) | https://github.com/gtorniero/beyondtheworkproject/tree/social/ads/aprovados/retrozap/ADC-RZ-15-v1 |
 | sportdna | ADC-RK-10 | v2 | atual | Carrossel RACKET com história | https://github.com/gtorniero/beyondtheworkproject/tree/social/ads/aprovados/sportdna/ADC-RK-10-v2 |
+| retrozap | ADC-RZ-40 | v1 | atual | ADC-RZ-40 · Casal · Quem ama mais? O WhatsApp não mente. | https://github.com/gtorniero/beyondtheworkproject/tree/social/ads/aprovados/retrozap/ADC-RZ-40-v1 |
+| retrozap | ADC-RZ-41 | v1 | atual | ADC-RZ-41 · Casal · O recibo do amor que vocês precisam ver 🧾 | https://github.com/gtorniero/beyondtheworkproject/tree/social/ads/aprovados/retrozap/ADC-RZ-41-v1 |
+| retrozap | ADC-RZ-42 | v1 | atual | ADC-RZ-42 · Casal · Vocês passam de ano? Descubram hoje. | https://github.com/gtorniero/beyondtheworkproject/tree/social/ads/aprovados/retrozap/ADC-RZ-42-v1 |
+| retrozap | ADC-RZ-43 | v1 | atual | ADC-RZ-43 · Casal · O mapa astral que vocês precisam fazer ✨ | https://github.com/gtorniero/beyondtheworkproject/tree/social/ads/aprovados/retrozap/ADC-RZ-43-v1 |
+| retrozap | ADC-RZ-44 | v1 | atual | ADC-RZ-44 · Casal · 8 troféus. Só vocês dois na disputa. | https://github.com/gtorniero/beyondtheworkproject/tree/social/ads/aprovados/retrozap/ADC-RZ-44-v1 |
+| retrozap | ADC-RZ-45 | v1 | atual | ADC-RZ-45 · Casal · A retrospectiva que vocês precisam fazer 👀 | https://github.com/gtorniero/beyondtheworkproject/tree/social/ads/aprovados/retrozap/ADC-RZ-45-v1 |
+| retrozap | ADC-RZ-46 | v1 | atual | ADC-RZ-46 · Casal · Vocês contra os casais do Brasil | https://github.com/gtorniero/beyondtheworkproject/tree/social/ads/aprovados/retrozap/ADC-RZ-46-v1 |
+| retrozap | ADC-RZ-47 | v1 | atual | ADC-RZ-47 · Casal · 17.690 mensagens depois… | https://github.com/gtorniero/beyondtheworkproject/tree/social/ads/aprovados/retrozap/ADC-RZ-47-v1 |
+| retrozap | ADC-RZ-48 | v1 | atual | ADC-RZ-48 · Casal · Não terminem 2026 sem fazer a de vocês | https://github.com/gtorniero/beyondtheworkproject/tree/social/ads/aprovados/retrozap/ADC-RZ-48-v1 |
+| sportdna | ADC-RK-20-A | v1 | atual | ADC-RK-20-A-v1 · RACKET DNA · Não compre sua raquete antes de fazer este teste | https://github.com/gtorniero/beyondtheworkproject/tree/social/ads/aprovados/sportdna/ADC-RK-20-A-v1 |
+| sportdna | ADC-RK-20-B | v1 | atual | ADC-RK-20-B-v1 · RACKET DNA · Cotovelo doendo? Não compre outra raquete antes deste teste | https://github.com/gtorniero/beyondtheworkproject/tree/social/ads/aprovados/sportdna/ADC-RK-20-B-v1 |
+| sportdna | ADC-RK-20-C | v1 | atual | ADC-RK-20-C-v1 · RACKET DNA · Não compre raquete sem este teste de 3 minutos | https://github.com/gtorniero/beyondtheworkproject/tree/social/ads/aprovados/sportdna/ADC-RK-20-C-v1 |

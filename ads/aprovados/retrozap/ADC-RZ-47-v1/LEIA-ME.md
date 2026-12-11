@@ -1,5 +1,7 @@
 # ADC-RZ-47 · Casal · 17.690 mensagens depois…
 
+> **Aprovado pelo Gui na Mesa em 11/12 (S06, rodada 2).** Pronto para subir; nada foi enviado à conta de anúncios.
+
 Versão: ADC-RZ-47-v1 · Retrozap · **EM PRODUÇÃO / para a Mesa** (pedido do usuário no chat, 10/12/2026). Não subir nem ativar antes do "Publicar" do Gui.
 
 - **Ideia:** mostrar as imagens que o app gera para o casal (casal-resumo.png, casal-nos-dois.png) e convidar a fazer a de vocês.

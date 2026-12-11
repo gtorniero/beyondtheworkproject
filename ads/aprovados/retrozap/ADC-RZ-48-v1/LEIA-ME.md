@@ -1,5 +1,7 @@
 # ADC-RZ-48 · Casal · Não terminem 2026 sem fazer a de vocês
 
+> **Aprovado pelo Gui na Mesa em 11/12 (S06, rodada 2).** Pronto para subir; nada foi enviado à conta de anúncios.
+
 Versão: ADC-RZ-48-v1 · Retrozap · **EM PRODUÇÃO / para a Mesa** (pedido do usuário no chat, 10/12/2026). Não subir nem ativar antes do "Publicar" do Gui.
 
 - **Ideia:** mostrar as imagens que o app gera para o casal (casal-trofeus.png, casal-recibo.png) e convidar a fazer a de vocês.
