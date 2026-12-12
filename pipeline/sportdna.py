@@ -114,326 +114,360 @@ def head(sp, txt, n=None):
 def pe(sp):
     return f'<div class="abs" style="left:80px;top:1240px">{logo(LOGO[sp], 260)}</div>'
 
-# =====================================================================================
-# S06 · 15–21/12/2026 · cada peça numa cor só (RACKET lima, RUN laranja, SURF azul; marca-mãe em preto e branco)
-# Continua o S05 (seg 14/12 = carrossel): reel ter/qui/sáb/seg, carrossel qua/sex/dom. Sem ilustração de equipamento.
-# Números da marca só os já aprovados nas peças (183 raquetes medidas; 13 tipos de prancha): o repo do site não estava acessível nesta sessão.
-# =====================================================================================
+# S06/S07: CTA por esporte (texto já aprovado)
 CTA_D = {'racket': ('A raquete certa para o seu jogo e <span style="color:var(--racket)">o seu braço.</span>', ['183 raquetes medidas, cruzadas com você', 'Peso, balanço e swingweight pro seu jogo', 'Você vê a prévia antes de pagar'], 'Teste grátis · sem cadastro', 'Fazer o teste grátis →', 'sportdna.com.br/racket'),
          'run': ('O tênis certo para <span style="color:var(--run)">o seu jeito de correr.</span>', ['Drop, espuma e custo por km pro seu perfil', 'Relatório completo grátis', 'Nenhuma marca no comando'], 'Grátis · sem cadastro', 'Descobrir meu tênis →', 'sportdna.com.br/run'),
          'surf': ('A prancha certa para <span style="color:var(--surf)">o seu surf e o seu mar.</span>', ['Tipo, medidas e litragem certos para você', '13 tipos de prancha disputam o seu resultado', 'Você vê a prévia antes de decidir'], 'Prévia grátis · 3 minutos · sem cadastro', 'Descobrir minha prancha →', 'sportdna.com.br/surf')}
 
-# -------------------------------------------------------------------------------------
-# D-R22 · Reel MEME RUN (ter 15/12) · O convite pra correr no dia 25, no grupo da família
-# -------------------------------------------------------------------------------------
-def d_r22():
-    T = 15.0; tl = TL(T); O = 'var(--run)'
-    def bub(n, t, tt, me=False):
-        al = 'flex-end' if me else 'flex-start'
-        bg = O if me else '#1F1F1E'
-        fg = 'var(--ink)' if me else '#fff'
-        nm = '' if me else f'<div class="m" style="font-size:24px;color:{O};margin-bottom:6px">{n}</div>'
-        return f'<div style="display:flex;justify-content:{al};margin:16px 0;{at(tt,"rise",.3)}"><div class="bub" style="background:{bg};color:{fg}">{nm}{t}</div></div>'
-    msgs = [bub('', 'alguém topa correr dia 25 às 6h? 🏃', .9, True), bub('Tia Lu', '6h DO DIA 25?', 2.4), bub('Primo', 'kkkkkkkkk', 3.4),
-            bub('Vó', 'meu filho, dia 25 é pra dormir', 4.5), bub('Tio', 'corro até a geladeira, serve?', 5.8)]
-    s1 = f'''<div {SC(tl, 0, 9.6)}>
-      <div class="abs" style="inset:0;background:var(--ink)"></div>
-      <div class="abs" style="left:90px;top:260px;width:900px;display:flex;align-items:center;gap:20px;border-bottom:2px solid var(--line);padding-bottom:22px">
-        <div style="width:80px;height:80px;border-radius:50%;background:{O}"></div><div><div class="t" style="font-size:44px">família 🎄</div><div class="m" style="font-size:24px;color:var(--muted)">18 participantes</div></div></div>
-      <div class="abs" style="left:90px;top:410px;width:900px">{''.join(msgs)}</div>
-      <div class="abs m" style="left:90px;top:1300px;font-size:30px;color:var(--muted);{at(7.2,'fade')}">visto por 18 · 0 confirmados</div>
-    </div>'''
-    s2 = f'''<div {SC(tl, 9.6, T)}>
-      <div class="abs" style="inset:0;background:{O}"></div>
-      <div class="abs t" style="left:90px;top:380px;width:900px;font-size:118px;color:var(--ink);{at(9.65,'rise')}">Dia 25, 6h: corre sozinho.</div>
-      <div class="abs" style="left:90px;top:760px;width:900px;font-size:52px;font-weight:700;color:var(--ink);line-height:1.3;{at(10.5,'fade')}">Mas com o tênis certo pro seu jeito de correr.</div>
-      <div class="abs" style="left:90px;top:1060px;{at(11.2,'pop')}">{logo('rundna-logo-preto', 560)}</div>
-      <div class="abs m" style="left:90px;top:1240px;font-size:34px;color:var(--ink);{at(11.6,'fade')}">Relatório completo grátis · sportdna.com.br/run</div>
-    </div>'''
-    body = f'<section class="page" style="width:1080px;height:1920px">{s1}{s2}</section>'
-    cover = f'''<div class="page" style="width:1080px;height:1350px;background:{O};color:var(--ink)">
-      <div class="abs t" style="left:80px;top:80px;width:920px;font-size:92px">"Alguém topa correr dia 25 às 6h?"</div>
-      <div class="abs" style="left:80px;top:430px;width:920px">
-        <div style="margin:14px 0"><div class="bub" style="background:var(--ink);color:#fff;display:inline-block;font-size:46px"><div class="m" style="font-size:24px;color:{O}">Tia Lu</div>6h DO DIA 25?</div></div>
-        <div style="margin:14px 0"><div class="bub" style="background:var(--ink);color:#fff;display:inline-block;font-size:46px"><div class="m" style="font-size:24px;color:{O}">Vó</div>meu filho, dia 25 é pra dormir</div></div>
-        <div style="margin:14px 0"><div class="bub" style="background:var(--ink);color:#fff;display:inline-block;font-size:46px"><div class="m" style="font-size:24px;color:{O}">Tio</div>corro até a geladeira, serve?</div></div></div>
-      <div class="abs" style="left:80px;top:1150px"><span class="tagm" style="background:var(--ink);color:{O}">VISTO POR 18 · 0 CONFIRMADOS</span></div></div>'''
-    piece(id='D-R22', fmt='reel', day=1, slot='19h45', title='RUN · Meme: o convite pra correr no dia 25, no grupo da família', total=T, poster=.45, kind='meme',
-          music='S05/sportdna/reels/D-R20.mp4',
-          html=doc('D-R22', FONTS, CSS + tl.style(), body, 1080, 1920, reel=True, total=T),
-          cover=cover_from_feed(cover, O),
-          caption=('"Alguém topa correr dia 25 às 6h?" 🏃\n'
-                   'Grupo da família: "6h DO DIA 25?", "dia 25 é pra dormir", "corro até a geladeira, serve?". Visto por 18, 0 confirmados.\n\n'
-                   'Manda pro corredor da sua família (ou marca quem vai com você) 👇\n'
-                   'O RUN DNA mostra o tênis certo pro seu jeito de correr. Relatório completo grátis: link na bio.\n#corrida #corredores #rundna #natal #meme'),
-          notes='Meme em conversa de grupo (genérica, sem marca de app, nomes fictícios), sem etiqueta na tela (pedido do Gui de 04/12). Ideia nova (convite do corredor no Natal). 100% nas cores do RUN. "Relatório completo grátis" = texto já aprovado. Música de banco do D-R20 aprovado (S05), saída suave.')
+# =====================================================================================
+# S07 · 22–29/12/2026 · cada peça numa cor só (RACKET lima, RUN laranja, SURF azul)
+# Continua o S06 (seg 21/12 = reel): carrossel ter/qui/sáb/seg (12h30), reel qua/sex/dom/ter (19h45).
+# Grade: capas dos carrosséis na cor do esporte (claras), capas dos reels em preto, alternando.
+# Fora: Dicionário DNA (rodou S05 e S06; D-S43 reprovado), POV do tio (D-R24) e isso ou aquilo (D-R25), ambos reprovados;
+# presente de Natal e São Silvestre já saíram no S04 (D-R12, D-C10, D-R14, D-C12).
+# Números da marca só os já aprovados (183 raquetes medidas; 13 tipos de prancha).
+# =====================================================================================
+
+def pe_p(sp):  # logo preto (página na cor do esporte)
+    return f'<div class="abs" style="left:80px;top:1240px">{logo(LOGO[sp].replace("fundo-escuro", "preto"), 260)}</div>'
+
+def capa_cor(sp, tag, titulo, sub, fs=118):
+    c = COR[sp]
+    return page(f'''<div class="abs" style="inset:0;background:{c}"></div>
+      <div class="abs m" style="left:80px;top:70px;font-size:26px;letter-spacing:.1em;color:var(--ink)">{NOME[sp]} · {tag}</div>
+      <div class="abs t" style="left:80px;top:170px;width:920px;font-size:{fs}px;color:var(--ink)">{titulo}</div>
+      <div class="abs" style="left:80px;top:1060px;width:920px;font-size:42px;font-weight:700;color:var(--ink)">{sub}</div>{pe_p(sp)}''')
+
+def lista_pages(sp, tag, itens, total):
+    c = COR[sp]; out = []
+    for i, (t, sub) in enumerate(itens):
+        out.append(page(f'''<div class="abs grid-bg" style="inset:0"></div>{head(sp, tag, f'{i + 2}/{total}')}
+          <div class="abs big" style="left:70px;top:150px;font-size:300px;color:{c}">0{i + 1}</div>
+          <div class="abs t" style="left:80px;top:500px;width:920px;font-size:{96 if len(t) < 34 else 84}px">{t}</div>
+          <div class="abs" style="left:80px;top:{760 if len(t) < 20 else 860}px;width:900px;font-size:46px;line-height:1.35;color:#D6D6D3">{sub}</div>{pe(sp)}'''))
+    return out
+
+def fecho(sp, n, total, titulo, txt, cta):
+    c = COR[sp]
+    return page(f'''<div class="abs" style="inset:0;background:{c}"></div>
+      <div class="abs m" style="left:80px;top:70px;font-size:26px;letter-spacing:.1em;color:var(--ink)">{NOME[sp]} · {n}/{total}</div>
+      <div class="abs t" style="left:80px;top:150px;width:920px;font-size:100px;color:var(--ink)">{titulo}</div>
+      <div class="abs" style="left:80px;top:580px;width:900px;font-size:48px;font-weight:700;line-height:1.35;color:var(--ink)">{txt}</div>
+      <div class="abs" style="left:80px;top:1020px;width:920px;font-size:40px;font-weight:700;color:var(--ink)">{cta}</div>{pe_p(sp)}''')
 
 # -------------------------------------------------------------------------------------
-# D-C17 · Carrossel RACKET (qua 16/12) · 4 sinais de que a sua raquete não combina com você
+# D-C20 · Carrossel RACKET (ter 22/12) · Raquete nas férias: 4 cuidados no calor
 # -------------------------------------------------------------------------------------
-SINAIS = [('O braço cansa antes do jogo acabar.', 'Raquete pesada demais, ou com swingweight alto, pro seu ritmo de jogo.'),
-          ('O golpe chega sempre atrasado.', 'Raquete difícil de acelerar: peso e balanço na cabeça pesam no movimento.'),
-          ('A bola sai sem controle.', 'Cabeça grande com corda frouxa pode dar potência sobrando pro seu golpe.'),
-          ('Só sai bom no centro exato.', 'Cabeça pequena pro seu nível: o sweet spot fica curto e cobra precisão.')]
+FERIAS_R = [('Não deixa no carro.', 'Porta-malas no sol de verão esquenta demais, e o calor faz a corda perder tensão mais rápido.'),
+            ('Viaja na raqueteira.', 'Protege do sol, da areia e das batidas no caminho.'),
+            ('Troca o overgrip.', 'Com o suor do verão ele gasta mais rápido, e a mão começa a escorregar.'),
+            ('Praia? Limpa depois.', 'Pano úmido no aro e no cabo pra tirar areia e maresia, e seca na sombra.')]
 
-def d_c17():
-    R = 'var(--racket)'
-    pages = [page(f'''<div class="abs grid-bg" style="inset:0"></div>
-      {head('racket', 'SINAIS', '1/6')}
-      <div class="abs big" style="left:60px;top:130px;font-size:520px;color:{R}">4</div>
-      <div class="abs t" style="left:80px;top:620px;width:920px;font-size:100px">sinais de que a sua raquete não combina com você.</div>
-      <div class="abs" style="left:80px;top:1080px;font-size:40px;font-weight:700;color:{R}">Arrasta e confere o seu jogo →</div>{pe('racket')}''')]
-    for i, (t, sub) in enumerate(SINAIS):
-        pages.append(page(f'''<div class="abs grid-bg" style="inset:0"></div>{head('racket', 'SINAIS', f'{i + 2}/6')}
-          <div class="abs" style="left:80px;top:170px"><span class="tagm" style="background:{R};color:var(--ink);font-size:40px">SINAL {i + 1}</span></div>
-          <div class="abs t" style="left:80px;top:300px;width:920px;font-size:104px">{t}</div>
-          <div class="abs rule" style="left:80px;top:{720 if len(t) < 30 else 800}px;width:920px"></div>
-          <div class="abs m" style="left:80px;top:{760 if len(t) < 30 else 840}px;font-size:26px;color:var(--muted)">O QUE PODE SER</div>
-          <div class="abs" style="left:80px;top:{820 if len(t) < 30 else 900}px;width:900px;font-size:46px;line-height:1.35;color:#D6D6D3">{sub}</div>{pe('racket')}'''))
-    pages.append(page(f'''<div class="abs" style="inset:0;background:{R}"></div>
-      <div class="abs m" style="left:80px;top:70px;font-size:26px;letter-spacing:.1em;color:var(--ink)">RACKET DNA · 6/6</div>
-      <div class="abs t" style="left:80px;top:150px;width:920px;font-size:104px;color:var(--ink)">Nenhum sinal decide sozinho.</div>
-      <div class="abs" style="left:80px;top:560px;width:900px;font-size:48px;font-weight:700;line-height:1.35;color:var(--ink)">Peso, balanço, swingweight, cabeça e corda mudam juntos. O RACKET DNA cruza tudo com o seu jogo em 183 raquetes medidas.</div>
-      <div class="abs" style="left:80px;top:1000px;font-size:40px;font-weight:700;color:var(--ink)">🔖 Salva e manda pro parceiro de quadra.</div>
-      <div class="abs" style="left:80px;top:1240px">{logo('racketdna-logo-preto', 260)}</div>'''))
+def d_c20():
+    pages = [capa_cor('racket', 'FÉRIAS', 'Raquete nas férias: 4 cuidados no calor.', 'Vai levar na viagem? Arrasta →', 120)]
+    pages += lista_pages('racket', 'FÉRIAS', FERIAS_R, 6)
+    pages.append(fecho('racket', 6, 6, 'Cuidar é metade.', 'A outra metade é ter a raquete certa: o RACKET DNA cruza peso, balanço e swingweight com o seu jogo em 183 raquetes medidas.', '🔖 Salva e manda pra quem vai levar a raquete na viagem.'))
     pages.append(C.endcard(END['racket']))
-    piece(id='D-C17', fmt='carrossel', day=2, slot='12h30', title='RACKET: 4 sinais de que a sua raquete não combina com você', kind='utilidade', w=1080, h=1350,
-          html=doc('D-C17', FONTS, CSS, ''.join(pages), 1080, 1350),
-          caption=('4 sinais de que a sua raquete não combina com você. 🎾\n'
-                   'O braço cansa antes do jogo acabar, o golpe chega atrasado, a bola sai sem controle ou só sai bom no centro exato.\n'
-                   'Nenhum sinal decide sozinho: peso, balanço, swingweight, cabeça e corda mudam juntos.\n\n'
-                   '🔖 Salva e manda pro seu parceiro de quadra.\n'
-                   'Faça o teste grátis: link na bio.\n#tenis #raquete #racketdna #tenisamador #beachtennis'),
-          notes='100% nas cores do RACKET (lima, preto e branco). Sem ilustração de raquete: tipografia e grade. Sem promessa de lesão ou desempenho ("o que pode ser"). 183 raquetes = número já aprovado (D-R15/D-C13). Card final = CTA RACKET aprovado do S04 (D-C11-5). Capa escura entre o laranja do D-R22 e o azul do D-R23 na grade.')
+    piece(id='D-C20', fmt='carrossel', day=1, slot='12h30', title='RACKET: raquete nas férias, 4 cuidados no calor', kind='utilidade', w=1080, h=1350,
+          html=doc('D-C20', FONTS, CSS, ''.join(pages), 1080, 1350),
+          caption=('Raquete nas férias: 4 cuidados no calor. 🎾☀️\n'
+                   'Não deixa no carro (o calor faz a corda perder tensão mais rápido), viaja na raqueteira, troca o overgrip e, se teve praia, limpa a areia e a maresia.\n\n'
+                   '🔖 Salva e manda pra quem vai levar a raquete na viagem.\n'
+                   'O RACKET DNA acha a raquete certa pro seu jogo. Teste grátis: link na bio.\n#tenis #raquete #racketdna #beachtennis #ferias'),
+          notes='100% nas cores do RACKET (lima, preto e branco), sem desenho de raquete. Cuidados gerais de conservação, sem promessa de desempenho. Tema novo (férias e calor; corda e tensão só como cuidado). 183 raquetes = número já aprovado. Card final = CTA RACKET aprovado (D-C11-5, S04). Capa lima (clara) depois do D-C19 escuro do S06.')
 
 # -------------------------------------------------------------------------------------
-# D-R23 · Reel TREND SURF (qui 17/12) · Me diga que você é surfista sem dizer que é surfista
+# D-R26 · Reel MEME RUN (qua 23/12) · O dia 25 do corredor, hora a hora
 # -------------------------------------------------------------------------------------
-def d_r23():
-    T = 15.0; tl = TL(T); S = 'var(--surf)'
-    frases = ['Sabe a hora da maré de amanhã. Não sabe o aniversário do primo.', 'Olha a previsão antes de olhar as mensagens.',
-              'Tem areia no carro desde 2019.', 'Chama qualquer coisa parada de "flat".']
-    s0 = f'''<div {SC(tl, 0, 2.6)}>
-      <div class="abs" style="inset:0;background:{S}"></div>
-      <div class="abs t" style="left:90px;top:500px;width:900px;font-size:112px;color:var(--ink);{at(.05,'rise')}">Me diga que você é surfista sem dizer que é surfista.</div>
+HORAS = [('24/12 · 23h40', '"Amanhã cedo eu corro 10 km."'), ('25/12 · 6h00', 'Alarme.'), ('25/12 · 6h01', 'Soneca.'),
+         ('25/12 · 13h00', 'Almoço com o que sobrou da ceia.'), ('25/12 · 18h30', 'Corre 3 km. Conta como se fossem 10.')]
+
+def d_r26():
+    T = 15.0; tl = TL(T); O = 'var(--run)'
+    s0 = f'''<div {SC(tl, 0, 2.2)}>
+      <div class="abs" style="inset:0;background:var(--ink)"></div>
+      <div class="abs t" style="left:90px;top:560px;width:900px;font-size:120px;{at(.05,'rise')}">O dia 25 do corredor, <span style="color:{O}">hora a hora.</span></div>
     </div>'''
     sc = ''
-    for k, f in enumerate(frases):
-        a, z = 2.6 + k * 2.3, 2.6 + (k + 1) * 2.3
+    for k, (h, f) in enumerate(HORAS):
+        a, z = 2.2 + k * 1.9, 2.2 + (k + 1) * 1.9
         sc += f'''<div {SC(tl, a, z)}>
           <div class="abs grid-bg" style="inset:0;background-color:{'var(--ink)' if k % 2 == 0 else 'var(--surface)'}"></div>
-          <div class="abs big" style="left:80px;top:330px;font-size:220px;color:{S};{at(a + .02,'pop')}">0{k + 1}</div>
-          <div class="abs t" style="left:90px;top:640px;width:900px;font-size:{96 if len(f) < 40 else 84}px;{at(a + .2,'rise')}">{f}</div>
+          <div class="abs n" style="left:90px;top:420px;font-size:120px;color:{O};{at(a + .02,'pop')}">{h.split(' · ')[1]}</div>
+          <div class="abs m" style="left:94px;top:370px;font-size:34px;color:var(--muted);{at(a + .02,'fade')}">{h.split(' · ')[0]}</div>
+          <div class="abs t" style="left:90px;top:640px;width:900px;font-size:{120 if len(f) < 12 else 96}px;{at(a + .2,'rise')}">{f}</div>
+        </div>'''
+    e = 2.2 + 5 * 1.9
+    s9 = f'''<div {SC(tl, e, T)}>
+      <div class="abs" style="inset:0;background:{O}"></div>
+      <div class="abs t" style="left:90px;top:380px;width:900px;font-size:104px;color:var(--ink);{at(e + .05,'rise')}">Dia 26 tem de novo.</div>
+      <div class="abs" style="left:90px;top:640px;width:900px;font-size:52px;font-weight:700;color:var(--ink);line-height:1.3;{at(e + .4,'fade')}">Com o tênis certo pro seu jeito de correr.</div>
+      <div class="abs" style="left:90px;top:900px;{at(e + .7,'pop')}">{logo('rundna-logo-preto', 560)}</div>
+      <div class="abs m" style="left:90px;top:1080px;font-size:34px;color:var(--ink);{at(e + 1.0,'fade')}">Relatório completo grátis · sportdna.com.br/run</div>
+    </div>'''
+    body = f'<section class="page" style="width:1080px;height:1920px">{s0}{sc}{s9}</section>'
+    lista = ''.join(f'<div style="display:flex;gap:30px;align-items:baseline;padding:18px 0;border-bottom:2px solid var(--line)"><span class="n" style="flex:none;font-size:50px;color:{O};width:250px">{h.split(" · ")[1]}</span><span style="font-size:42px;font-weight:700">{f}</span></div>' for h, f in HORAS)
+    cover = f'''<div class="page" style="width:1080px;height:1350px;background:var(--ink);color:#fff">
+      <div class="abs m" style="left:80px;top:80px;font-size:28px;color:{O}">RUN DNA · 25/12</div>
+      <div class="abs t" style="left:80px;top:140px;width:920px;font-size:96px">O dia 25 do corredor, <span style="color:{O}">hora a hora.</span></div>
+      <div class="abs" style="left:80px;top:500px;width:920px">{lista}</div></div>'''
+    piece(id='D-R26', fmt='reel', day=2, slot='19h45', title='RUN · Meme: o dia 25 do corredor, hora a hora', total=T, poster=.5, kind='meme',
+          music='S04/sportdna/reels/D-R12.mp4',
+          html=doc('D-R26', FONTS, CSS + tl.style(), body, 1080, 1920, reel=True, total=T),
+          cover=cover_from_feed(cover, 'var(--ink)'),
+          caption=('O dia 25 do corredor, hora a hora. 🏃🎄\n'
+                   '23h40: "amanhã cedo eu corro 10 km." 6h00: alarme. 6h01: soneca. 13h: almoço com o que sobrou da ceia. 18h30: corre 3 km e conta como se fossem 10.\n\n'
+                   'Manda pro corredor que vai prometer os 10 km amanhã 👇\n'
+                   'O RUN DNA mostra o tênis certo pro seu jeito de correr. Relatório completo grátis: link na bio.\n#corrida #corredores #rundna #natal #meme'),
+          notes='Meme em linha do tempo (formato novo para o RUN; não repete o convite no grupo do D-R22 nem expectativa × realidade do D-R19). Sai na véspera da véspera, pra ser enviado antes da ceia. 100% nas cores do RUN. Sem número de desempenho. Capa preta entre a capa lima do D-C20 e a azul do D-C21. Música de banco do D-R12 aprovado (S04), saída suave.')
+
+# -------------------------------------------------------------------------------------
+# D-C21 · Carrossel SURF (qui 24/12) · Pico cheio no feriado: 5 regras da água
+# -------------------------------------------------------------------------------------
+PICO = [('Quem está mais perto de onde a onda quebra tem a vez.', 'É a regra da preferência. Viu alguém mais por dentro remando? A onda é dele.'),
+        ('Não rabeia.', 'Se alguém já está de pé na onda, você não entra nela. Nem "só um pouquinho".'),
+        ('Voltando, rema por onde não quebra.', 'Contorna a arrebentação pelo canal, longe de quem está surfando.'),
+        ('Segura a sua prancha.', 'Prancha solta numa onda vira perigo pra quem está atrás. O leash não é desculpa.'),
+        ('Pico novo? Observa antes.', 'Chega na humildade, vê onde quebra e onde o pessoal rema, e espera a sua vez.')]
+
+def d_c21():
+    pages = [capa_cor('surf', 'FERIADO', 'Pico cheio no feriado: 5 regras da água.', 'Pra todo mundo sair do mar de bem. Arrasta →', 120)]
+    pages += lista_pages('surf', 'FERIADO', PICO, 7)
+    pages.append(fecho('surf', 7, 7, 'Mar cheio, cabeça fria.', 'E a prancha certa ajuda a remar melhor e pegar a sua onda: o SURF DNA calcula pelo seu peso, o seu nível e o seu mar.', '🔖 Salva e manda pra quem vai cair na água no feriado.'))
+    pages.append(C.endcard(END['surf']))
+    piece(id='D-C21', fmt='carrossel', day=3, slot='12h30', title='SURF: pico cheio no feriado, 5 regras da água', kind='utilidade', w=1080, h=1350,
+          html=doc('D-C21', FONTS, CSS, ''.join(pages), 1080, 1350),
+          caption=('Pico cheio no feriado: 5 regras da água. 🌊\n'
+                   'Quem está mais perto de onde a onda quebra tem a vez, não rabeia, volta remando pelo canal, segura a sua prancha e, em pico novo, observa antes de entrar.\n\n'
+                   '🔖 Salva e manda pra quem vai cair na água no feriado (principalmente o primo que nunca surfou).\n'
+                   'O SURF DNA calcula a prancha pro seu peso, o seu nível e o seu mar. Link na bio.\n#surf #surfdna #surfista #verao #ferias'),
+          notes='100% nas cores do SURF. Regras gerais de convivência no mar (preferência, rabeada, canal, leash), sem número. Sem desenho de prancha. Tema novo (o D-C19 foi previsão do mar e o D-C15 aula de surf). Card final = CTA SURF aprovado (D-C9-6, S03). Capa azul (clara) depois da capa preta do D-R26.')
+
+# -------------------------------------------------------------------------------------
+# D-R27 · Reel TREND RACKET (sex 25/12) · Pequenas alegrias de quem joga tênis
+# -------------------------------------------------------------------------------------
+ALEGRIAS = ['O barulho da lata de bolinha nova abrindo.', 'Overgrip novo no cabo.', 'Quadra livre às 7h da manhã.', 'A bola que pega bem no meio da corda.']
+
+def d_r27():
+    T = 15.0; tl = TL(T); R = 'var(--racket)'
+    s0 = f'''<div {SC(tl, 0, 2.6)}>
+      <div class="abs" style="inset:0;background:var(--ink)"></div>
+      <div class="abs m" style="left:90px;top:440px;font-size:34px;color:{R};{at(.05,'fade')}">PEQUENAS ALEGRIAS</div>
+      <div class="abs t" style="left:90px;top:510px;width:900px;font-size:120px;{at(.2,'rise')}">de quem joga <span style="color:{R}">tênis.</span></div>
+    </div>'''
+    sc = ''
+    for k, f in enumerate(ALEGRIAS):
+        a, z = 2.6 + k * 2.3, 2.6 + (k + 1) * 2.3
+        lima = k % 2 == 1
+        sc += f'''<div {SC(tl, a, z)}>
+          <div class="abs" style="inset:0;background:{R if lima else 'var(--ink)'}"></div>
+          <div class="abs big" style="left:80px;top:330px;font-size:220px;color:{'var(--ink)' if lima else R};{at(a + .02,'pop')}">0{k + 1}</div>
+          <div class="abs t" style="left:90px;top:640px;width:900px;font-size:{104 if len(f) < 30 else 92}px;color:{'var(--ink)' if lima else '#fff'};{at(a + .2,'rise')}">{f}</div>
         </div>'''
     e = 2.6 + 4 * 2.3
     s9 = f'''<div {SC(tl, e, T)}>
       <div class="abs" style="inset:0;background:var(--ink)"></div>
-      <div class="abs t" style="left:90px;top:360px;width:900px;font-size:96px;{at(e + .05,'rise')}">E sabe quantos litros tem a prancha. <span style="color:{S}">Sabe?</span></div>
+      <div class="abs t" style="left:90px;top:360px;width:900px;font-size:96px;{at(e + .05,'rise')}">E a raquete que combina <span style="color:{R}">com o seu braço.</span></div>
+      <div class="abs" style="left:90px;top:780px;{at(e + .5,'pop')}">{logo(LOGO['racket'], 600)}</div>
+      <div class="abs m" style="left:90px;top:990px;font-size:34px;color:{R};{at(e + .9,'fade')}">Teste grátis e sem cadastro · sportdna.com.br/racket</div>
+    </div>'''
+    body = f'<section class="page" style="width:1080px;height:1920px">{s0}{sc}{s9}</section>'
+    lista = ''.join(f'<div style="display:flex;gap:26px;padding:20px 0;border-bottom:2px solid var(--line)"><span class="m" style="font-size:36px;width:60px;color:{R}">0{k + 1}</span><span style="font-size:44px;font-weight:700">{f}</span></div>' for k, f in enumerate(ALEGRIAS))
+    cover = f'''<div class="page" style="width:1080px;height:1350px;background:var(--ink);color:#fff">
+      <div class="abs m" style="left:80px;top:80px;font-size:28px;color:{R}">PEQUENAS ALEGRIAS</div>
+      <div class="abs t" style="left:80px;top:140px;width:920px;font-size:104px">de quem joga <span style="color:{R}">tênis.</span></div>
+      <div class="abs" style="left:80px;top:440px;width:920px">{lista}</div>
+      <div class="abs" style="left:80px;top:1200px">{logo(LOGO['racket'], 280)}</div></div>'''
+    piece(id='D-R27', fmt='reel', day=4, slot='19h45', title='RACKET · Trend "pequenas alegrias" de quem joga tênis', total=T, poster=.45, kind='trend',
+          music='S04/sportdna/reels/D-R15.mp4',
+          html=doc('D-R27', FONTS, CSS + tl.style(), body, 1080, 1920, reel=True, total=T),
+          cover=cover_from_feed(cover, 'var(--ink)'),
+          caption=('Pequenas alegrias de quem joga tênis. 🎾\n'
+                   'O barulho da lata de bolinha nova abrindo. Overgrip novo. Quadra livre às 7h. A bola que pega bem no meio da corda.\n\n'
+                   'Manda pro seu parceiro de quadra e completa com a sua 👇\n'
+                   'E a raquete que combina com o seu braço: teste grátis, link na bio.\n#tenis #raquete #racketdna #beachtennis #natal'),
+          notes='Trend "pequenas alegrias" (formato novo para o RACKET), tom leve pro dia de Natal, sem piada de família (o D-R24, POV do tio, foi reprovado). 100% nas cores do RACKET, sem desenho de raquete. Sem número. Capa preta. Música de banco do D-R15 aprovado (S04), saída suave. Motivo de envio: o parceiro completa a lista.')
+
+# -------------------------------------------------------------------------------------
+# D-C22 · Carrossel RUN (sáb 26/12) · Correr viajando: 5 regras de férias
+# -------------------------------------------------------------------------------------
+VIAGEM = [('O tênis vai na mala primeiro.', 'Se sobrar espaço, o resto vai.'),
+          ('Corre pra conhecer o lugar.', 'Orla, parque, centro antigo: o treino vira passeio.'),
+          ('Treino curto também conta.', '20 minutos nas férias valem mais do que nenhum.'),
+          ('Pergunta onde o pessoal corre.', 'Todo lugar tem a rota dos corredores de lá. Mais segura e mais bonita.'),
+          ('Areia: só a firme, perto da água.', 'Areia fofa cansa muito mais. Começa com trechos curtos.')]
+
+def d_c22():
+    pages = [capa_cor('run', 'FÉRIAS', 'Correr viajando: 5 regras de férias.', 'Pra voltar em janeiro sem recomeçar do zero. Arrasta →', 120)]
+    pages += lista_pages('run', 'FÉRIAS', VIAGEM, 7)
+    pages.append(fecho('run', 7, 7, 'Na mala, o tênis certo.', 'O RUN DNA mostra o tênis certo pro seu jeito de correr: drop, espuma e custo por km pro seu perfil.', '🔖 Salva e manda pra quem vai viajar com você.'))
+    pages.append(C.endcard(END['run']))
+    piece(id='D-C22', fmt='carrossel', day=5, slot='12h30', title='RUN: correr viajando, 5 regras de férias', kind='utilidade', w=1080, h=1350,
+          html=doc('D-C22', FONTS, CSS, ''.join(pages), 1080, 1350),
+          caption=('Correr viajando: 5 regras de férias. 🏃🧳\n'
+                   'O tênis vai na mala primeiro, a corrida vira passeio, treino curto também conta, pergunta onde o pessoal de lá corre e, na praia, só areia firme.\n\n'
+                   '🔖 Salva e manda pra quem vai viajar com você.\n'
+                   'O RUN DNA mostra o tênis certo pro seu jeito de correr. Relatório completo grátis: link na bio.\n#corrida #corredores #rundna #ferias #viagem'),
+          notes='100% nas cores do RUN. Orientações gerais, sem promessa de saúde ou desempenho e sem número clínico ("20 minutos" é só exemplo de treino curto). Não repete o D-C18 (calor) nem a São Silvestre do S04. "Drop, espuma e custo por km pro seu perfil" = texto aprovado do CTA RUN. Card final = CTA RUN aprovado (D-C12-6, S04). Capa laranja (clara) depois da capa preta do D-R27.')
+
+# -------------------------------------------------------------------------------------
+# D-R28 · Reel MEME SURF (dom 27/12) · Perguntas que o surfista ouve na casa de praia
+# -------------------------------------------------------------------------------------
+PERG = [('Tia', '"Pega onda grande?"'), ('Vó', '"E tubarão, meu filho?"'), ('Primo', '"Me ensina amanhã? Rapidinho."'), ('Tio', '"Essa prancha aí é de isopor?"')]
+
+def d_r28():
+    T = 15.0; tl = TL(T); S = 'var(--surf)'
+    s0 = f'''<div {SC(tl, 0, 2.6)}>
+      <div class="abs" style="inset:0;background:var(--ink)"></div>
+      <div class="abs t" style="left:90px;top:520px;width:900px;font-size:110px;{at(.05,'rise')}">Perguntas que o surfista ouve <span style="color:{S}">na casa de praia.</span></div>
+    </div>'''
+    sc = ''
+    for k, (q, f) in enumerate(PERG):
+        a, z = 2.6 + k * 2.3, 2.6 + (k + 1) * 2.3
+        sc += f'''<div {SC(tl, a, z)}>
+          <div class="abs grid-bg" style="inset:0;background-color:{'var(--ink)' if k % 2 == 0 else 'var(--surface)'}"></div>
+          <div class="abs" style="left:90px;top:460px;{at(a + .02,'fade')}"><span class="tagm" style="background:{S};color:var(--ink);font-size:40px">{q.upper()}</span></div>
+          <div class="abs t" style="left:90px;top:580px;width:900px;font-size:{112 if len(f) < 26 else 96}px;{at(a + .15,'rise')}">{f}</div>
+        </div>'''
+    e = 2.6 + 4 * 2.3
+    s9 = f'''<div {SC(tl, e, T)}>
+      <div class="abs" style="inset:0;background:var(--ink)"></div>
+      <div class="abs t" style="left:90px;top:340px;width:900px;font-size:92px;{at(e + .05,'rise')}">A pergunta que importa: <span style="color:{S}">a sua prancha é a certa?</span></div>
       <div class="abs" style="left:90px;top:820px;{at(e + .5,'pop')}">{logo(LOGO['surf'], 600)}</div>
       <div class="abs m" style="left:90px;top:1030px;width:900px;font-size:34px;color:{S};{at(e + .9,'fade')}">Pelo seu peso, o seu nível e o seu mar · sportdna.com.br/surf</div>
     </div>'''
     body = f'<section class="page" style="width:1080px;height:1920px">{s0}{sc}{s9}</section>'
-    lista = ''.join(f'<div style="display:flex;gap:26px;padding:18px 0;border-bottom:2px solid rgba(10,10,10,.25)"><span class="m" style="font-size:36px;width:60px">0{k + 1}</span><span style="font-size:40px;font-weight:700">{f}</span></div>' for k, f in enumerate(frases))
-    cover = f'''<div class="page" style="width:1080px;height:1350px;background:{S};color:var(--ink)">
-      <div class="abs t" style="left:80px;top:80px;width:920px;font-size:90px">Me diga que você é surfista sem dizer que é surfista.</div>
-      <div class="abs" style="left:80px;top:520px;width:920px">{lista}</div>
-      <div class="abs" style="left:80px;top:1200px">{logo('surfdna-logo-preto', 280)}</div></div>'''
-    piece(id='D-R23', fmt='reel', day=3, slot='19h45', title='SURF · Trend "me diga sem dizer": surfista', total=T, poster=.4, kind='trend',
-          music='S05/sportdna/reels/D-R21.mp4',
-          html=doc('D-R23', FONTS, CSS + tl.style(), body, 1080, 1920, reel=True, total=T),
-          cover=cover_from_feed(cover, S),
-          caption=('Me diga que você é surfista sem dizer que é surfista. 🌊\n'
-                   'Sabe a hora da maré de amanhã e não sabe o aniversário do primo. Tem areia no carro desde 2019.\n'
-                   'E a prancha: sabe quantos litros tem?\n\n'
-                   'Manda no grupo do surf e completa com a sua 👇\n'
-                   'O SURF DNA calcula a prancha pro seu peso, o seu nível e o seu mar. Link na bio.\n#surf #surfdna #surfista #verao #trend'),
-          notes='Trend "me diga sem dizer" (formato novo para a SPORT DNA). 100% nas cores do SURF. Sem desenho de prancha. Frases de identidade, sem número de desempenho. Texto do SURF DNA igual ao aprovado. Música de banco do D-R21 aprovado (S05), saída suave. Motivo de envio: grupo do surf completa a lista.')
-
-# -------------------------------------------------------------------------------------
-# D-C18 · Carrossel RUN (sex 18/12) · Correr no calor: 5 ajustes de verão
-# -------------------------------------------------------------------------------------
-CALOR = [('Sai cedo ou no fim da tarde.', 'Fuja do sol forte do meio do dia. Antes das 8h e depois das 17h o asfalto está mais frio.'),
-         ('Água antes, durante e depois.', 'Em treino longo, leva água ou planeja paradas no caminho.'),
-         ('Roupa clara e leve.', 'Tecido que seca rápido, boné e protetor solar.'),
-         ('Baixa o ritmo.', 'No calor, o mesmo pace cansa mais. Corre pela sensação, não pelo relógio.'),
-         ('Tênis que respira.', 'Cabedal ventilado e meia que seca rápido ajudam a evitar bolha.')]
-
-def d_c18():
-    O = 'var(--run)'
-    pages = [page(f'''<div class="abs grid-bg" style="inset:0"></div>
-      {head('run', 'VERÃO', '1/7')}
-      <div class="abs t" style="left:80px;top:160px;width:920px;font-size:120px">Correr no calor:</div>
-      <div class="abs big" style="left:60px;top:320px;font-size:420px;color:{O}">5</div>
-      <div class="abs t" style="left:80px;top:720px;width:920px;font-size:110px;color:{O}">ajustes de verão.</div>
-      <div class="abs" style="left:80px;top:1020px;font-size:40px;font-weight:700">O verão começa seg 21/12. Arrasta →</div>{pe('run')}''')]
-    for i, (t, sub) in enumerate(CALOR):
-        pages.append(page(f'''<div class="abs grid-bg" style="inset:0"></div>{head('run', 'VERÃO', f'{i + 2}/7')}
-          <div class="abs big" style="left:70px;top:150px;font-size:300px;color:{O}">0{i + 1}</div>
-          <div class="abs t" style="left:80px;top:500px;width:920px;font-size:96px">{t}</div>
-          <div class="abs" style="left:80px;top:{740 if len(t) < 22 else 840}px;width:900px;font-size:46px;line-height:1.35;color:#D6D6D3">{sub}</div>{pe('run')}'''))
-    pages.append(C.endcard(END['run']))
-    piece(id='D-C18', fmt='carrossel', day=4, slot='12h30', title='RUN: correr no calor, 5 ajustes de verão', kind='utilidade', w=1080, h=1350,
-          html=doc('D-C18', FONTS, CSS, ''.join(pages), 1080, 1350),
-          caption=('Correr no calor: 5 ajustes de verão. ☀️\n'
-                   'Sai cedo ou no fim da tarde, água antes, durante e depois, roupa clara, ritmo mais baixo e tênis que respira.\n\n'
-                   '🔖 Salva e manda pro grupo da corrida antes do primeiro longão do verão.\n'
-                   'O RUN DNA mostra o tênis certo pro seu jeito de correr. Relatório completo grátis: link na bio.\n#corrida #corredores #rundna #verao #calor'),
-          notes='100% nas cores do RUN (laranja, preto e branco). Orientações gerais de bom senso, sem promessa de saúde ou desempenho e sem número clínico. Tema novo (verão começa em 21/12). Card final = CTA RUN aprovado do S04 (D-C12-6). Capa escura com número laranja.')
-
-# -------------------------------------------------------------------------------------
-# D-R24 · Reel MEME RACKET (sáb 19/12) · POV: o tio pede a sua raquete emprestada no dia 25
-# -------------------------------------------------------------------------------------
-def d_r24():
-    T = 15.0; tl = TL(T); R = 'var(--racket)'
-    falas = [('"Deixa eu dar umas raquetadas."', 'minuto 1'), ('"Essa é pesada, hein."', 'minuto 2'),
-             ('"No meu tempo era de madeira."', 'minuto 3'), ('"A corda tá frouxa."', 'não tá')]
-    s0 = f'''<div {SC(tl, 0, 2.6)}>
-      <div class="abs" style="inset:0;background:{R}"></div>
-      <div class="abs" style="left:90px;top:420px;{at(.05,'fade')}"><span class="tagm" style="background:var(--ink);color:{R};font-size:40px">POV</span></div>
-      <div class="abs t" style="left:90px;top:540px;width:900px;font-size:110px;color:var(--ink);{at(.25,'rise')}">O tio pede a sua raquete emprestada no dia 25.</div>
-    </div>'''
-    sc = ''
-    for k, (f, lbl) in enumerate(falas):
-        a, z = 2.6 + k * 2.3, 2.6 + (k + 1) * 2.3
-        sc += f'''<div {SC(tl, a, z)}>
-          <div class="abs grid-bg" style="inset:0;background-color:{'var(--ink)' if k % 2 == 0 else 'var(--surface)'}"></div>
-          <div class="abs m" style="left:90px;top:400px;font-size:34px;color:{R};{at(a + .02,'fade')}">{lbl.upper()}</div>
-          <div class="abs t" style="left:90px;top:480px;width:900px;font-size:{110 if len(f) < 26 else 96}px;{at(a + .15,'rise')}">{f}</div>
-        </div>'''
-    e = 2.6 + 4 * 2.3
-    s9 = f'''<div {SC(tl, e, T)}>
-      <div class="abs" style="inset:0;background:var(--ink)"></div>
-      <div class="abs t" style="left:90px;top:360px;width:900px;font-size:96px;{at(e + .05,'rise')}">Cada braço pede <span style="color:{R}">uma raquete.</span></div>
-      <div class="abs" style="left:90px;top:720px;{at(e + .5,'pop')}">{logo(LOGO['racket'], 600)}</div>
-      <div class="abs m" style="left:90px;top:930px;font-size:34px;color:{R};{at(e + .9,'fade')}">Teste grátis e sem cadastro · sportdna.com.br/racket</div>
-    </div>'''
-    body = f'<section class="page" style="width:1080px;height:1920px">{s0}{sc}{s9}</section>'
-    lista = ''.join(f'<div style="display:flex;justify-content:space-between;gap:20px;padding:20px 0;border-bottom:2px solid rgba(10,10,10,.25)"><span class="t" style="font-size:50px">{f}</span><span class="m" style="font-size:26px;white-space:nowrap;padding-top:14px">{l.upper()}</span></div>' for f, l in falas)
-    cover = f'''<div class="page" style="width:1080px;height:1350px;background:{R};color:var(--ink)">
-      <div class="abs" style="left:80px;top:80px"><span class="tagm" style="background:var(--ink);color:{R}">POV</span></div>
-      <div class="abs t" style="left:80px;top:180px;width:920px;font-size:88px">O tio pede a sua raquete emprestada no dia 25.</div>
-      <div class="abs" style="left:80px;top:560px;width:920px">{lista}</div></div>'''
-    piece(id='D-R24', fmt='reel', day=5, slot='19h45', title='RACKET · Meme POV: o tio pede a sua raquete emprestada no dia 25', total=T, poster=.5, kind='meme',
-          music='S05/sportdna/reels/D-R19.mp4',
-          html=doc('D-R24', FONTS, CSS + tl.style(), body, 1080, 1920, reel=True, total=T),
-          cover=cover_from_feed(cover, R),
-          caption=('POV: o tio pede a sua raquete emprestada no dia 25. 🎾\n'
-                   '"Essa é pesada, hein." "No meu tempo era de madeira." "A corda tá frouxa." (Não tá.)\n'
-                   'Cada braço pede uma raquete.\n\n'
-                   'Manda pro parceiro de quadra e marca o tio 👇\n'
-                   'Faça o teste grátis: link na bio.\n#tenis #raquete #racketdna #natal #beachtennis'),
-          notes='Meme POV (formato novo para o RACKET), família no Natal. 100% nas cores do RACKET, sem desenho de raquete. Não repete desculpas (D-R8), "raquete do ídolo" nem presente (D-R12). Música de banco do D-R19 aprovado (S05), saída suave.')
-
-# -------------------------------------------------------------------------------------
-# D-C19 · Carrossel SURF (dom 20/12) · Previsão do mar: 4 números antes de sair de casa
-# -------------------------------------------------------------------------------------
-PREV = [('Altura do swell', 'm', 'A altura da ondulação. Mais alto não é melhor: escolhe o mar do seu nível.'),
-        ('Período', 's', 'O intervalo entre as ondulações. Período maior costuma trazer onda mais forte e organizada.'),
-        ('Vento', 'km/h', 'Terral (da terra pro mar) deixa a onda lisa. Maral (do mar pra terra) bagunça.'),
-        ('Maré', 'h', 'Cada pico funciona melhor numa maré. Anota a hora da cheia e da seca.')]
-
-def d_c19():
-    S = 'var(--surf)'
-    pages = [page(f'''<div class="abs grid-bg" style="inset:0"></div>
-      <div class="abs m" style="left:80px;top:70px;font-size:26px;letter-spacing:.1em;color:{S}">SURF DNA · PREVISÃO</div>
-      <div class="abs t" style="left:80px;top:150px;width:920px;font-size:110px">4 números antes de sair de casa.</div>
-      <div class="abs" style="left:80px;top:520px;width:920px;display:grid;grid-template-columns:1fr 1fr;gap:24px">{''.join(f'<div style="border:4px solid {"var(--surf)" if k else "var(--surf)"};border-radius:22px;padding:30px 32px;height:300px;position:relative;background:{"var(--surf)" if k == 0 else "transparent"};color:{"var(--ink)" if k == 0 else "#fff"}"><div class="m" style="font-size:28px;color:{"var(--ink)" if k == 0 else "var(--surf)"}">{n.upper()}</div><div class="big" style="position:absolute;left:32px;bottom:30px;font-size:150px">?<span class="m" style="font-size:36px;letter-spacing:0"> {u}</span></div></div>' for k, (n, u, _) in enumerate(PREV))}</div>
-      {pe('surf')}''')]
-    for i, (n, u, txt) in enumerate(PREV):
-        pages.append(page(f'''<div class="abs grid-bg" style="inset:0"></div>{head('surf', 'PREVISÃO', f'{i + 2}/6')}
-          <div class="abs big" style="left:70px;top:150px;font-size:260px;color:{S}">{i + 1}</div>
-          <div class="abs t" style="left:80px;top:440px;width:920px;font-size:104px">{n}</div>
-          <div class="abs m" style="left:80px;top:580px;font-size:34px;color:{S}">UNIDADE · {u}</div>
-          <div class="abs" style="left:80px;top:680px;width:900px;font-size:48px;line-height:1.35;color:#D6D6D3">{txt}</div>{pe('surf')}'''))
-    pages.append(C.endcard(END['surf']))
-    piece(id='D-C19', fmt='carrossel', day=6, slot='12h30', title='SURF: previsão do mar, 4 números antes de sair de casa', kind='utilidade', w=1080, h=1350,
-          html=doc('D-C19', FONTS, CSS, ''.join(pages), 1080, 1350),
-          caption=('Previsão do mar: 4 números antes de sair de casa. 🌊\n'
-                   'Altura do swell, período, vento (terral ou maral) e maré. Com eles, você sabe se vale a pena ir e qual prancha levar.\n\n'
-                   '🔖 Salva e manda pra quem vai pegar a primeira onda do verão.\n'
-                   'O SURF DNA calcula a prancha pro seu peso, o seu nível e o seu mar. Link na bio.\n#surf #surfdna #previsao #verao #ondas'),
-          notes='100% nas cores do SURF (azul, petróleo, preto e off-white). Conceitos gerais de previsão (swell, período, vento terral/maral, maré), sem número de desempenho. Sem desenho de prancha. Card final = CTA SURF aprovado (D-C9-6, S03). Capa escura (o D-R25 ao lado ficou claro) para alternar a grade.')
-
-# -------------------------------------------------------------------------------------
-# D-R25 · Reel TREND marca-mãe (seg 21/12) · Começou o verão: isso ou aquilo?
-# -------------------------------------------------------------------------------------
-def d_r25():
-    T = 15.0; tl = TL(T)
-    pares = [('Quadra', 'Mar'), ('6h', '18h'), ('Longão', 'Tiro'), ('Saque', 'Devolução')]
-    s0 = f'''<div {SC(tl, 0, 2.6)}>
-      <div class="abs" style="inset:0;background:var(--off)"></div>
-      <div class="abs m" style="left:90px;top:420px;font-size:34px;color:var(--mutedL);{at(.05,'fade')}">SEG 21/12 · 17H50</div>
-      <div class="abs t" style="left:90px;top:500px;width:900px;font-size:120px;color:var(--ink);{at(.2,'rise')}">Começou o verão. Isso ou aquilo?</div>
-    </div>'''
-    sc = ''
-    for k, (a1, a2) in enumerate(pares):
-        a, z = 2.6 + k * 2.3, 2.6 + (k + 1) * 2.3
-        sc += f'''<div {SC(tl, a, z)}>
-          <div class="abs" style="left:0;top:0;width:1080px;height:960px;background:var(--ink)"></div>
-          <div class="abs" style="left:0;top:960px;width:1080px;height:960px;background:var(--off)"></div>
-          <div class="abs big" style="left:0;right:0;top:560px;text-align:center;font-size:{min(200, int(860 / (0.98 * len(a1))))}px;color:#fff;{at(a + .05,'pop')}">{a1}</div>
-          <div class="abs" style="left:440px;top:900px;width:200px;height:120px;border-radius:60px;background:#fff;border:4px solid var(--ink);display:flex;align-items:center;justify-content:center;{at(a + .3,'pop')}"><span class="m" style="font-size:44px;color:var(--ink)">ou</span></div>
-          <div class="abs big" style="left:0;right:0;top:1120px;text-align:center;font-size:{min(200, int(860 / (0.98 * len(a2))))}px;color:var(--ink);{at(a + .5,'pop')}">{a2}</div>
-        </div>'''
-    e = 2.6 + 4 * 2.3
-    s9 = f'''<div {SC(tl, e, T)}>
-      <div class="abs" style="inset:0;background:var(--ink)"></div>
-      <div class="abs t" style="left:90px;top:360px;width:900px;font-size:92px;{at(e + .05,'rise')}">Seja qual for, tem um teste pro seu jeito.</div>
-      <div class="abs" style="left:90px;top:740px;{at(e + .4,'pop')}">{logo('sportdna-logo-branco', 600)}</div>
-      <div class="abs m" style="left:90px;top:960px;font-size:34px;{at(e + .8,'fade')}">RACKET · RUN · SURF · sportdna.com.br</div>
-    </div>'''
-    body = f'<section class="page" style="width:1080px;height:1920px">{s0}{sc}{s9}</section>'
-    grid = ''.join(f'<div style="display:flex;align-items:center;justify-content:space-between;padding:22px 0;border-bottom:2px solid var(--line)"><span class="big" style="font-size:{min(76, int(400 / (0.98 * len(a))))}px">{a}</span><span class="m" style="font-size:30px;color:var(--muted)">OU</span><span class="big" style="font-size:{min(76, int(400 / (0.98 * len(b))))}px">{b}</span></div>' for a, b in pares)
-    grid = grid.replace('var(--line)', 'var(--lineL)')
-    cover = f'''<div class="page light" style="width:1080px;height:1350px;background:var(--off);color:var(--ink)">
-      <div class="abs m" style="left:80px;top:80px;font-size:28px;color:var(--mutedL)">SEG 21/12 · COMEÇOU O VERÃO</div>
-      <div class="abs t" style="left:80px;top:150px;width:920px;font-size:104px">Isso ou aquilo?</div>
-      <div class="abs" style="left:80px;top:400px;width:920px">{grid}</div>
-      <div class="abs" style="left:80px;top:1200px">{logo('sportdna-logo-fundo-claro', 280)}</div></div>'''
-    piece(id='D-R25', fmt='reel', day=7, slot='19h45', title='SPORT DNA · Trend isso ou aquilo: começou o verão', total=T, poster=.4, kind='trend',
+    lista = ''.join(f'<div style="padding:18px 0;border-bottom:2px solid var(--line)"><span class="m" style="font-size:26px;color:{S}">{q.upper()}</span><div style="font-size:46px;font-weight:700;margin-top:6px">{f}</div></div>' for q, f in PERG)
+    cover = f'''<div class="page" style="width:1080px;height:1350px;background:var(--ink);color:#fff">
+      <div class="abs t" style="left:80px;top:80px;width:920px;font-size:88px">Perguntas que o surfista ouve <span style="color:{S}">na casa de praia.</span></div>
+      <div class="abs" style="left:80px;top:420px;width:920px">{lista}</div>
+      <div class="abs" style="left:80px;top:1200px">{logo(LOGO['surf'], 280)}</div></div>'''
+    piece(id='D-R28', fmt='reel', day=6, slot='19h45', title='SURF · Meme: perguntas que o surfista ouve na casa de praia', total=T, poster=.45, kind='meme',
           music='S04/sportdna/reels/D-R14.mp4',
-          html=doc('D-R25', FONTS, CSS + tl.style(), body, 1080, 1920, reel=True, total=T),
-          cover=cover_from_feed(cover, 'var(--off)'),
-          caption=('Começou o verão. Isso ou aquilo? ☀️\n'
-                   'Quadra ou mar? 6h ou 18h? Longão ou tiro? Saque ou devolução?\n\n'
-                   'Responde nos comentários e manda pro seu parceiro de treino responder também 👇\n'
-                   'Seja qual for, tem um teste pro seu jeito: RACKET, RUN e SURF. Link na bio.\n#sportdna #verao #tenis #corrida #surf'),
-          notes='Trend "isso ou aquilo" na marca-mãe, só preto, branco e off-white (sem misturar as cores dos esportes). Sai no primeiro dia do verão (solstício: seg 21/12, 17h50 em Brasília). Capa clara (off-white) para não empilhar preto sobre o D-C18 na grade. Música de banco do D-R14 aprovado (S04), saída suave. Motivo de envio: o parceiro de treino responde.')
+          html=doc('D-R28', FONTS, CSS + tl.style(), body, 1080, 1920, reel=True, total=T),
+          cover=cover_from_feed(cover, 'var(--ink)'),
+          caption=('Perguntas que o surfista ouve na casa de praia. 🌊\n'
+                   '"Pega onda grande?" "E tubarão, meu filho?" "Me ensina amanhã? Rapidinho." "Essa prancha aí é de isopor?"\n'
+                   'A pergunta que importa: a sua prancha é a certa?\n\n'
+                   'Manda pro surfista da família e conta qual você mais ouve 👇\n'
+                   'O SURF DNA calcula a prancha pro seu peso, o seu nível e o seu mar. Link na bio.\n#surf #surfdna #surfista #verao #meme'),
+          notes='Meme de identidade (casa de praia nas festas), não repete o grupo do surf às 5h12 (D-R21) nem o "me diga sem dizer" (D-R23). 100% nas cores do SURF, sem desenho de prancha. Nomes genéricos (tia, vó), sem número. Capa preta. Música de banco do D-R14 aprovado (S04), saída suave.')
 
 # -------------------------------------------------------------------------------------
-# Stories (1 sequência de 3 por dia, 12h, sem adesivo): Dicionário DNA, layout tipográfico aprovado
+# D-C23 · Carrossel RACKET (seg 28/12) · Seu 2026 na quadra: preenche e manda pro parceiro
 # -------------------------------------------------------------------------------------
-DIC6 = [(1, 'racket', 'Tensão', 'Quanto a corda é esticada na máquina, em quilos ou libras.',
-         'Mais tensão, mais controle. Menos tensão, mais potência e conforto. E a corda perde tensão com o tempo, mesmo parada.'),
-        (2, 'run', 'Cadência', 'Quantos passos você dá por minuto correndo.',
-         'Passada um pouco mais curta e cadência um pouco maior costumam suavizar o impacto. Muda aos poucos.'),
-        (3, 'surf', 'Funboard', 'Prancha intermediária entre o longboard e a pranchinha, com bastante volume.',
-         'É a ponte de quem saiu da prancha macia e ainda não está pronto pra pranchinha.'),
-        (4, 'racket', 'Aro', 'A moldura da raquete, onde a corda é presa. A espessura muda o comportamento.',
-         'Aro mais grosso dá mais potência e estabilidade. Mais fino dá mais sensibilidade e controle.'),
-        (5, 'run', 'Tênis neutro', 'Tênis sem reforço de estabilidade no lado de dentro do pé.',
-         'Serve pra muita gente. O de estabilidade tem reforço pra quem precisa de mais apoio.'),
-        (6, 'surf', 'Bico', 'A parte da frente da prancha, também chamada de nose.',
-         'Bico largo e arredondado ajuda a remar e equilibrar. Bico fino entra melhor em onda cavada.'),
-        (7, 'run', 'Biqueira', 'O espaço na frente do tênis, onde ficam os dedos (toe box).',
-         'No calor e em corrida longa o pé incha um pouco: deixa cerca de um dedo de folga na frente.')]
+CAMPOS = [('Jogos no ano', 'Partidas que você lembra. As que perdeu também contam.'),
+          ('Melhor golpe', 'Aquele que você pede pra repetir no vídeo.'),
+          ('A derrota que doeu', 'Placar, adversário e a desculpa (se teve).'),
+          ('Parceiro(a) de quadra do ano', 'Marca nos stories quando postar.'),
+          ('Meta pra 2027', 'Uma só. Escrita é mais fácil de cumprir.')]
+
+def d_c23():
+    R = 'var(--racket)'
+    pages = [capa_cor('racket', 'RETROSPECTIVA', 'Seu 2026 na quadra.', 'Preenche, posta nos stories e marca o parceiro. Arrasta →', 150)]
+    for i, (t, sub) in enumerate(CAMPOS):
+        pages.append(page(f'''<div class="abs grid-bg" style="inset:0"></div>{head('racket', 'MEU 2026', f'{i + 2}/7')}
+          <div class="abs big" style="left:70px;top:150px;font-size:220px;color:{R}">0{i + 1}</div>
+          <div class="abs t" style="left:80px;top:420px;width:920px;font-size:{100 if len(t) < 20 else 84}px">{t}</div>
+          <div class="abs" style="left:80px;top:{660 if len(t) < 20 else 720}px;width:900px;font-size:42px;line-height:1.35;color:var(--muted)">{sub}</div>
+          <div class="abs" style="left:80px;top:880px;width:920px;height:220px;border:4px dashed {R};border-radius:26px"></div>
+          <div class="abs m" style="left:110px;top:910px;font-size:28px;color:{R}">ESCREVE AQUI ✍️</div>{pe('racket')}'''))
+    pages.append(fecho('racket', 7, 7, 'Print, preenche e marca.', 'Posta nos stories com a sua resposta e marca o parceiro de quadra pra ele fazer o dele. E, se a meta de 2027 for trocar de raquete, o RACKET DNA ajuda.', '📲 Manda pro grupo da quadra: cada um faz o seu.'))
+    pages.append(C.endcard(END['racket']))
+    piece(id='D-C23', fmt='carrossel', day=7, slot='12h30', title='RACKET: seu 2026 na quadra, preenche e manda pro parceiro', kind='engajamento', w=1080, h=1350,
+          html=doc('D-C23', FONTS, CSS, ''.join(pages), 1080, 1350),
+          caption=('Seu 2026 na quadra. 🎾 Preenche:\n'
+                   'Jogos no ano. Melhor golpe. A derrota que doeu. Parceiro(a) de quadra do ano. Meta pra 2027.\n\n'
+                   '📲 Print, posta nos stories com as suas respostas e marca o parceiro pra ele fazer o dele. Ou manda no grupo da quadra.\n'
+                   'Se a meta for trocar de raquete, o RACKET DNA ajuda: teste grátis, link na bio.\n#tenis #raquete #racketdna #beachtennis #retrospectiva'),
+          notes='Modelo pra preencher (formato novo para o RACKET), fim de ano. 100% nas cores do RACKET, sem desenho de raquete. Sem número da marca. Motivo de envio: cada parceiro faz o seu. Card final = CTA RACKET aprovado (D-C11-5, S04). Capa lima (clara) depois da capa preta do D-R28.')
+
+# -------------------------------------------------------------------------------------
+# D-R29 · Reel TREND RUN (ter 29/12) · Metas de 2027 que todo corredor escreve
+# -------------------------------------------------------------------------------------
+METAS = ['Correr uma maratona.', 'Acordar às 5h. Todo dia.', 'Alongar depois do treino. De verdade.', 'Parar de escolher tênis pela cor.']
+
+def d_r29():
+    T = 15.0; tl = TL(T); O = 'var(--run)'
+    s0 = f'''<div {SC(tl, 0, 2.4)}>
+      <div class="abs" style="inset:0;background:var(--ink)"></div>
+      <div class="abs t" style="left:90px;top:540px;width:900px;font-size:116px;{at(.05,'rise')}">Metas de 2027 que <span style="color:{O}">todo corredor</span> escreve.</div>
+    </div>'''
+    rows = ''
+    for k, f in enumerate(METAS):
+        t = 2.4 + k * 1.9
+        last = k == len(METAS) - 1
+        rows += (f'<div style="display:flex;gap:30px;align-items:center;padding:30px 0;border-bottom:2px solid var(--line);{at(t,"slideL")}">'
+                 f'<span style="flex:none;width:76px;height:76px;border-radius:14px;border:5px solid {O};display:flex;align-items:center;justify-content:center;font-size:56px;color:{O};font-weight:800"><span style="{at(t + 1.2 if not last else t + .5,"pop")}">{"" if not last else "✓"}</span></span>'
+                 f'<span class="t" style="font-size:{72 if len(f) < 26 else 62}px;{"color:" + O if last else ""}">{f}</span></div>')
+    s1 = f'''<div {SC(tl, 2.4, 10.4)}>
+      <div class="abs grid-bg" style="inset:0;background-color:var(--ink)"></div>
+      <div class="abs m" style="left:90px;top:300px;font-size:34px;color:{O}">METAS 2027</div>
+      <div class="abs" style="left:90px;top:380px;width:900px">{rows}</div>
+    </div>'''
+    e = 10.4
+    s9 = f'''<div {SC(tl, e, T)}>
+      <div class="abs" style="inset:0;background:{O}"></div>
+      <div class="abs t" style="left:90px;top:380px;width:900px;font-size:110px;color:var(--ink);{at(e + .05,'rise')}">Essa dá pra cumprir hoje.</div>
+      <div class="abs" style="left:90px;top:760px;{at(e + .5,'pop')}">{logo('rundna-logo-preto', 560)}</div>
+      <div class="abs m" style="left:90px;top:940px;width:900px;font-size:34px;color:var(--ink);{at(e + .9,'fade')}">O tênis certo pro seu jeito de correr · Relatório completo grátis · sportdna.com.br/run</div>
+    </div>'''
+    body = f'<section class="page" style="width:1080px;height:1920px">{s0}{s1}{s9}</section>'
+    lista = ''.join(f'<div style="display:flex;gap:26px;align-items:center;padding:20px 0;border-bottom:2px solid var(--line)"><span style="flex:none;width:56px;height:56px;border-radius:10px;border:4px solid {O};color:{O};font-size:40px;font-weight:800;display:flex;align-items:center;justify-content:center">{"✓" if k == 3 else ""}</span><span style="font-size:44px;font-weight:700;{"color:" + O if k == 3 else ""}">{f}</span></div>' for k, f in enumerate(METAS))
+    cover = f'''<div class="page" style="width:1080px;height:1350px;background:var(--ink);color:#fff">
+      <div class="abs t" style="left:80px;top:80px;width:920px;font-size:96px">Metas de 2027 que <span style="color:{O}">todo corredor</span> escreve.</div>
+      <div class="abs" style="left:80px;top:470px;width:920px">{lista}</div>
+      <div class="abs" style="left:80px;top:1200px">{logo(LOGO['run'], 280)}</div></div>'''
+    piece(id='D-R29', fmt='reel', day=8, slot='19h45', title='RUN · Trend metas de ano novo: o que todo corredor escreve', total=T, poster=.62, kind='trend',
+          music='S05/sportdna/reels/D-R20.mp4',
+          html=doc('D-R29', FONTS, CSS + tl.style(), body, 1080, 1920, reel=True, total=T),
+          cover=cover_from_feed(cover, 'var(--ink)'),
+          caption=('Metas de 2027 que todo corredor escreve. 🏃📝\n'
+                   'Correr uma maratona. Acordar às 5h, todo dia. Alongar depois do treino, de verdade. Parar de escolher tênis pela cor.\n'
+                   'Essa última dá pra cumprir hoje.\n\n'
+                   'Manda pro parceiro de corrida e conta qual da lista é a sua 👇\n'
+                   'O RUN DNA mostra o tênis certo pro seu jeito de correr. Relatório completo grátis: link na bio.\n#corrida #corredores #rundna #anonovo #metas'),
+          notes='Trend de metas de ano novo em lista com caixas de seleção (formato novo para o RUN). 100% nas cores do RUN. Sem número de desempenho ("maratona" é meta, não promessa). Não repete São Silvestre (S04). Capa preta, fecha a semana. Música de banco do D-R20 aprovado (S05), saída suave.')
+
+# -------------------------------------------------------------------------------------
+# Stories (1 sequência de 3 por dia, 12h, sem adesivo): ENQUETE DNA (formato novo; sai o Dicionário DNA)
+# Quadro 1: pergunta com as opções desenhadas ("responde no direct"); 2: dica de quem joga/corre/surfa; 3: CTA do esporte (quadro aprovado no S05/S06).
+# -------------------------------------------------------------------------------------
+ENQ = [(1, 'racket', 'Qual golpe te salva no jogo?', ['Saque', 'Forehand', 'Backhand', 'Voleio'],
+        'Treina o golpe mais fraco no começo da sessão, com o braço ainda descansado.'),
+       (2, 'run', 'Corrida no feriado: que horas?', ['Antes das 7h', 'No fim da tarde', 'Depois da ceia', 'Só em janeiro'],
+        'Marca com alguém. Corrida combinada é corrida que acontece.'),
+       (3, 'surf', 'O seu primeiro mar do verão vai ser:', ['A praia de sempre', 'Trip nova', 'Ainda não sei'],
+        'Primeiro mar depois de semanas parado? Começa com sessão curta e ondas menores. O ombro agradece.'),
+       (4, 'racket', 'Teve raquete no Natal?', ['Ganhei', 'Dei de presente', 'Queria ter ganhado'],
+        'Raquete nova? Antes de julgar, joga umas semanas com ela. O braço leva um tempo pra acostumar.'),
+       (5, 'run', 'Quantos km você correu em 2026?', ['Menos de 100', '100 a 500', 'Mais de 500', 'Não contei'],
+        'Anota o total no bloco de notas. Em dezembro de 2027, você compara.'),
+       (6, 'surf', 'Qual prancha você usa hoje?', ['Pranchinha', 'Funboard', 'Longboard', 'Prancha macia'],
+        'Prancha certa não é a mais bonita: é a que combina com o seu peso, o seu nível e o seu mar.'),
+       (7, 'racket', 'Seu piso preferido:', ['Saibro', 'Quadra rápida', 'Areia'],
+        'Cada piso muda o quique: no saibro a bola chega mais devagar e mais alta.'),
+       (8, 'run', 'Vai correr no dia 31?', ['Prova de rua', 'Treino sozinho', 'Só a virada', 'Nem pensar'],
+        'Correndo no dia 31? Separa tudo na véspera: tênis, meia, água e, se for prova, o número de peito.')]
 
 def d_stories():
-    for n, (d, sp, termo, defi, prat) in enumerate(DIC6):
-        sid = f'D-S{37 + n}'; c = COR[sp]; nm = NOME[sp].split()[0]
+    for n, (d, sp, q, opts, dica) in enumerate(ENQ):
+        sid = f'D-S{44 + n}'; c = COR[sp]; nm = NOME[sp].split()[0]
+        cols = 2 if len(opts) == 4 else 1
+        bt = ''.join(f'<div style="border:4px solid {c};border-radius:26px;padding:30px 34px;font-family:Archivo,sans-serif;font-weight:800;font-size:{52 if cols == 2 else 60}px;color:#fff;display:flex;gap:22px;align-items:center"><span class="m" style="font-size:34px;color:{c}">{"ABCD"[i]}</span>{o}</div>' for i, o in enumerate(opts))
         f1 = f'''<section class="page" style="width:1080px;height:1920px">
-          <div class="abs lbl" style="left:80px;top:300px">DICIONÁRIO DNA · {nm}</div>
+          <div class="abs lbl" style="left:80px;top:300px">ENQUETE DNA · {nm}</div>
           <div class="abs" style="left:80px;top:360px;width:920px;height:6px;background:{c}"></div>
-          <div class="abs t" style="left:80px;top:440px;width:920px;font-size:{170 if len(termo) < 10 else 130}px;color:{c}">{termo}</div>
-          <div class="abs t" style="left:80px;top:{760 if len(termo) < 10 else 720}px;width:920px;font-size:64px;line-height:1.15">{defi}</div>
-          <div class="abs" style="left:80px;top:1380px;font-size:40px;color:var(--muted)">Salva e manda pro seu parceiro de treino.</div>
-          <div class="abs" style="left:80px;top:1480px">{logo(LOGO[sp], 300)}</div></section>'''
+          <div class="abs t" style="left:80px;top:440px;width:920px;font-size:{112 if len(q) < 26 else 96}px">{q}</div>
+          <div class="abs" style="left:80px;top:860px;width:920px;display:grid;grid-template-columns:{'1fr 1fr' if cols == 2 else '1fr'};gap:24px">{bt}</div>
+          <div class="abs" style="left:80px;top:1400px;display:inline-block;background:{c};color:var(--ink);border-radius:22px;padding:26px 34px;font-family:Archivo,sans-serif;font-weight:800;font-size:52px">Responde no direct com a letra 💬</div>
+          <div class="abs" style="left:80px;top:1580px">{logo(LOGO[sp], 300)}</div></section>'''
         f2 = f'''<section class="page" style="width:1080px;height:1920px">
-          <div class="abs lbl" style="left:80px;top:300px">NA PRÁTICA · {nm}</div>
+          <div class="abs lbl" style="left:80px;top:300px">DICA DE QUEM {'JOGA' if sp == 'racket' else 'CORRE' if sp == 'run' else 'SURFA'} · {nm}</div>
           <div class="abs" style="left:80px;top:360px;width:920px;height:6px;background:{c}"></div>
-          <div class="abs t" style="left:80px;top:440px;font-size:110px;color:{c}">{termo}</div>
-          <div class="abs t" style="left:80px;top:660px;width:920px;font-size:68px;line-height:1.15">{prat}</div>
-          <div class="abs" style="left:80px;top:1380px;font-size:40px;color:var(--muted)">Qual é o certo pra você? O teste responde →</div>
+          <div class="abs big" style="left:70px;top:420px;font-size:260px;color:{c}">→</div>
+          <div class="abs t" style="left:80px;top:720px;width:920px;font-size:{80 if len(dica) < 80 else 68}px;line-height:1.12">{dica}</div>
+          <div class="abs" style="left:80px;top:1400px;font-size:40px;color:var(--muted)">Manda pra quem {'joga' if sp == 'racket' else 'corre' if sp == 'run' else 'surfa'} com você.</div>
           <div class="abs" style="left:80px;top:1480px">{logo(LOGO[sp], 300)}</div></section>'''
         h, items, selo, botao, url = CTA_D[sp]
         f3 = f'''<section class="page" style="width:1080px;height:1920px">
@@ -443,11 +477,11 @@ def d_stories():
           <div class="abs" style="left:80px;top:1290px"><span style="display:inline-block;border:3px solid {c};color:{c};border-radius:14px;padding:10px 22px;font-size:34px;font-weight:700">{selo}</span></div>
           <div class="abs" style="left:80px;top:1390px;width:920px;height:140px;border-radius:30px;background:{c};color:var(--ink);display:flex;align-items:center;justify-content:center"><span class="t" style="font-size:60px">{botao}</span></div>
           <div class="abs m" style="left:0;right:0;top:1570px;text-align:center;font-size:38px">{url}</div></section>'''
-        piece(id=sid, fmt='story', day=d, slot='12h', title=f'Dicionário DNA: {termo} · sequência de 3', w=1080, h=1920, frames=3,
-              html=doc(sid, FONTS, CSS, f1 + f2 + f3, 1080, 1920), caption='(story, sem legenda; postar os 3 quadros em sequência, no mesmo horário)', sticker='', kind='story',
-              notes=f'Sequência de 3 sem adesivo, layout tipográfico aprovado (sem ilustração de equipamento): termo → na prática → CTA {NOME[sp]} (mesmo quadro aprovado no S05). Uma cor só ({NOME[sp]}). Termo novo (não usado nas últimas 4 semanas).')
+        piece(id=sid, fmt='story', day=d, slot='12h', title=f'Enquete DNA: {q} · sequência de 3', w=1080, h=1920, frames=3,
+              html=doc(sid, FONTS, CSS, f1 + f2 + f3, 1080, 1920), caption='(story, sem legenda; postar os 3 quadros em sequência, no mesmo horário)', sticker='Sem adesivo: a enquete está desenhada na arte ("responde no direct com a letra").', kind='story',
+              notes=f'Formato novo (Enquete DNA) no lugar do Dicionário DNA, que rodou S05 e S06 (D-S43 reprovado). Sequência de 3 sem adesivo: pergunta com opções desenhadas → dica → CTA {NOME[sp]} (mesmo quadro aprovado no S05/S06). Uma cor só ({NOME[sp]}). Sem número da marca.')
 
 def build():
-    d_r22(); d_c17(); d_r23(); d_c18(); d_r24(); d_c19(); d_r25(); d_stories()
+    d_c20(); d_r26(); d_c21(); d_r27(); d_c22(); d_r28(); d_c23(); d_r29(); d_stories()
 
 build()

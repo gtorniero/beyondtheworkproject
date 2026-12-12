@@ -6,16 +6,16 @@ ROOT = Path(__file__).parent
 A = ROOT / 'assets'
 FONTS = ROOT / 'fonts'
 OUT = ROOT / 'out'
-PACK = 'S06'  # Pack Semanal 06
-NUM = '06'
-SEMANA = '15–21/12'
-SEMANA_LONGA = '15 a 21/12/2026'
-PREV = 'S05'  # pack anterior (para a grade)
+PACK = 'S07'  # Pack Semanal 07
+NUM = '07'
+SEMANA = '22–29/12'
+SEMANA_LONGA = '22 a 29/12/2026'
+PREV = 'S06'  # pack anterior (para a grade)
 
-# Datas do pack (grade de dezembro: S06 = ter 15/12 a seg 21/12; dia 1 = terça 15/12/2026)
-DIAS = {1: 'ter 15/12', 2: 'qua 16/12', 3: 'qui 17/12', 4: 'sex 18/12', 5: 'sáb 19/12', 6: 'dom 20/12', 7: 'seg 21/12'}
-DATAS = {1: '15/12/2026 (ter)', 2: '16/12/2026 (qua)', 3: '17/12/2026 (qui)', 4: '18/12/2026 (sex)',
-         5: '19/12/2026 (sáb)', 6: '20/12/2026 (dom)', 7: '21/12/2026 (seg)'}
+# Datas do pack (grade de dezembro: S07 = ter 22/12 a ter 29/12; dia 1 = terça 22/12/2026)
+DIAS = {1: 'ter 22/12', 2: 'qua 23/12', 3: 'qui 24/12', 4: 'sex 25/12', 5: 'sáb 26/12', 6: 'dom 27/12', 7: 'seg 28/12', 8: 'ter 29/12'}
+DATAS = {1: '22/12/2026 (ter)', 2: '23/12/2026 (qua)', 3: '24/12/2026 (qui)', 4: '25/12/2026 (sex)',
+         5: '26/12/2026 (sáb)', 6: '27/12/2026 (dom)', 7: '28/12/2026 (seg)', 8: '29/12/2026 (ter)'}
 
 def b64(p):
     return base64.b64encode(Path(p).read_bytes()).decode()

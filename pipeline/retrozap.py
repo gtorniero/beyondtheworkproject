@@ -1,4 +1,4 @@
-"""Retrozap · Pack Semanal 03. Bricolage Grotesque 800 / DM Sans / DM Mono.
+"""Retrozap · Pack Semanal 07 (22–29/12). Bricolage Grotesque 800 / DM Sans / DM Mono.
 Casa Grupo: Noite + Manga (apoio Chiclete, Goiaba, Piscina, Uva). Casa Casal: Creme + Cereja/Vinho, sem roxo.
 Ícones: só os 69 oficiais (assets/retrozap/icones-*). Dados de exemplo: Turma do Churras, Dani & Cris."""
 import common as C
@@ -174,311 +174,380 @@ def icard(ic, size, bg='var(--areia)', casa='grupo', r=0, pad=.18):
     s = int(size * (1 + 2 * pad))
     return f'<div style="width:{s}px;height:{s}px;border-radius:{int(s * .26)}px;background:{bg};display:flex;align-items:center;justify-content:center;transform:rotate({r}deg)">{icon(ic, size, casa)}</div>'
 
-# -------------------------------------------------------------------------------------
-# R-C17 · Carrossel (qua 16/12) · 5 tipos de grupo. O seu é qual?
-# -------------------------------------------------------------------------------------
-TIPOS_G = [('dotted-line-face', 'O arquivo vivo', 'Ninguém fala. Ninguém sai.', 'Última mensagem: um "parabéns" de agosto.'),
-           ('smiling-face-with-smiling-eyes-and-three-hearts', 'O só figurinha', '300 figurinhas por mês, 2 frases completas.', 'Responder com texto é quase ofensa.'),
-           ('clipboard', 'A central de avisos', 'Link, horário e "ok". Só.', 'Alguém sempre responde "ok" pra mensagem errada.'),
-           ('crescent-moon', 'O da madrugada', 'Dorme o dia todo. Acorda à meia-noite.', 'O assunto mais sério chega às 2h14.'),
-           ('fire', 'O que vive', 'Uma mensagem a cada 4 minutos.', 'Tem até tema da semana e regra de figurinha.')]
 
-def r_c17():
-    ics = ''.join(f'<div class="abs" style="left:{x}px;top:{y}px">{icard(ic, 120, "var(--areia)", r=r)}</div>' for (ic, *_), (x, y, r) in zip(TIPOS_G, [(90, 700, -6), (400, 760, 4), (710, 690, -3), (240, 990, 5), (560, 1010, -5)]))
+# =====================================================================================
+# S07 · 22–29/12/2026 · semana do Natal e véspera do Réveillon. Oferta = a do lançamento aprovado (09/12):
+# "Comece grátis" (o primeiro grupo é grátis; a retrospectiva do casal é gratuita). Sem preço em nenhuma peça.
+# Sequência do feed: S06 terminou com reel (R-R24, seg 21/12, capa escura) → S07 começa com carrossel claro.
+# Fora (últimas 4 semanas e reprovados): bingo, cerimônia, contra o Brasil, reações, antes × depois, fantasma, tagarela,
+# bom dia, arquivista, vaquinha, tipos de grupo, 3 ícones, Natal na família de quem, mensagens pra preencher, apostas do casal.
+# =====================================================================================
+END_RG = AR / 'endcards' / 'R-LC-GRUPO-10-semnum.png'   # CTA aprovado no lançamento (09/12, R-LC-GRUPO-10), só sem o contador "10/10"
+END_RC = AR / 'endcards' / 'R-LC-CASAL-09-semnum.png'   # CTA casal aprovado no lançamento (09/12, R-LC-CASAL-09), só sem o contador "9/9"
+CTA_G = 'Comece grátis: retrozap.com.br (o primeiro grupo é grátis)'
+CTA_C = 'Comece grátis: retrozap.com.br (a retrospectiva do casal é gratuita)'
+
+CSS += """
+.tier{display:flex;align-items:stretch;gap:0;border-radius:24px;overflow:hidden;background:var(--acai)}
+
+.tier .l{flex:none;width:170px;display:flex;align-items:center;justify-content:center;font:800 96px/1 'Bricolage Grotesque';color:var(--noite)}
+
+.tier .i{flex:1;padding:34px 32px;font-weight:700;font-size:46px;line-height:1.25;display:flex;align-items:center}
+.ab{display:flex;align-items:center;gap:30px;border-radius:34px;padding:34px 40px;font-weight:700;font-size:52px;line-height:1.15}
+.ab .k{flex:none;width:96px;height:96px;border-radius:26px;display:flex;align-items:center;justify-content:center;font:800 60px/1 'Bricolage Grotesque'}
+"""
+
+def num_tag(txt, casal=False):
+    c = 'var(--cereja)' if casal else 'var(--neblina)'
+    return f'<div class="abs mono" style="left:80px;top:70px;font-size:28px;letter-spacing:.08em;color:{c}">{txt}</div>'
+
+# -------------------------------------------------------------------------------------
+# R-C20 · Carrossel CASAL (ter 22/12) · 5 presentes de última hora que cabem no celular
+# -------------------------------------------------------------------------------------
+PRESENTES = [('headphone', 'A playlist do ano de vocês.', 'Uma música por mês de 2026. A de março vai dar briga.'),
+             ('love-letter', 'Um print que você guardou.', 'Aquela mensagem que você nunca apagou. Manda de novo, com um "lembra?".'),
+             ('frame-with-picture', '12 fotos, uma por mês.', 'Junta num álbum só. Vale foto torta e foto de comida.'),
+             ('spiral-calendar-pad', 'Um vale-programa pra 2027.', '"Vale um dia inteiro sem celular." (Esse é o difícil.)'),
+             ('revolving-hearts', 'A retrospectiva de vocês dois.', 'Os troféus do casal, feitos da conversa do ano. E é grátis.')]
+
+def r_c20():
     pages = [page(f'''
-      <div class="abs" style="inset:0;background:var(--chiclete)"></div>
-      <div class="abs mono" style="left:80px;top:70px;font-size:28px;letter-spacing:.08em;color:var(--noite)">5 TIPOS · ARRASTA</div>
-      <div class="abs t" style="left:80px;top:140px;width:920px;font-size:130px;color:var(--noite)">5 tipos de grupo. O seu é qual?</div>{ics}''')]
-    for i, (ic, nome, frase, sinal) in enumerate(TIPOS_G):
+      {num_tag('CASAL · ÚLTIMA HORA', True)}
+      <div class="abs t" style="left:80px;top:140px;width:920px;font-size:124px">5 presentes de última hora <span class="hl">que cabem no celular.</span></div>
+      <div class="abs" style="left:80px;top:720px;width:620px;font-size:46px;font-weight:700;line-height:1.35;color:var(--vinho2)">Faltam 2 dias. Nenhum precisa de frete.</div>
+      <div class="abs" style="left:700px;top:690px">{icard('love-letter', 190, 'var(--rosa1)', 'casal', r=7)}</div>
+      <div class="abs" style="left:80px;top:1150px">{assinatura(330, 'casal')}</div>''', cls='casal')]
+    for i, (ic, t, sub) in enumerate(PRESENTES):
+        pages.append(page(f'''
+          {num_tag(f'PRESENTE {i + 1} DE 5', True)}
+          <div class="abs" style="left:80px;top:170px">{icard(ic, 200, 'var(--rosa1)' if i % 2 == 0 else 'var(--pessego)', 'casal', r=(-1) ** i * 4)}</div>
+          <div class="abs t" style="left:80px;top:540px;width:920px;font-size:{104 if len(t) < 26 else 92}px">{t}</div>
+          <div class="abs" style="left:80px;top:{820 if len(t) < 26 else 920}px;width:900px;font-size:48px;font-weight:700;line-height:1.35;color:var(--vinho2)">{sub}</div>''', cls='casal'))
+    pages.append(C.endcard(END_RC))
+    piece(id='R-C20', fmt='carrossel', day=1, slot='12h30', title='Casal: 5 presentes de última hora que cabem no celular', kind='utilidade', w=1080, h=1350,
+          html=doc('R-C20', FONTS, CSS, ''.join(pages), 1080, 1350),
+          caption=('5 presentes de última hora que cabem no celular. 🎁❤️\n'
+                   'A playlist do ano de vocês, um print que você guardou, 12 fotos (uma por mês), um vale-programa pra 2027 e a retrospectiva de vocês dois.\n\n'
+                   'Manda pro seu amor como indireta (ou salva pra copiar a ideia) 👇\n'
+                   f'{CTA_C}\n#retrozap #casal #presentedenatal #natal #retrospectiva2026'),
+          notes='Utilidade de casal (Casa Casal: Creme + Cereja/Vinho, sem roxo), capa clara depois do R-R24 escuro (21/12). Tema novo: presente de última hora; não repete "o que você quer de presente? Nada." (R-S38), que era piada de frase. Card final = CTA casal aprovado no lançamento (R-LC-CASAL-09, 09/12: "Comece grátis", "A retrospectiva do casal é gratuita"). Só ícones oficiais da casa casal. Sem preço. Motivo de envio: indireta pro parceiro.')
+
+# -------------------------------------------------------------------------------------
+# R-R25 · Reel MEME (qua 23/12) · A lista da ceia no grupo: 7 levam gelo, ninguém leva o prato principal
+# -------------------------------------------------------------------------------------
+def r_r25():
+    T = 15.0; tl = TL(T)
+    s0 = f'''<div {SC(tl, 0, 2.6)}>
+      <div class="abs" style="inset:0;background:var(--noite)"></div>
+      <div class="abs t" style="left:90px;top:520px;width:900px;font-size:112px;{at(.05,'rise')}">A lista da ceia <span class="hl">no grupo:</span></div>
+      <div class="abs" style="left:90px;top:960px;{at(.6,'pop')}">{icard('clipboard', 200, r=-5)}</div>
+    </div>'''
+    itens = [('Lu', 'gelo'), ('Caio', 'gelo'), ('Pedrão', 'gelo e refri'), ('Bia', 'gelo'), ('Rafa', 'guardanapo'), ('Dona Cida', 'gelo'), ('você', 'gelo 🙃')]
+    linhas = ''.join(f'<div style="display:flex;gap:16px;align-items:baseline;padding:10px 0;border-bottom:2px solid #E9D9BC;{at(3.2 + k * .62,"rise",.3)}">'
+                     f'<span class="mono" style="font-size:30px;width:46px">{k + 1}.</span><span style="font-size:38px"><b>{n}:</b> {it}</span></div>' for k, (n, it) in enumerate(itens))
+    nota = (f'<div style="background:#F3EDE2;position:absolute;inset:0">{chat_head()}<div style="padding:26px 34px;color:#111">'
+            f'<div style="font:800 40px/1.1 \'Bricolage Grotesque\';margin-bottom:12px">CEIA DIA 24 · quem leva o quê</div>{linhas}</div></div>')
+    s1 = f'''<div {SC(tl, 2.6, 8.6)}>
+      <div class="abs" style="inset:0;background:var(--acai2)"></div>
+      <div class="abs" style="left:150px;top:300px">{C.phone(nota, 780, 900, screen='#F3EDE2', frame='#0B0414', status_color='#1A0B2E', hora='18:12')}</div>
+      <div class="abs" style="left:90px;top:1420px;{at(7.4,'stamp')}"><span class="lbl" style="background:var(--manga);color:var(--noite);font-size:56px">6 sacos de gelo</span></div>
+    </div>'''
+    s2 = f'''<div {SC(tl, 8.6, 12.0)}>
+      <div class="abs" style="inset:0;background:var(--noite)"></div>
+      <div class="abs t" style="left:90px;top:420px;width:900px;font-size:92px;{at(8.65,'rise')}">Prato principal:</div>
+      <div class="abs t" style="left:90px;top:640px;width:900px;font-size:150px;color:var(--chiclete);{at(9.3,'stamp')}">ninguém.</div>
+      <div class="abs" style="left:90px;top:1000px;width:900px;font-size:48px;font-weight:700;color:var(--neblina);{at(10.2,'fade')}">E a ceia é amanhã.</div>
+    </div>'''
+    s3 = f'<div {SC(tl, 12.0, T)}><div class="abs" style="inset:0;background:var(--noite)"></div>{fim(12.0, "Marca quem vai levar gelo.")}</div>'
+    body = f'<section class="page" style="width:1080px;height:1920px">{s0}{s1}{s2}{s3}</section>'
+    lst = ''.join(f'<div style="display:flex;gap:14px;padding:6px 0;border-bottom:2px solid #E9D9BC"><span class="mono" style="font-size:26px;width:38px">{k + 1}.</span><span style="font-size:32px"><b>{n}:</b> {it}</span></div>' for k, (n, it) in enumerate(itens[:5]))
+    cover = f'''<div class="page" style="width:1080px;height:1350px;background:var(--noite)">
+      <div class="abs t" style="left:80px;top:80px;width:920px;font-size:100px">A lista da ceia <span class="hl">no grupo:</span></div>
+      <div class="abs note" style="left:120px;top:400px;width:600px;padding:30px 40px;transform:rotate(-3deg)">{lst}</div>
+      <div class="abs" style="left:760px;top:430px">{icard('clipboard', 160, r=6)}</div>
+      <div class="abs" style="left:80px;top:1010px"><span class="lbl" style="background:var(--chiclete);color:var(--noite);font-size:54px">prato principal: ninguém.</span></div></div>'''
+    piece(id='R-R25', fmt='reel', day=2, slot='19h45', title='Meme: a lista da ceia no grupo (todo mundo leva gelo)', total=T, poster=.4, kind='meme',
+          music='S06/retrozap/reels/R-R22.mp4',
+          html=doc('R-R25', FONTS, CSS + tl.style(), body, 1080, 1920, reel=True, total=T),
+          cover=cover_from_feed(cover, 'var(--noite)'),
+          caption=('A lista da ceia no grupo: 🧊\n'
+                   'Lu, gelo. Caio, gelo. Pedrão, gelo e refri. Bia, gelo. Prato principal: ninguém. E a ceia é amanhã.\n\n'
+                   'Manda no grupo da ceia antes que seja tarde (e marca quem vai levar gelo) 👇\n'
+                   f'{CTA_G}\n#retrozap #grupodewhatsapp #natal #ceia #meme'),
+          notes='Meme de identidade (lista colaborativa da ceia), piada nova: todos escolhem o item mais fácil. Não repete a vaquinha (R-R24, dinheiro) nem "que horas é a ceia?" (R-S37). Conversa fictícia da Turma do Churras, sem etiqueta na tela. Capa escura (Noite) entre o R-C20 Creme e o R-C21 claro. Música de banco do R-R22 aprovado (S06), saída suave. Sem preço; legenda com "Comece grátis" do lançamento aprovado.')
+
+# -------------------------------------------------------------------------------------
+# R-C21 · Carrossel (qui 24/12) · Jogo da ceia: quem mandou essa mensagem?
+# -------------------------------------------------------------------------------------
+REGRAS = [('speaking-head-in-silhouette', 'Alguém lê em voz alta.', 'Uma mensagem do grupo da família, sem dizer quem mandou.'),
+          ('eyes', 'A mesa chuta quem foi.', 'Vale apontar. Não vale olhar o celular.'),
+          ('medalha-1', 'Acertou, ganha 1 ponto.', 'Se quem mandou negar, vale ponto dobrado.'),
+          ('scroll', 'Rodada bônus: o áudio.', 'Toca 5 segundos de um áudio. Quem adivinha primeiro leva 2 pontos.'),
+          ('party-popper', 'Quem fizer mais pontos…', '…escolhe quem lava a louça.')]
+
+def r_c21():
+    pages = [page(f'''
+      <div class="abs" style="inset:0;background:var(--areia)"></div>
+      <div class="abs mono" style="left:80px;top:70px;font-size:28px;letter-spacing:.08em;color:var(--acai)">JOGO DA CEIA · HOJE À NOITE</div>
+      <div class="abs t" style="left:80px;top:140px;width:920px;font-size:128px;color:var(--noite)">Quem mandou <span style="color:var(--chiclete)">essa mensagem?</span></div>
+      <div class="abs" style="left:80px;top:620px;width:900px;font-size:46px;font-weight:700;line-height:1.35;color:var(--acai)">Um jogo pra ceia que só precisa do grupo da família.</div>
+      <div class="abs ticket" style="left:120px;top:860px;width:760px;padding:34px 40px;transform:rotate(-2deg)"><div style="font-size:40px;line-height:1.3">"alguém sabe se o pavê leva bolacha ou biscoito"</div><div class="mono" style="font-size:28px;margin-top:14px;opacity:.6">— ??? · 14:02</div></div>''')]
+    for i, (ic, t, sub) in enumerate(REGRAS):
         bg = 'var(--noite)' if i % 2 == 0 else 'var(--acai2)'
         pages.append(page(f'''
           <div class="abs" style="inset:0;background:{bg}"></div>
-          <div class="abs mono" style="left:80px;top:70px;font-size:28px;letter-spacing:.08em;color:var(--neblina)">TIPO {i + 1} DE 5</div>
-          <div class="abs" style="left:80px;top:170px">{icard(ic, 230, "var(--manga)" if i % 2 else "var(--areia)", r=(-1) ** i * 4)}</div>
-          <div class="abs t" style="left:80px;top:560px;width:920px;font-size:118px">{nome}</div>
-          <div class="abs" style="left:80px;top:{720 if len(nome) < 16 else 840}px;width:900px;font-size:52px;font-weight:700;color:var(--manga)">{frase}</div>
-          <div class="abs" style="left:80px;top:1010px;width:920px;background:var(--acai);border:3px solid var(--linha);border-radius:26px;padding:26px 32px;font-size:38px;line-height:1.3">
-            <span class="mono" style="font-size:26px;letter-spacing:.08em;color:var(--neblina)">SINAL CLÁSSICO</span><br>{sinal}</div>'''))
-    pages.append(page(f'''
-      <div class="abs" style="inset:0;background:var(--manga)"></div>
-      <div class="abs t" style="left:80px;top:110px;width:920px;font-size:120px;color:var(--noite)">E o seu, é qual?</div>
-      <div class="abs" style="left:80px;top:440px;width:900px;font-size:48px;font-weight:700;line-height:1.35;color:var(--noite)">Manda no grupo e deixa cada um votar. A retrospectiva do ano mostra quem tinha razão.</div>
-      <div class="abs" style="left:80px;top:800px;display:flex;gap:24px">{''.join(icard(t[0], 110, 'var(--noite)') for t in TIPOS_G)}</div>
-      <div class="abs" style="left:80px;top:1120px">{assinatura(360, inv=True)}</div>'''))
+          {num_tag(f'REGRA {i + 1} DE 5')}
+          <div class="abs" style="left:80px;top:170px">{icard(ic, 210, 'var(--manga)' if i % 2 else 'var(--areia)', r=(-1) ** i * 4)}</div>
+          <div class="abs t" style="left:80px;top:560px;width:920px;font-size:{110 if len(t) < 24 else 96}px">{t}</div>
+          <div class="abs" style="left:80px;top:{830 if len(t) < 24 else 930}px;width:900px;font-size:50px;font-weight:700;line-height:1.3;color:var(--manga)">{sub}</div>'''))
     pages.append(C.endcard(END_RG))
-    piece(id='R-C17', fmt='carrossel', day=2, slot='12h30', title='5 tipos de grupo. O seu é qual?', kind='engajamento', w=1080, h=1350,
-          html=doc('R-C17', FONTS, CSS, ''.join(pages), 1080, 1350),
-          caption=('5 tipos de grupo. O seu é qual? 📱\n'
-                   'O arquivo vivo, o só figurinha, a central de avisos, o da madrugada e o que vive.\n\n'
-                   'Manda no grupo e deixa cada um votar 👇\n'
-                   'A retrospectiva do seu grupo: retrozap.com.br\n#retrozap #grupodewhatsapp #amigos #familia #retrospectiva2026'),
-          notes='Tipologia de grupos (identidade), sem repetir os tipos de pessoa das últimas 4 semanas (fantasma, tagarela, podcaster, bom dia). Capa Chiclete para não encostar no Areia do R-R21 nem no Noite do R-R22 na grade. Só ícones oficiais. Sem preço. Card final = CTA aprovado do S04 (R-C10-6). Motivo de envio: votação no grupo.')
+    piece(id='R-C21', fmt='carrossel', day=3, slot='12h30', title='Jogo da ceia: quem mandou essa mensagem?', kind='utilidade', w=1080, h=1350,
+          html=doc('R-C21', FONTS, CSS, ''.join(pages), 1080, 1350),
+          caption=('Jogo pra ceia de hoje: quem mandou essa mensagem? 🎄📱\n'
+                   'Alguém lê uma mensagem do grupo da família em voz alta, a mesa chuta quem foi. Rodada bônus: 5 segundos de áudio. Quem fizer mais pontos escolhe quem lava a louça.\n\n'
+                   'Salva e manda no grupo da família pra jogar hoje à noite 👇\n'
+                   f'{CTA_G}\n#retrozap #natal #ceiadenatal #brincadeira #familia'),
+          notes='Utilidade do dia 24 (brincadeira para a ceia com o próprio grupo). Capa clara (Areia) entre dois reels escuros. A mensagem da capa é fictícia e genérica, sem etiqueta. Card final = CTA aprovado do lançamento (R-LC-GRUPO-10, "Comece grátis", "O primeiro grupo é grátis"). Sem preço. Motivo de envio: jogar na ceia com o grupo.')
 
 # -------------------------------------------------------------------------------------
-# R-R22 · Reel MEME (qui 17/12) · Todo grupo tem um arquivista
+# R-R26 · Reel TREND (sex 25/12) · Expectativa × realidade: o "Feliz Natal" no grupo da família
 # -------------------------------------------------------------------------------------
-def r_r22():
+def r_r26():
     T = 15.0; tl = TL(T)
-    s0 = f'''<div {SC(tl, 0, 2.8)}>
+    s0 = f'''<div {SC(tl, 0, 4.4)}>
+      <div class="abs" style="inset:0;background:var(--acai2)"></div>
+      <div class="abs mono" style="left:90px;top:300px;font-size:40px;letter-spacing:.1em;color:var(--manga);{at(.05,'fade')}">EXPECTATIVA</div>
+      <div class="abs t" style="left:90px;top:380px;width:900px;font-size:96px;{at(.2,'rise')}">25/12, no grupo:</div>
+      <div class="abs ticket" style="left:120px;top:760px;width:840px;padding:44px 48px;transform:rotate(-2deg);{at(1.2,'pop')}">
+        <div style="font-size:46px;line-height:1.35">"Feliz Natal, turma. Obrigado por mais um ano juntos. Amo vocês."</div>
+        <div class="mono" style="font-size:28px;margin-top:16px;opacity:.6">— uma mensagem. 40 corações.</div></div>
+    </div>'''
+    msgs = [('Lu', 'Feliz Natal'), ('Pedrão', 'FELIZ NATAL'), ('Bia', 'feliz natal!!'), ('Caio', 'Feliz Natal 🎄'), ('Rafa', 'Feliz Natal'), ('Lu', 'Feliz Natal (de novo, não sei se foi)')]
+    fl = ''.join(f'<div style="{at(5.0 + k * .38,"rise",.25)}">{C.bubble(t, nome=n, hora="08:0" + str(k), fs=32)}</div>' for k, (n, t) in enumerate(msgs))
+    tela = f'<div style="position:absolute;inset:0;background:#F3EDE2">{chat_head()}<div style="padding-top:10px">{fl}</div></div>'
+    s1 = f'''<div {SC(tl, 4.4, 12.0)}>
       <div class="abs" style="inset:0;background:var(--noite)"></div>
-      <div class="abs t" style="left:90px;top:520px;width:900px;font-size:118px;{at(.05,'rise')}">Todo grupo tem <span class="hl">um arquivista.</span></div>
-      <div class="abs" style="left:90px;top:1000px;{at(.7,'pop')}">{icard('camera-with-flash', 200, r=-5)}</div>
+      <div class="abs mono" style="left:90px;top:190px;font-size:40px;letter-spacing:.1em;color:var(--chiclete);{at(4.45,'fade')}">REALIDADE</div>
+      <div class="abs" style="left:150px;top:290px">{C.phone(tela, 780, 980, screen='#F3EDE2', frame='#0B0414', status_color='#1A0B2E', hora='08:06')}</div>
+      <div class="abs" style="left:90px;top:1330px;{at(8.0,'stamp')}"><span class="lbl" style="background:var(--manga);color:var(--noite);font-size:52px">47 "feliz natal" até 9h</span></div>
+      <div class="abs" style="left:90px;top:1470px;{at(9.4,'stamp')}"><span class="lbl" style="background:var(--chiclete);color:var(--noite);font-size:46px">+ 1 áudio de 4 min do Pedrão</span></div>
     </div>'''
-    cores = ['var(--manga)', 'var(--chiclete)', 'var(--piscina)', 'var(--goiaba)', 'var(--uva)', 'var(--areia)']
-    tiles = ''.join(f'<div style="height:150px;border-radius:12px;background:{cores[k % 6]};opacity:.9;{at(3.0 + k * .05,"pop",.25)}"></div>' for k in range(24))
-    s1 = f'''<div {SC(tl, 2.8, 6.6)}>
-      <div class="abs" style="inset:0;background:var(--acai2)"></div>
-      <div class="abs t" style="left:90px;top:270px;width:900px;font-size:76px;{at(2.85,'fade')}">A galeria dele:</div>
-      <div class="abs" style="left:90px;top:400px;width:900px;display:grid;grid-template-columns:repeat(4,1fr);gap:12px">{tiles}</div>
-      <div class="abs" style="left:90px;top:1380px;{at(4.6,'stamp')}"><span class="lbl" style="background:var(--manga);color:var(--noite);font-size:56px">1.204 prints do grupo</span></div>
-    </div>'''
-    prt = (f'<div style="display:flex;justify-content:flex-end;margin:10px 22px;{at(9.0,"pop",.4)}"><div style="width:420px;background:#fff;border-radius:22px;padding:12px;box-shadow:0 2px 0 rgba(0,0,0,.08)">'
-           f'<div style="background:#ECE5DA;border-radius:14px;padding:14px 16px;font:500 26px/1.3 \'DM Sans\';color:#111"><b style="color:#C2185B">Lu</b><br>eu levo a sobremesa esse ano, prometo<div style="text-align:right;font-size:20px;opacity:.55">14/03 · 22:41</div></div></div></div>')
-    tela = (f'<div style="position:absolute;inset:0;background:#F3EDE2">{chat_head()}<div style="padding-top:18px">'
-            f'<div style="{at(6.9,"rise",.3)}">{C.bubble("quem ficou de levar a sobremesa?", nome="Caio", hora="19:02", fs=34)}</div>'
-            f'<div style="{at(7.7,"rise",.3)}">{C.bubble("eu NUNCA disse isso", nome="Lu", hora="19:03", fs=34)}</div>'
-            f'{prt}<div style="{at(10.4,"rise",.3)}">{C.bubble("👀", nome="Pedrão", hora="19:04", fs=40)}</div></div></div>')
-    s2 = f'''<div {SC(tl, 6.6, 12.0)}>
-      <div class="abs" style="inset:0;background:var(--acai2)"></div>
-      <div class="abs t" style="left:90px;top:250px;width:900px;font-size:66px;{at(6.65,'fade')}">Em dezembro, ele vira testemunha:</div>
-      <div class="abs" style="left:150px;top:420px">{C.phone(tela, 780, 980, screen='#F3EDE2', frame='#0B0414', status_color='#1A0B2E', hora='19:04')}</div>
-    </div>'''
-    s3 = f'<div {SC(tl, 12.0, T)}><div class="abs" style="inset:0;background:var(--noite)"></div>{fim(12.0, "Marca o arquivista.")}</div>'
-    body = f'<section class="page" style="width:1080px;height:1920px">{s0}{s1}{s2}{s3}</section>'
-    mini = ''.join(f'<div style="height:110px;border-radius:10px;background:{cores[k % 6]}"></div>' for k in range(12))
-    cover = f'''<div class="page" style="width:1080px;height:1350px;background:var(--noite)">
-      <div class="abs t" style="left:80px;top:80px;width:920px;font-size:104px">Todo grupo tem <span class="hl">um arquivista.</span></div>
-      <div class="abs" style="left:80px;top:420px;width:560px;display:grid;grid-template-columns:repeat(4,1fr);gap:10px;transform:rotate(-3deg)">{mini}</div>
-      <div class="abs" style="left:700px;top:440px">{icard('camera-with-flash', 170, r=6)}</div>
-      <div class="abs" style="left:80px;top:900px"><span class="lbl" style="background:var(--manga);color:var(--noite);font-size:52px">1.204 prints do grupo</span></div>
-      <div class="abs" style="left:80px;top:1010px;width:920px;font-size:42px;font-weight:700;color:var(--neblina)">"eu NUNCA disse isso" → print de 14/03, 22:41.</div></div>'''
-    piece(id='R-R22', fmt='reel', day=3, slot='19h45', title='Meme: todo grupo tem um arquivista (o que tira print de tudo)', total=T, poster=.6, kind='meme',
-          music='S05/retrozap/reels/R-R19.mp4',
-          html=doc('R-R22', FONTS, CSS + C.REC_CSS + tl.style(), body, 1080, 1920, reel=True, total=T),
-          cover=cover_from_feed(cover, 'var(--noite)'),
-          caption=('Todo grupo tem um arquivista. 📸\n'
-                   '1.204 prints na galeria. Em dezembro, quando alguém diz "eu NUNCA disse isso", ele aparece com a prova: 14/03, 22:41.\n\n'
-                   'Marca o arquivista do seu grupo 👇\n'
-                   'A retrospectiva do seu grupo: retrozap.com.br\n#retrozap #grupodewhatsapp #amigos #meme #print'),
-          notes='Meme "todo grupo tem um…" com tipo novo (o arquivista, que tira print de tudo); não repete fantasma, tagarela, podcaster nem rei do kkkk. Conversa genérica sem etiqueta na tela (pedido do Gui de 04/12: "simulação"/"exemplo" são palavras proibidas na tela; nomes e números seguem fictícios, da Turma do Churras). Música de banco do R-R19 aprovado (S05), saída suave. Sem preço e sem promessa de função do produto.')
-
-# -------------------------------------------------------------------------------------
-# R-C18 · Carrossel CASAL (sex 18/12) · Natal na família de quem?
-# -------------------------------------------------------------------------------------
-JEITOS = [('two-hearts', 'Revezamento.', 'Um ano na família de cada um. Simples, até alguém esquecer de quem foi o ano passado.'),
-          ('house-buildings', 'Dia 24 numa, dia 25 na outra.', 'Duas ceias, dois almoços, zero cochilo.'),
-          ('house-with-garden', 'Ceia em casa, todo mundo convidado.', 'Coragem nível máximo. E muita cadeira emprestada.'),
-          ('mobile-phone-with-rightwards-arrow-at-left', 'Cada um na sua, chamada à meia-noite.', 'Vale pra quem mora longe. Brinde pela tela.')]
-
-def r_c18():
-    pages = [page(f'''
-      <div class="abs mono" style="left:80px;top:70px;font-size:28px;letter-spacing:.08em;color:var(--cereja)">CASAL · DEZEMBRO</div>
-      <div class="abs t" style="left:80px;top:140px;width:920px;font-size:132px">Natal na família <span class="hl">de quem?</span></div>
-      <div class="abs" style="left:80px;top:600px;width:900px;font-size:48px;font-weight:700;line-height:1.35">4 jeitos que os casais resolvem. E um jeito de acabar com a discussão.</div>
-      <div class="abs" style="left:640px;top:860px">{icard('revolving-hearts', 230, 'var(--rosa1)', 'casal', r=6)}</div>
-      <div class="abs" style="left:80px;top:1150px">{assinatura(330, 'casal')}</div>''', cls='casal')]
-    for i, (ic, t, sub) in enumerate(JEITOS):
-        pages.append(page(f'''
-          <div class="abs mono" style="left:80px;top:70px;font-size:28px;letter-spacing:.08em;color:var(--cereja)">JEITO {i + 1} DE 4</div>
-          <div class="abs" style="left:80px;top:170px">{icard(ic, 200, 'var(--rosa1)', 'casal', r=(-1) ** i * 4)}</div>
-          <div class="abs t" style="left:80px;top:540px;width:920px;font-size:{110 if len(t) < 20 else 92}px">{t}</div>
-          <div class="abs" style="left:80px;top:{720 if len(t) < 20 else 880}px;width:900px;font-size:48px;font-weight:700;line-height:1.35;color:var(--vinho2)">{sub}</div>''', cls='casal'))
-    tela = (f'<div style="position:absolute;inset:0;background:#FFF8F4"><div style="height:110px;background:var(--vinho);color:#fff;display:flex;align-items:center;gap:18px;padding:0 26px">'
-            f'<div style="width:70px;height:70px;border-radius:50%;background:var(--rosa1);display:flex;align-items:center;justify-content:center">{icon("two-hearts", 50, "casal")}</div>'
-            f'<div style="font:800 34px/1.1 \'Bricolage Grotesque\'">Dani & Cris</div></div><div style="padding-top:20px">'
-            + C.bubble('esse ano é na sua mãe, né?', nome='Dani', hora='20:10', fs=34)
-            + C.bubble('foi ano passado 🙃', me=True, hora='20:11', bg_me='#FFD6E2', fs=34)
-            + C.bubble('tem como provar?', nome='Dani', hora='20:11', fs=34)
-            + C.bubble('a conversa prova.', me=True, hora='20:12', bg_me='#FFD6E2', fs=34) + '</div></div>')
-    pages.append(page(f'''
-      <div class="abs t" style="left:80px;top:80px;width:920px;font-size:88px">O jeito 1 tem um problema:</div>
-      <div class="abs" style="left:190px;top:270px;transform:scale(.78);transform-origin:top left">{C.phone(tela, 900, 1100, screen='#FFF8F4', frame='#3A0A1C', status_color='#5E0B2B', hora='20:12')}</div>
-      <div class="abs" style="left:80px;top:1180px;font-size:40px;font-weight:700;color:var(--cereja)">A conversa de vocês lembra de tudo.</div>''', cls='casal'))
-    pages.append(C.endcard(END_RC))
-    piece(id='R-C18', fmt='carrossel', day=4, slot='12h30', title='Casal: Natal na família de quem? (4 jeitos)', kind='engajamento', w=1080, h=1350,
-          html=doc('R-C18', FONTS, CSS, ''.join(pages), 1080, 1350),
-          caption=('Natal na família de quem? 🎄❤️\n'
-                   'Revezamento, dia 24 numa e 25 na outra, ceia em casa com todo mundo ou chamada à meia-noite. Qual é o de vocês?\n\n'
-                   'Manda pro seu amor e decide antes do dia 24 👇\n'
-                   'A retrospectiva de vocês dois: retrozap.com.br\n#retrozap #casal #natal #amor #retrospectiva2026'),
-          notes='Casa Casal (Creme + Cereja/Vinho, sem roxo). Tema novo para o casal (não repete "te amo", recibo do amor, apostas nem "chegou?"). Conversa fictícia de Dani & Cris, sem etiqueta na tela (pedido do Gui de 04/12). Ícones oficiais da casa casal. Sem preço. Card final = CTA casal aprovado do S04 (R-C12-5). Motivo de envio: mandar pro parceiro e decidir.')
-
-# -------------------------------------------------------------------------------------
-# R-R23 · Reel TREND (sáb 19/12) · Descreve o seu grupo em 3 ícones
-# -------------------------------------------------------------------------------------
-TRES = [('Grupo da família', ['camera-with-flash', 'heart-hands', 'birthday-cake'], 'foto · "amém" · aniversário', 'var(--goiaba)'),
-        ('Grupo dos amigos', ['clinking-beer-mugs', 'ghost', 'speaker-with-three-sound-waves'], 'saideira · sumido · áudio', 'var(--manga)'),
-        ('Grupo da firma', ['briefcase', 'clipboard', 'eyes'], 'reunião · planilha · visualizou', 'var(--piscina)'),
-        ('Casal', ['two-hearts', 'slice-of-pizza', 'crescent-moon'], 'amor · pizza · "vou dormir"', 'var(--chiclete)')]
-
-def r_r23():
-    T = 15.0; tl = TL(T)
-    s0 = f'''<div {SC(tl, 0, 2.4)}>
-      <div class="abs" style="inset:0;background:var(--acai2)"></div>
-      <div class="abs t" style="left:90px;top:540px;width:900px;font-size:120px;{at(.05,'rise')}">Descreve o seu grupo em <span class="hl">3 ícones.</span></div>
-    </div>'''
-    sc = ''
-    for k, (nome, ics, leg, cor) in enumerate(TRES):
-        a, z = 2.4 + k * 2.6, 2.4 + (k + 1) * 2.6
-        casa = 'casal' if nome == 'Casal' else 'grupo'
-        sc += f'''<div {SC(tl, a, z)}>
-          <div class="abs" style="inset:0;background:{cor}"></div>
-          <div class="abs t" style="left:90px;top:360px;width:900px;font-size:110px;color:var(--noite);{at(a + .05,'fade')}">{nome}:</div>
-          <div class="abs" style="left:90px;top:640px;width:900px;display:flex;justify-content:space-between">{''.join(f'<div style="{at(a + .35 + j * .4,"pop")}">{icard(ic, 200, "var(--areia)", casa, r=(-1) ** j * 5)}</div>' for j, ic in enumerate(ics))}</div>
-          <div class="abs mono" style="left:90px;top:1080px;width:900px;font-size:44px;font-weight:500;color:var(--noite);{at(a + 1.6,'fade')}">{leg}</div>
-        </div>'''
-    e = 2.4 + 4 * 2.6
-    s9 = f'''<div {SC(tl, e, T)}><div class="abs" style="inset:0;background:var(--noite)"></div>
-      <div class="abs t" style="left:90px;top:300px;width:900px;font-size:76px;{at(e + .05,'rise')}">Manda os 3 do seu nos comentários.</div>
-      {fim(e + .3, "e o seu grupo?", top=620)}</div>'''
-    body = f'<section class="page" style="width:1080px;height:1920px">{s0}{sc}{s9}</section>'
-    rows = ''.join(f'<div style="display:flex;align-items:center;justify-content:space-between;padding:18px 0;border-bottom:3px solid var(--linha)"><span class="t" style="font-size:52px">{n}</span>'
-                   f'<span style="display:flex;gap:14px">{"".join(icard(ic, 74, c, "casal" if n == "Casal" else "grupo") for ic in ics)}</span></div>' for n, ics, l, c in TRES)
+    s3 = f'<div {SC(tl, 12.0, T)}><div class="abs" style="inset:0;background:var(--noite)"></div>{fim(12.0, "Feliz Natal pro seu grupo.")}</div>'
+    body = f'<section class="page" style="width:1080px;height:1920px">{s0}{s1}{s3}</section>'
     cover = f'''<div class="page" style="width:1080px;height:1350px;background:var(--acai2)">
-      <div class="abs t" style="left:80px;top:80px;width:920px;font-size:100px">Descreve o seu grupo em <span class="hl">3 ícones.</span></div>
-      <div class="abs" style="left:80px;top:470px;width:920px">{rows}</div></div>'''
-    piece(id='R-R23', fmt='reel', day=5, slot='19h45', title='Trend: descreve o seu grupo em 3 ícones', total=T, poster=.45, kind='trend',
-          music='S05/retrozap/reels/R-R20.mp4',
-          html=doc('R-R23', FONTS, CSS + tl.style(), body, 1080, 1920, reel=True, total=T),
+      <div class="abs" style="left:0;top:675px;width:1080px;height:675px;background:var(--noite)"></div>
+      <div class="abs mono" style="left:80px;top:90px;font-size:34px;letter-spacing:.1em;color:var(--manga)">EXPECTATIVA</div>
+      <div class="abs t" style="left:80px;top:160px;width:920px;font-size:76px;line-height:1.05">"Feliz Natal, turma. Amo vocês." ❤️ ×40</div>
+      <div class="abs mono" style="left:80px;top:760px;font-size:34px;letter-spacing:.1em;color:var(--chiclete)">REALIDADE</div>
+      <div class="abs t" style="left:80px;top:830px;width:920px;font-size:120px">47 "feliz natal" até 9h.</div>
+      <div class="abs" style="left:820px;top:1130px">{icard('speaker-with-three-sound-waves', 100, 'var(--chiclete)', r=6)}</div></div>'''
+    piece(id='R-R26', fmt='reel', day=4, slot='19h45', title='Trend expectativa × realidade: o "Feliz Natal" no grupo', total=T, poster=.55, kind='trend',
+          music='S06/retrozap/reels/R-R23.mp4',
+          html=doc('R-R26', FONTS, CSS + tl.style(), body, 1080, 1920, reel=True, total=T),
           cover=cover_from_feed(cover, 'var(--acai2)'),
-          caption=('Descreve o seu grupo em 3 ícones. 📱\n'
-                   'Família: foto, "amém", aniversário. Amigos: saideira, sumido, áudio. Firma: reunião, planilha, visualizou.\n\n'
-                   'Manda os 3 do seu grupo nos comentários (e manda o reel no grupo pra eles conferirem) 👇\n'
-                   'A retrospectiva do seu grupo: retrozap.com.br\n#retrozap #grupodewhatsapp #amigos #familia #trend'),
-          notes='Trend "descreve X em 3 emojis", feito só com os ícones oficiais do Retrozap (nenhum emoji de terceiros na arte). Uma cor da marca por grupo (Goiaba, Manga, Piscina, Chiclete). Música de banco do R-R20 aprovado (S05), saída suave. Sem preço. Motivo de envio: comentário com os 3 ícones do próprio grupo.')
+          caption=('Expectativa: uma mensagem linda de Natal no grupo. 🎄\n'
+                   'Realidade: 47 "feliz natal" até as 9h, alguém mandando de novo porque não sabe se foi, e um áudio de 4 minutos.\n\n'
+                   'Manda no grupo (vai ser o 48º, mas vale) 👇\n'
+                   f'{CTA_G}\n#retrozap #natal #feliznatal #grupodewhatsapp #trend'),
+          notes='Trend "expectativa × realidade" no dia 25. Tema novo: a enxurrada de "feliz natal" de manhã (não repete o "feliz Natal copiado de outro grupo" do R-S34, que era sobre cópia, nem o "feliz ano novo às 00h00" do R-S43). Conversa fictícia e genérica, sem etiqueta. Capa escura (Açaí + Noite). Música de banco do R-R23 aprovado (S06). Sem preço; legenda com "Comece grátis" do lançamento.')
 
 # -------------------------------------------------------------------------------------
-# R-C19 · Carrossel (dom 20/12) · 6 mensagens de fim de ano pro grupo, pra preencher
+# R-C22 · Carrossel (sáb 26/12) · A semana entre o Natal e o Réveillon: 5 coisas pra fazer no grupo
 # -------------------------------------------------------------------------------------
-MSGS_FIM = ['2026 foi o ano em que a gente ________. Que 2027 tenha mais ________.',
-            'Obrigado, ________, por sempre lembrar o aniversário de todo mundo.',
-            'Prometo responder em menos de ____ dias em 2027.',
-            'Meta do grupo pra 2027: tirar do papel ________.',
-            'Melhor momento do grupo em 2026: ________. Ninguém esquece.',
-            'Feliz ano novo pra quem fez esse grupo existir: ________.']
+IDEIAS = [('spiral-calendar-pad', 'Fechar o Réveillon.', 'Uma enquete com 3 opções e prazo até amanhã. Quem não votar, aceita.'),
+          ('camera-with-flash', 'Eleger a foto oficial do ano.', 'Cada um manda 1. Vale a mais torta.'),
+          ('microphone', 'Escolher o áudio do ano.', 'Aquele que ninguém esquece. Toca de novo no grupo.'),
+          ('marca', 'Fazer a retrospectiva do grupo.', 'Um troféu pra cada um, feito da conversa do ano. O primeiro grupo é grátis.'),
+          ('rocket', 'Marcar o 1º encontro de 2027.', 'Data no grupo antes de dia 31. Senão vira março.')]
 
-def r_c19():
+def r_c22():
     pages = [page(f'''
-      <div class="abs" style="inset:0;background:var(--manga)"></div>
-      <div class="abs mono" style="left:80px;top:70px;font-size:28px;letter-spacing:.08em;color:var(--noite)">FIM DE ANO · 6 MODELOS</div>
-      <div class="abs t" style="left:80px;top:140px;width:920px;font-size:118px;color:var(--noite)">Mensagem de fim de ano pro grupo.</div>
-      <div class="abs t" style="left:80px;top:560px;width:920px;font-size:72px;color:var(--acai)">Pra preencher, não pra copiar.</div>
-      <div class="abs note" style="left:120px;top:780px;width:840px;padding:44px 50px;transform:rotate(-2.5deg)"><div class="t" style="font-size:58px;line-height:1.3">2026 foi o ano em que a gente ________.</div></div>''')]
-    for i, m in enumerate(MSGS_FIM):
-        pages.append(page(f'''
-          <div class="abs mono" style="left:80px;top:70px;font-size:28px;letter-spacing:.08em;color:var(--neblina)">MODELO {i + 1} DE 6</div>
-          <div class="abs note" style="left:80px;top:220px;width:920px;height:654px;padding:22px 60px;transform:rotate({(-1) ** i * 1.5}deg)">
-            <div class="t" style="font-size:66px;line-height:81px;letter-spacing:-.02em">{m}</div>
-            <div class="abs mono" style="right:60px;top:526px;font-size:36px;line-height:81px">— assinado: __________</div></div>
-          <div class="abs" style="left:{780 if i % 2 else 80}px;top:930px">{icard(['party-popper', 'heart-hands', 'speech-balloon', 'rocket', 'camera-with-flash', 'sparkles'][i], 110, 'var(--manga)', r=(-1) ** i * 6)}</div>
-          <div class="abs" style="left:80px;top:1170px;font-size:42px;font-weight:700;color:var(--manga)">Tira print, preenche e manda no grupo.</div>'''))
-    pages.append(C.endcard(END_RG))
-    piece(id='R-C19', fmt='carrossel', day=6, slot='12h30', title='6 mensagens de fim de ano pro grupo (pra preencher)', kind='utilidade', w=1080, h=1350,
-          html=doc('R-C19', FONTS, CSS, ''.join(pages), 1080, 1350),
-          caption=('Mensagem de fim de ano pro grupo: pra preencher, não pra copiar. ✍️\n'
-                   '"2026 foi o ano em que a gente ____." "Prometo responder em menos de __ dias em 2027." 6 modelos pra completar com a história de vocês.\n\n'
-                   'Salva, preenche e manda no grupo 👇\n'
-                   'A retrospectiva do seu grupo: retrozap.com.br\n#retrozap #grupodewhatsapp #fimdeano #anonovo #amigos'),
-          notes='Utilidade de fim de ano (modelos com lacunas), no bloco de notas da marca (Areia pautado). Capa Manga entre o Noite do R-R23 e o Piscina do R-R24 na grade. Sem preço. Card final = CTA aprovado do S04 (R-C10-6). Motivo de envio: preencher e mandar no grupo.')
-
-# -------------------------------------------------------------------------------------
-# R-R24 · Reel MEME (seg 21/12) · O grupo quando é foto × quando é a vaquinha da ceia
-# -------------------------------------------------------------------------------------
-def r_r24():
-    T = 15.0; tl = TL(T)
-    reacoes = ['que lindoooo', 'a cara do pai', '❤️❤️❤️', 'meu Deus que fofura', 'manda mais', 'tô chorando']
-    fl = ''.join(f'<div style="{at(1.6 + k * .45,"rise",.3)}">{C.bubble(r, nome=n, hora="10:0" + str(k), fs=34)}</div>' for k, (r, n) in enumerate(zip(reacoes, ['Bia', 'Lu', 'Rafa', 'Caio', 'Bia', 'Lu'])))
-    tela1 = f'<div style="position:absolute;inset:0;background:#F3EDE2">{chat_head()}<div style="padding-top:14px">{fl}</div></div>'
-    s1 = f'''<div {SC(tl, 0, 6.4)}>
       <div class="abs" style="inset:0;background:var(--piscina)"></div>
-      <div class="abs t" style="left:90px;top:250px;width:900px;font-size:76px;color:var(--noite);{at(.05,'fade')}">Quando alguém manda foto do bebê:</div>
-      <div class="abs" style="left:150px;top:440px">{C.phone(tela1, 780, 940, screen='#F3EDE2', frame='#0B0414', status_color='#1A0B2E', hora='10:05')}</div>
-      <div class="abs" style="left:90px;top:1430px;{at(4.6,'stamp')}"><span class="lbl" style="background:var(--noite);color:var(--manga);font-size:52px">32 respostas em 5 min</span></div>
-    </div>'''
-    tela2 = (f'<div style="position:absolute;inset:0;background:#F3EDE2">{chat_head()}<div style="padding-top:14px">'
-             f'<div style="{at(6.8,"rise",.3)}">{C.bubble("gente, falta a parte de 6 pessoas na vaquinha da ceia 🙏", me=True, hora="18:30", bg_me="#FFE3A3", fs=34)}</div>'
-             f'<div style="text-align:right;margin:6px 30px;font:500 26px/1 \'DM Sans\';color:#777;{at(8.0,"fade")}">visto por 14</div>'
-             f'<div style="text-align:center;margin-top:120px;font:700 30px/1 \'DM Sans\';color:#999;{at(9.4,"fade")}">… silêncio …</div></div></div>')
-    s2 = f'''<div {SC(tl, 6.4, 12.0)}>
-      <div class="abs" style="inset:0;background:#2A2433"></div>
-      <div class="abs t" style="left:90px;top:250px;width:900px;font-size:76px;color:var(--neblina);{at(6.45,'fade')}">Quando alguém pede a vaquinha:</div>
-      <div class="abs" style="left:150px;top:440px">{C.phone(tela2, 780, 940, screen='#F3EDE2', frame='#0B0414', status_color='#1A0B2E', hora='18:31')}</div>
-      <div class="abs" style="left:90px;top:1400px;{at(9.8,'pop')}">{icard('turtle', 120, 'var(--neblina)')}</div>
-    </div>'''
-    s3 = f'<div {SC(tl, 12.0, T)}><div class="abs" style="inset:0;background:var(--noite)"></div>{fim(12.0, "Marca quem ainda não pagou.")}</div>'
-    body = f'<section class="page" style="width:1080px;height:1920px">{s1}{s2}{s3}</section>'
-    cover = f'''<div class="page" style="width:1080px;height:1350px;background:var(--noite);color:var(--piscina)">
-      <div class="abs" style="left:0;top:700px;width:1080px;height:650px;background:#2A2433"></div>
-      <div class="abs t" style="left:80px;top:80px;width:920px;font-size:84px">Foto do bebê no grupo:</div>
-      <div class="abs t" style="left:80px;top:300px;width:920px;font-size:170px">32</div>
-      <div class="abs" style="left:80px;top:490px;font-size:46px;font-weight:700">respostas em 5 minutos</div>
-      <div class="abs t" style="left:80px;top:770px;width:920px;font-size:84px;color:var(--neblina)">A vaquinha da ceia:</div>
-      <div class="abs t" style="left:80px;top:990px;width:920px;font-size:120px;color:var(--areia)">visto por 14.</div>
-      <div class="abs" style="left:800px;top:1130px">{icard('turtle', 110, 'var(--neblina)')}</div></div>'''
-    piece(id='R-R24', fmt='reel', day=7, slot='19h45', title='Meme: o grupo quando é foto do bebê × quando é a vaquinha da ceia', total=T, poster=.62, kind='meme',
-          music='S05/retrozap/reels/R-R21.mp4',
-          html=doc('R-R24', FONTS, CSS + C.REC_CSS + tl.style(), body, 1080, 1920, reel=True, total=T),
-          cover=cover_from_feed(cover, 'var(--noite)'),
-          caption=('Foto do bebê no grupo: 32 respostas em 5 minutos. 👶\n'
-                   'A vaquinha da ceia: "visto por 14". E silêncio.\n\n'
-                   'Manda no grupo da ceia e marca quem ainda não pagou 👇\n'
-                   'A retrospectiva do seu grupo: retrozap.com.br\n#retrozap #grupodewhatsapp #natal #ceia #meme'),
-          notes='Meme de contraste (comportamento de grupo) com tema novo: a vaquinha da ceia. Conversa genérica e fictícia, sem etiqueta na tela (pedido do Gui de 04/12). Sem afirmar que a retrospectiva mede visualizações (não mede). Capa escura (Noite × cinza, número em Piscina) porque a coluna da esquerda da grade já tinha Creme e Areia. Música de banco do R-R21 aprovado (S05), saída suave. Sem preço.')
+      <div class="abs mono" style="left:80px;top:70px;font-size:28px;letter-spacing:.08em;color:var(--noite)">26/12 A 31/12 · ARRASTA</div>
+      <div class="abs t" style="left:80px;top:140px;width:920px;font-size:118px;color:var(--noite)">A semana entre o Natal e o Réveillon:</div>
+      <div class="abs t" style="left:80px;top:610px;width:920px;font-size:84px;color:var(--acai)">5 coisas pra fazer no grupo.</div>
+      <div class="abs" style="left:80px;top:900px;display:flex;gap:22px">{''.join(icard(t[0], 110, 'var(--areia)', r=(-1) ** k * 5) for k, t in enumerate(IDEIAS))}</div>''')]
+    for i, (ic, t, sub) in enumerate(IDEIAS):
+        bg = 'var(--noite)' if i % 2 == 0 else 'var(--acai2)'
+        pages.append(page(f'''
+          <div class="abs" style="inset:0;background:{bg}"></div>
+          {num_tag(f'{i + 1} DE 5')}
+          <div class="abs" style="left:80px;top:170px">{icard(ic, 210, 'var(--piscina)' if i % 2 else 'var(--areia)', r=(-1) ** i * 4)}</div>
+          <div class="abs t" style="left:80px;top:560px;width:920px;font-size:{108 if len(t) < 24 else 94}px">{t}</div>
+          <div class="abs" style="left:80px;top:{830 if len(t) < 24 else 930}px;width:900px;font-size:50px;font-weight:700;line-height:1.3;color:var(--piscina)">{sub}</div>'''))
+    pages.append(C.endcard(END_RG))
+    piece(id='R-C22', fmt='carrossel', day=5, slot='12h30', title='Entre o Natal e o Réveillon: 5 coisas pra fazer no grupo', kind='utilidade', w=1080, h=1350,
+          html=doc('R-C22', FONTS, CSS, ''.join(pages), 1080, 1350),
+          caption=('A semana entre o Natal e o Réveillon: 5 coisas pra fazer no grupo. 📅\n'
+                   'Fechar o Réveillon (com prazo), eleger a foto oficial do ano, escolher o áudio do ano, fazer a retrospectiva do grupo e marcar o 1º encontro de 2027.\n\n'
+                   'Manda no grupo e começa pela enquete 👇\n'
+                   f'{CTA_G}\n#retrozap #grupodewhatsapp #reveillon #fimdeano #amigos'),
+          notes='Utilidade da "semana morta" (26 a 31/12), checklist para o grupo. Capa Piscina (clara) entre o R-R26 escuro e o R-R27 escuro. Não repete o bolão 2027 (R-C15) nem as mensagens pra preencher (R-C19). Item 4 usa só o que o lançamento aprovado diz ("um troféu pra cada um", "o primeiro grupo é grátis"). Card final = CTA do lançamento (R-LC-GRUPO-10). Sem preço. Motivo de envio: organizar o grupo.')
 
 # -------------------------------------------------------------------------------------
-# Stories (1 sequência de 3 por dia, 12h, sem adesivo): Frase pro grupo (layout aprovado no S05)
+# R-R27 · Reel TREND (dom 27/12) · Tier list das mensagens de fim de ano no grupo
 # -------------------------------------------------------------------------------------
-FRASES6 = [
-    (1, 'grupo', 'Todo grupo tem quem pergunta "que horas é a ceia?" três vezes no mesmo dia.', 'spiral-calendar-pad', 'Marca quem pergunta no seu.'),
-    (2, 'casal', 'Casal em dezembro: "o que você quer de presente?" "Nada." (Era alguma coisa.)', 'face-with-pleading-eyes', 'Manda pro seu amor. E fala o que você quer.'),
-    (3, 'grupo', 'O grupo da família em dezembro tem mais figurinha que mensagem.', 'sparkles', 'Quem manda mais figurinha no seu?'),
-    (4, 'grupo', 'Todo grupo tem alguém que muda o nome do grupo em dezembro.', 'label', 'Qual é o nome do seu agora?'),
-    (5, 'casal', 'Casal: "chego em 10 minutos" é uma unidade de medida, não de tempo.', 'hot-beverage', 'Manda pra quem diz "10 minutos".'),
-    (6, 'grupo', 'Todo grupo tem quem manda a localização da festa, e mesmo assim alguém liga perguntando.', 'house-with-garden', 'Marca quem liga.'),
-    (7, 'grupo', 'Todo grupo tem quem guarda o "feliz ano novo" pra mandar às 00h00 em ponto.', 'party-popper', 'Marca o pontual do seu grupo.'),
-]
+TIERS = [('S', 'var(--manga)', 'Áudio de 3 min chorando, às 00h04.'),
+         ('A', 'var(--goiaba)', 'Textão com foto antiga do grupo.'),
+         ('B', 'var(--piscina)', '"Feliz ano novo, família!" com nome de todo mundo.'),
+         ('C', 'var(--uva)', 'Figurinha de fogos. Só.'),
+         ('D', 'var(--neblina)', 'Corrente copiada com "repassa pra 10 grupos".')]
+
+def r_r27():
+    T = 15.0; tl = TL(T)
+    s0 = f'''<div {SC(tl, 0, 2.6)}>
+      <div class="abs" style="inset:0;background:var(--noite)"></div>
+      <div class="abs t" style="left:90px;top:500px;width:900px;font-size:112px;{at(.05,'rise')}">Tier list: mensagens de <span class="hl">fim de ano</span> no grupo.</div>
+    </div>'''
+    rows = ''.join(f'<div class="tier" style="margin-bottom:24px;{at(3.0 + (4 - k) * 1.3,"slideL")}"><div class="l" style="background:{c}">{l}</div><div class="i">{t}</div></div>'
+                   for k, (l, c, t) in enumerate(TIERS))
+    s1 = f'''<div {SC(tl, 2.6, 11.4)}>
+      <div class="abs" style="inset:0;background:var(--acai2)"></div>
+      <div class="abs" style="left:70px;top:300px;width:940px">{rows}</div>
+      <div class="abs" style="left:90px;top:1400px;width:900px;font-size:44px;font-weight:700;color:var(--neblina);{at(9.8,'fade')}">E você, manda qual?</div>
+    </div>'''
+    s3 = f'<div {SC(tl, 11.4, T)}><div class="abs" style="inset:0;background:var(--noite)"></div>{fim(11.4, "Diz o seu tier nos comentários.")}</div>'
+    body = f'<section class="page" style="width:1080px;height:1920px">{s0}{s1}{s3}</section>'
+    rows_c = ''.join(f'<div class="tier" style="margin-bottom:14px"><div class="l" style="background:{c};width:120px;font-size:64px">{l}</div><div class="i" style="font-size:32px;padding:16px 22px">{t}</div></div>' for l, c, t in TIERS)
+    cover = f'''<div class="page" style="width:1080px;height:1350px;background:var(--noite)">
+      <div class="abs t" style="left:80px;top:70px;width:920px;font-size:84px">Tier list: mensagens de <span class="hl">fim de ano.</span></div>
+      <div class="abs" style="left:80px;top:360px;width:920px">{rows_c}</div></div>'''
+    piece(id='R-R27', fmt='reel', day=6, slot='19h45', title='Trend tier list: as mensagens de fim de ano no grupo', total=T, poster=.62, kind='trend',
+          music='S06/retrozap/reels/R-R24.mp4',
+          html=doc('R-R27', FONTS, CSS + tl.style(), body, 1080, 1920, reel=True, total=T),
+          cover=cover_from_feed(cover, 'var(--noite)'),
+          caption=('Tier list das mensagens de fim de ano no grupo. 🏆\n'
+                   'S: áudio de 3 minutos chorando às 00h04. A: textão com foto antiga. B: "feliz ano novo" com o nome de todo mundo. C: figurinha de fogos. D: corrente copiada.\n\n'
+                   'Manda no grupo e cada um diz em que tier tá 👇\n'
+                   f'{CTA_G}\n#retrozap #grupodewhatsapp #anonovo #tierlist #trend'),
+          notes='Trend "tier list" (formato do Playbook), só com tipografia e cores da marca. Tema novo: tipos de mensagem de fim de ano (não repete o "feliz ano novo às 00h00" do R-S43 nem as mensagens pra preencher do R-C19). Capa escura (Noite) entre R-C22 Piscina e R-C23 Creme. Música de banco do R-R24 aprovado (S06). Sem preço; legenda com "Comece grátis".')
+
+# -------------------------------------------------------------------------------------
+# R-C23 · Carrossel CASAL (seg 28/12) · Quiz do casal 2026: quem disse isso?
+# -------------------------------------------------------------------------------------
+FRASES_C = [('"Tô saindo." (Ainda não tinha saído do banho.)', 'face-with-tears-of-joy'),
+            ('"Escolhe você o filme." (E recusou os 6.)', 'clapper-board'),
+            ('"Não tô com fome." (Comeu metade da pizza do outro.)', 'slice-of-pizza'),
+            ('"Vou dormir cedo hoje." (2h14, ainda mandando vídeo.)', 'crescent-moon'),
+            ('"Tanto faz onde a gente passa o Réveillon." (Não fazia.)', 'party-popper')]
+
+def r_c23():
+    pages = [page(f'''
+      {num_tag('CASAL · QUIZ DE FIM DE ANO', True)}
+      <div class="abs t" style="left:80px;top:140px;width:920px;font-size:130px">Quiz do casal 2026: <span class="hl">quem disse isso?</span></div>
+      <div class="abs" style="left:80px;top:620px;width:900px;font-size:46px;font-weight:700;line-height:1.35;color:var(--vinho2)">5 frases. Cada um responde no seu celular, sem olhar o do outro. Depois comparem.</div>
+      <div class="abs" style="left:80px;top:930px;display:flex;gap:26px">{icard('two-hearts', 130, 'var(--rosa1)', 'casal', r=-5)}{icard('right-pointing-magnifying-glass', 130, 'var(--pessego)', 'casal', r=4)}</div>
+      <div class="abs" style="left:620px;top:1180px">{assinatura(330, 'casal')}</div>''', cls='casal')]
+    for i, (f, ic) in enumerate(FRASES_C):
+        pages.append(page(f'''
+          {num_tag(f'FRASE {i + 1} DE 5', True)}
+          <div class="abs" style="left:80px;top:170px">{icard(ic, 170, 'var(--rosa1)' if i % 2 == 0 else 'var(--pessego)', 'casal', r=(-1) ** i * 4)}</div>
+          <div class="abs t" style="left:80px;top:460px;width:920px;font-size:{88 if len(f) < 50 else 78}px;line-height:1.02">{f}</div>
+          <div class="abs" style="left:80px;top:1010px;width:920px;display:flex;gap:28px">
+            <div class="ab" style="flex:1;background:var(--rosa1)"><div class="k" style="background:var(--cereja);color:#fff">A</div>Eu</div>
+            <div class="ab" style="flex:1;background:var(--rosa1)"><div class="k" style="background:var(--vinho);color:#fff">B</div>Você</div></div>''', cls='casal'))
+    pages.append(C.endcard(END_RC))
+    piece(id='R-C23', fmt='carrossel', day=7, slot='12h30', title='Casal: quiz de 2026, quem disse isso? (5 frases)', kind='engajamento', w=1080, h=1350,
+          html=doc('R-C23', FONTS, CSS, ''.join(pages), 1080, 1350),
+          caption=('Quiz do casal 2026: quem disse isso? 💬❤️\n'
+                   '"Tô saindo" (ainda no banho), "escolhe você o filme" (e recusou os 6), "não tô com fome" (comeu metade da pizza do outro)…\n\n'
+                   'Manda pro seu amor, cada um responde sem olhar e depois comparem 👇\n'
+                   f'{CTA_C}\n#retrozap #casal #quizdecasal #anonovo #retrospectiva2026'),
+          notes='Engajamento de casal (Casa Casal), quiz "quem disse isso?" com respostas Eu × Você. Frases novas (não repete "tanto faz" do R-S16 como piada: aqui é sobre o Réveillon, e nenhuma das apostas do R-C8). Capa clara (Creme) entre dois reels escuros. Card final = CTA casal do lançamento (R-LC-CASAL-09). Sem preço. Motivo de envio: jogar com o parceiro.')
+
+# -------------------------------------------------------------------------------------
+# R-R28 · Reel MEME (ter 29/12) · O grupo tentando decidir o Réveillon
+# -------------------------------------------------------------------------------------
+def r_r28():
+    T = 15.0; tl = TL(T)
+    s0 = f'''<div {SC(tl, 0, 2.6)}>
+      <div class="abs" style="inset:0;background:var(--noite)"></div>
+      <div class="abs t" style="left:90px;top:500px;width:900px;font-size:108px;{at(.05,'rise')}">O grupo decidindo <span class="hl">onde vai ser o Réveillon:</span></div>
+    </div>'''
+    dias = [('01/12', '"bora fazer algo esse ano?"', '14 👍'), ('10/12', '"praia ou casa de alguém?"', '0 respostas'), ('18/12', '"faz uma enquete"', 'enquete criada'),
+            ('26/12', 'enquete: praia 4 · casa 4 · tanto faz 4', 'empate'), ('29/12', '"então… onde vai ser?"', '41 mensagens, 0 decisões')]
+    blocos = ''.join(f'<div style="display:flex;gap:26px;align-items:center;margin-bottom:40px;{at(3.0 + k * 1.45,"slideL")}">'
+                     f'<span class="lbl" style="flex:none;background:{"var(--chiclete)" if k == 4 else "var(--manga)"};color:var(--noite);font-size:40px">{d}</span>'
+                     f'<div class="flux" style="flex:1;text-align:left;font-size:44px;padding:30px 32px">{t}<div class="mono" style="font-size:32px;color:var(--neblina);margin-top:6px">{r}</div></div></div>' for k, (d, t, r) in enumerate(dias))
+    s1 = f'''<div {SC(tl, 2.6, 11.6)}>
+      <div class="abs" style="inset:0;background:var(--acai2)"></div>
+      <div class="abs" style="left:70px;top:280px;width:940px">{blocos}</div>
+    </div>'''
+    s3 = f'<div {SC(tl, 11.6, T)}><div class="abs" style="inset:0;background:var(--noite)"></div>{fim(11.6, "Manda no grupo. Faltam 2 dias.")}</div>'
+    body = f'<section class="page" style="width:1080px;height:1920px">{s0}{s1}{s3}</section>'
+    cover = f'''<div class="page" style="width:1080px;height:1350px;background:var(--noite)">
+      <div class="abs t" style="left:80px;top:80px;width:920px;font-size:96px">Onde vai ser <span class="hl">o Réveillon?</span></div>
+      <div class="abs" style="left:80px;top:420px;width:920px;display:flex;flex-direction:column;gap:18px">
+        <div class="flux" style="text-align:left">praia · 4 votos</div><div class="flux" style="text-align:left">casa de alguém · 4 votos</div><div class="flux" style="text-align:left">tanto faz · 4 votos</div></div>
+      <div class="abs" style="left:80px;top:960px"><span class="lbl" style="background:var(--chiclete);color:var(--noite);font-size:50px">41 mensagens, 0 decisões</span></div></div>'''
+    piece(id='R-R28', fmt='reel', day=8, slot='19h45', title='Meme: o grupo tentando decidir onde vai ser o Réveillon', total=T, poster=.7, kind='meme',
+          music='S05/retrozap/reels/R-R19.mp4',
+          html=doc('R-R28', FONTS, CSS + tl.style(), body, 1080, 1920, reel=True, total=T),
+          cover=cover_from_feed(cover, 'var(--noite)'),
+          caption=('O grupo decidindo onde vai ser o Réveillon: 🎆\n'
+                   '01/12 "bora fazer algo?". 10/12 "praia ou casa?" (0 respostas). 18/12 "faz uma enquete". 26/12 empate triplo. 29/12: 41 mensagens, 0 decisões.\n\n'
+                   'Manda no grupo e decide hoje (faltam 2 dias) 👇\n'
+                   f'{CTA_G}\n#retrozap #grupodewhatsapp #reveillon #anonovo #meme'),
+          notes='Meme de linha do tempo (o grupo que não decide). Piada nova: indecisão do Réveillon (a "confra em votação desde outubro" do R-R8 tem mais de 4 semanas e era outra piada). Conversa genérica sem nomes. Capa escura (Noite) fecha a semana. Música de banco do R-R19 aprovado (S05). Sem preço; legenda com "Comece grátis".')
+
+# -------------------------------------------------------------------------------------
+# Stories R-S44..R-S51 (1 sequência de 3 por dia, 12h, sem adesivo): "Isso ou aquilo de fim de ano" (enquete desenhada)
+# Quadro 1: pergunta + A/B · Quadro 2: "responde no direct" + manda no grupo · Quadro 3: CTA "Comece grátis" (lançamento)
+# -------------------------------------------------------------------------------------
+ENQ = [(1, 'grupo', 'Ceia da família:', 'Dia 24 à noite', 'Almoço do dia 25', 'house-with-garden'),
+       (2, 'casal', 'Natal a dois:', 'Pijama combinando', 'Nem pensar', 'two-hearts'),
+       (3, 'grupo', 'Na mesa da ceia:', 'Celular liberado', 'Cesta de celulares', 'mobile-phone-with-rightwards-arrow-at-left'),
+       (4, 'grupo', 'Sobra da ceia no dia 25:', 'Requenta tudo', 'Pede pizza', 'slice-of-pizza'),
+       (5, 'casal', 'Réveillon a dois:', 'Praia lotada', 'Sofá e fogos pela janela', 'couch-and-lamp'),
+       (6, 'grupo', 'Retrospectiva do grupo:', 'Revela hoje no grupo', 'Guarda pra revelar na virada', 'marca'),
+       (7, 'grupo', 'Roupa da virada:', 'Branco, como sempre', 'Cor da sorte de 2027', 'sparkles'),
+       (8, 'casal', 'Meia-noite:', 'Beijo primeiro', 'Mensagem pra família primeiro', 'heavy-black-heart')]
 
 def r_stories():
-    for n, (d, casa, frase, ic, prompt) in enumerate(FRASES6):
-        sid = f'R-S{37 + n}'
+    for n, (d, casa, perg, a, b, ic) in enumerate(ENQ):
+        sid = f'R-S{44 + n}'
         cs = casa == 'casal'
+        cls = 'casal' if cs else ''
         bg = 'var(--creme)' if cs else 'var(--noite)'
         fg = 'var(--vinho)' if cs else 'var(--areia)'
         acc = 'var(--cereja)' if cs else 'var(--manga)'
-        tk_bg = '#fff' if cs else 'var(--areia)'
-        fs1 = 84 if len(frase) < 60 else (74 if len(frase) < 80 else 66)
-        f1 = f'''<section class="page {'casal' if cs else ''}" style="width:1080px;height:1920px;background:{bg}">
-          <div class="abs" style="left:90px;top:320px;width:880px;background:{tk_bg};color:{'var(--vinho)' if cs else 'var(--noite)'};border-radius:26px;padding:46px 50px 70px;transform:rotate(-2deg);box-shadow:0 30px 60px rgba(0,0,0,.3)">
-            <div style="display:flex;justify-content:space-between;align-items:center"><span class="mono" style="font-size:26px;letter-spacing:.06em">{'CASAL' if cs else 'GRUPO'} · {C.DIAS[d].upper()}</span>
-              <div style="width:110px;height:110px;border-radius:28px;background:{acc};display:flex;align-items:center;justify-content:center">{icon(ic, 84, casa)}</div></div>
-            <div style="border-top:4px dashed {'var(--clinha)' if cs else 'var(--neblina)'};margin:28px 0"></div>
-            <div class="t" style="font-size:{fs1}px;line-height:1.02">{frase}</div></div>
-          <div class="abs" style="left:90px;top:1380px;font-size:46px;font-weight:700;color:{acc}">Tira print e manda {'pro seu amor' if cs else 'no grupo'}.</div>
-          <div class="abs" style="left:90px;top:1480px">{assinatura(260, casa)}</div></section>'''
-        f2 = f'''<section class="page {'casal' if cs else ''}" style="width:1080px;height:1920px;background:{bg};color:{fg}">
-          <div class="abs t" style="left:90px;top:330px;width:900px;font-size:{76 if len(frase) < 80 else 68}px">{frase}</div>
-          <div class="abs" style="left:90px;top:880px;width:320px;height:320px;border-radius:80px;background:{acc};display:flex;align-items:center;justify-content:center;transform:rotate(-4deg)">{icon(ic, 240, casa)}</div>
-          <div class="abs t" style="left:90px;top:1300px;width:900px;font-size:70px;color:{acc}">{prompt}</div>
+        box = 'var(--rosa1)' if cs else 'var(--acai)'
+        kA, kB = ('var(--cereja)', 'var(--vinho)') if cs else ('var(--manga)', 'var(--chiclete)')
+        kfg = '#fff' if cs else 'var(--noite)'
+        opt = lambda k, t, kc: f'<div class="ab" style="background:{box};color:{fg}"><div class="k" style="background:{kc};color:{kfg}">{k}</div>{t}</div>'
+        f1 = f'''<section class="page {cls}" style="width:1080px;height:1920px;background:{bg};color:{fg}">
+          <div class="abs mono" style="left:90px;top:250px;font-size:30px;letter-spacing:.08em;color:{acc}">ISSO OU AQUILO · {C.DIAS[d].upper()}</div>
+          <div class="abs" style="left:780px;top:220px">{icard(ic, 120, box, casa, r=6)}</div>
+          <div class="abs t" style="left:90px;top:440px;width:900px;font-size:{104 if len(perg) < 20 else 92}px">{perg}</div>
+          <div class="abs" style="left:90px;top:820px;width:900px;display:grid;gap:30px">{opt('A', a, kA)}{opt('B', b, kB)}</div>
+          <div class="abs" style="left:90px;top:1300px;width:900px;font-size:48px;font-weight:700;color:{acc}">Responde no direct: A ou B?</div>
+          <div class="abs" style="left:90px;top:1500px">{assinatura(240, casa)}</div></section>'''
+        f2 = f'''<section class="page {cls}" style="width:1080px;height:1920px;background:{bg};color:{fg}">
+          <div class="abs t" style="left:90px;top:380px;width:900px;font-size:96px">{'Agora pergunta pro seu amor.' if cs else 'Agora faz a votação no grupo.'}</div>
+          <div class="abs" style="left:90px;top:760px;width:320px;height:320px;border-radius:80px;background:{acc};display:flex;align-items:center;justify-content:center;transform:rotate(-4deg)">{icon(ic, 240, casa)}</div>
+          <div class="abs" style="left:90px;top:1200px;width:900px;font-size:52px;font-weight:700;line-height:1.3">{'Tira print e manda: "A ou B?" Quem perder escolhe o próximo filme.' if cs else 'Tira print e manda no grupo. Quem ficar no lado perdedor organiza a próxima.'}</div>
           <div class="abs" style="left:90px;top:1520px">{assinatura(240, casa)}</div></section>'''
         if cs:
             f3 = f'''<section class="page casal" style="width:1080px;height:1920px;background:var(--creme);color:var(--vinho)">
               <div class="abs" style="left:90px;top:300px">{assinatura(300, 'casal')}</div>
               <div class="abs t" style="left:90px;top:430px;width:900px;font-size:110px">A retrospectiva de <span class="hl">vocês dois.</span></div>
-              <div class="abs" style="left:90px;top:860px;width:900px;font-size:46px;font-weight:700;line-height:1.5">✓ Troféus do casal, feitos da conversa<br>✓ Quem manda mais, quem responde mais rápido<br>✓ Nada sai do seu celular</div>
-              <div class="abs" style="left:90px;top:1360px;width:900px;height:140px;border-radius:30px;background:var(--cereja);color:#fff;display:flex;align-items:center;justify-content:center;font:800 56px/1 'Bricolage Grotesque'">Fazer a de vocês →</div>
-              <div class="abs mono" style="left:0;right:0;top:1550px;text-align:center;font-size:38px">retrozap.com.br</div></section>'''
+              <div class="abs" style="left:90px;top:860px;width:900px;font-size:46px;font-weight:700;line-height:1.5">✓ Um troféu pra cada um, um contra o outro<br>✓ Feita da conversa de vocês<br>✓ As mensagens não saem do seu celular</div>
+              <div class="abs" style="left:90px;top:1300px;width:900px;font-size:44px;font-weight:700;color:var(--cereja)">A retrospectiva do casal é gratuita.</div>
+              <div class="abs" style="left:90px;top:1400px;width:900px;height:140px;border-radius:30px;background:var(--cereja);color:#fff;display:flex;align-items:center;justify-content:center;font:800 56px/1 'Bricolage Grotesque'">Comece grátis →</div>
+              <div class="abs mono" style="left:0;right:0;top:1590px;text-align:center;font-size:38px">retrozap.com.br</div></section>'''
         else:
             f3 = f'''<section class="page" style="width:1080px;height:1920px;background:var(--noite);color:var(--areia)">
               <div class="abs" style="left:90px;top:300px">{assinatura(300)}</div>
               <div class="abs t" style="left:90px;top:430px;width:900px;font-size:110px">A retrospectiva do seu grupo do WhatsApp.</div>
-              <div class="abs" style="left:90px;top:900px;width:900px;font-size:46px;font-weight:700;line-height:1.5">✓ Um troféu pra cada um, feito da conversa do ano<br>✓ Quem fala mais, quem some, quem manda áudio<br>✓ Nada sai do seu celular</div>
-              <div class="abs" style="left:90px;top:1360px;width:900px;height:140px;border-radius:30px;background:var(--manga);color:var(--noite);display:flex;align-items:center;justify-content:center;font:800 56px/1 'Bricolage Grotesque'">Fazer a do meu grupo →</div>
-              <div class="abs mono" style="left:0;right:0;top:1550px;text-align:center;font-size:38px">retrozap.com.br</div></section>'''
-        piece(id=sid, fmt='story', day=d, slot='12h', title=f'Frase pro grupo: {frase} · sequência de 3', w=1080, h=1920, frames=3,
-              html=doc(sid, FONTS, CSS, f1 + f2 + f3, 1080, 1920), caption='(story, sem legenda; postar os 3 quadros em sequência, no mesmo horário)', sticker='', kind='story',
-              notes=f'Sequência de 3 sem adesivo (layout aprovado no S05): frase em bilhete → pergunta de marcação → CTA ({casa}, mesmo quadro aprovado). Frase nova, sem repetir as das últimas 4 semanas. Sem preço. Motivo de envio: print no grupo.')
+              <div class="abs" style="left:90px;top:900px;width:900px;font-size:46px;font-weight:700;line-height:1.5">✓ Um troféu pra cada um, feito da conversa do ano<br>✓ Os números do ano do grupo<br>✓ As mensagens não saem do seu celular</div>
+              <div class="abs" style="left:90px;top:1300px;width:900px;font-size:44px;font-weight:700;color:var(--manga)">O primeiro grupo é grátis.</div>
+              <div class="abs" style="left:90px;top:1400px;width:900px;height:140px;border-radius:30px;background:var(--manga);color:var(--noite);display:flex;align-items:center;justify-content:center;font:800 56px/1 'Bricolage Grotesque'">Comece grátis →</div>
+              <div class="abs mono" style="left:0;right:0;top:1590px;text-align:center;font-size:38px">retrozap.com.br</div></section>'''
+        piece(id=sid, fmt='story', day=d, slot='12h', title=f'Isso ou aquilo ({casa}): {perg} {a} × {b} · sequência de 3', w=1080, h=1920, frames=3,
+              html=doc(sid, FONTS, CSS, f1 + f2 + f3, 1080, 1920), caption='(story, sem legenda; postar os 3 quadros em sequência, no mesmo horário)', sticker='Sem adesivo: o CTA já está na arte. Agendar no Business Suite.', kind='story',
+              notes=f'Formato novo no lugar do "Frase pro grupo" do S06: enquete "isso ou aquilo" desenhada na arte (sem adesivo), pedindo resposta no direct → pedido de print e votação {"com o parceiro" if cs else "no grupo"} → CTA com a oferta do lançamento aprovado ("Comece grátis", {"a retrospectiva do casal é gratuita" if cs else "o primeiro grupo é grátis"}). Sem preço. Motivo de envio: votação.')
 
 def build():
-    r_c17(); r_r22(); r_c18(); r_r23(); r_c19(); r_r24(); r_stories()
+    r_c20(); r_r25(); r_c21(); r_r26(); r_c22(); r_r27(); r_c23(); r_r28(); r_stories()
 
 build()

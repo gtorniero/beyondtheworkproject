@@ -104,8 +104,8 @@ async def main(only=None, part='all'):
     manifest_f.write_text(json.dumps({'pack': C.PACK, 'pieces': pieces}, ensure_ascii=False, indent=1))
 
 if __name__ == '__main__':
-    import importlib
-    for m in ('quiddo', 'retrozap', 'sportdna'):
+    import importlib, os
+    for m in os.environ.get('RENDER_MODS', 'quiddo,retrozap,sportdna').split(','):
         try: importlib.import_module(m)
         except ModuleNotFoundError as e: print('sem', m, e)
     args = sys.argv[1:]

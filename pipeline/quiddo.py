@@ -1,4 +1,4 @@
-"""Quiddo · Pack Semanal 06. Fraunces 900 + Nunito; creme/tinta/mata; contorno grosso e sombra dura.
+"""Quiddo · Pack Semanal 07. Fraunces 900 + Nunito; creme/tinta/mata; contorno grosso e sombra dura.
 Bichos, olho, símbolos e cortinas saem do código do site (assets/quiddo/art.json, gerado de src/lib)."""
 import json, re
 import common as C
@@ -183,366 +183,457 @@ CSS += """
 .fase{display:flex;gap:12px}.fase b{flex:1;height:14px;border-radius:7px;background:rgba(14,42,34,.18)}.fase b.on{background:var(--tinta)}
 """
 
-# -------------------------------------------------------------------------------------
-# Q-R20 · Reel TREND green flag × red flag (ter 15/12) · O quiz da família
-# -------------------------------------------------------------------------------------
-FLAGS = [('Pergunta sobre a própria família.', 'Pergunta sobre a capital da Mongólia.', 'coruja.-.redondos.6'),
-         ('Cada um responde no próprio celular.', 'O tio lendo as respostas em voz alta.', 'quati.bone.-.4'),
-         ('Pódio no telão da sala.', '"Fui eu que fiz as perguntas, então eu ganho."', 'gato.coroa.-.6')]
+# =====================================================================================
+# S07 · 22–29/12/2026 (grade de dezembro: carrossel ter/qui/sáb/seg 12h30, reel qua/sex/dom/ter 19h45)
+# Continua o S06 (último dia seg 21/12 = reel). Ritmo lento do S05 (SLOW).
+# Sem amigo secreto (Q-R11 "não traga mais") e sem antes × depois (Q-R19 reprovado no S05).
+# Capas em ordem: C20 creme · R24 tinta · C21 amarelo · R25 mata · C22 céu · R26 tinta · C23 creme · R27 noite.
+# =====================================================================================
+CSS += """
+.conf{position:absolute;width:22px;height:22px;border:4px solid var(--tinta);border-radius:6px}
+.fogo{position:absolute;border-radius:50%;background:repeating-conic-gradient(var(--amarelo) 0 8deg,transparent 8deg 30deg);-webkit-mask:radial-gradient(circle,transparent 0 22%,#000 23%);mask:radial-gradient(circle,transparent 0 22%,#000 23%)}
+.tier{display:flex;align-items:stretch;border:6px solid var(--tinta);border-radius:22px;overflow:hidden;background:#fff;box-shadow:0 10px 0 var(--tinta)}
+.tier .l{width:150px;flex:none;display:flex;align-items:center;justify-content:center;font-family:Fraunces;font-weight:900;font-size:96px;color:var(--tinta);border-right:6px solid var(--tinta)}
+.tier .x{flex:1;padding:22px 28px;color:var(--tinta)}
+.chk{display:flex;gap:26px;align-items:flex-start}
+.chk .bx{flex:none;width:78px;height:78px;border:7px solid var(--creme);border-radius:16px;position:relative;margin-top:6px}
+.chk .ok{position:absolute;left:8px;top:-18px;font-size:84px;line-height:1;color:var(--amarelo);font-weight:900}
+.cal{background:#fff;border:6px solid var(--tinta);border-radius:30px;box-shadow:0 12px 0 var(--tinta);overflow:hidden}
+.cal .top{background:var(--vermelho);height:120px;border-bottom:6px solid var(--tinta);display:flex;align-items:center;justify-content:center;gap:120px}
+.cal .top i{width:30px;height:30px;border-radius:50%;background:var(--creme);border:5px solid var(--tinta)}
+"""
 
-def q_r20():
-    T = 15.0; tl = TL(T)
-    s0 = f'''<div {SC(tl, 0, 2.4)}>
-      <div class="abs" style="inset:0;background:var(--tinta)"></div>
-      <div class="abs" style="left:90px;top:480px;{sat(.05,'fade')}"><span class="chip" style="background:var(--amarelo)">Quiz da família</span></div>
-      <div class="abs t" style="left:90px;top:600px;width:900px;font-size:120px;color:var(--creme);{sat(.25,'rise')}">Green flag × <span class="mt">red flag.</span></div>
-      <div class="abs" style="left:90px;top:1000px;display:flex;gap:24px;{sat(.9,'pop')}"><span class="flag g"><i></i>green</span><span class="flag r"><i></i>red</span></div>
-    </div>'''
-    sc = ''
-    for i, (g, r, b) in enumerate(FLAGS):
-        a, z = 2.4 + i * 3.4, 2.4 + (i + 1) * 3.4
-        sc += f'''<div {SC(tl, a, z)}>
-          <div class="abs" style="inset:0;background:{'var(--creme)' if i % 2 == 0 else '#fff'}"></div>
-          <div class="abs" style="left:90px;top:290px;{sat(a + .05,'fade')}"><span class="selo5">Rodada {i + 1} de 3</span></div>
-          <div class="abs card" style="left:90px;top:400px;width:900px;padding:34px 44px;border-color:var(--verde);box-shadow:0 12px 0 var(--verde);{sat(a + .1,'rise')}">
-            <span class="flag g"><i></i>green flag</span><div class="t" style="font-size:80px;margin-top:24px">{g}</div></div>
-          <div class="abs card" style="left:90px;top:{880 if len(g) < 32 else 940}px;width:900px;padding:34px 44px;border-color:var(--vermelho);box-shadow:0 12px 0 var(--vermelho);{sat(a + 1.3,'rise')}">
-            <span class="flag r"><i></i>red flag</span><div class="t" style="font-size:80px;margin-top:24px">{r}</div></div>
-          <div class="abs" style="right:80px;top:1330px;--r:{-6 if i % 2 else 6}deg;{sat(a + 1.9,'drop')}">{av(b, 240)}</div>
-        </div>'''
-    e = 2.4 + 3 * 3.4
-    s9 = f'''<div {SC(tl, e, T)}>
-      <div class="abs" style="inset:0;background:var(--verde)"></div>
-      <div class="abs" style="left:90px;top:360px;{sat(e + .05,'pop')}"><span class="flag g" style="font-size:52px"><i></i>green flag</span></div>
-      <div class="abs t" style="left:90px;top:520px;width:900px;font-size:92px;color:#fff;{sat(e + .3,'rise')}">Perguntas sobre vocês, pódio no telão.</div>
-      <div class="abs" style="left:90px;top:900px;{sat(e + .8,'pop')}">{logo('neg', 420)}</div>
-      <div class="abs" style="left:90px;top:1090px;transform:scale(1.3);transform-origin:left top;{sat(e + 1.0,'rise')}">{cta_fim(0)}</div>
-    </div>'''
-    body = f'<section class="page" style="width:1080px;height:1920px">{s0}{sc}{s9}</section>'
-    cover = f'''<div class="page" style="width:1080px;height:1350px;background:var(--creme)">
-      <div class="abs" style="left:0;top:0;width:1080px;height:675px;background:var(--verde)"></div>
-      <div class="abs" style="left:0;top:675px;width:1080px;height:675px;background:var(--vermelho)"></div>
-      <div class="abs t" style="left:80px;top:70px;width:920px;font-size:84px;color:#fff">Quiz da família:</div>
-      <div class="abs card" style="left:80px;top:200px;width:700px;padding:28px 36px;transform:rotate(-1.5deg)"><span class="flag g" style="font-size:30px"><i></i>green</span><div class="t" style="font-size:58px;margin-top:16px">Pergunta sobre a própria família.</div></div>
-      <div class="abs card" style="left:300px;top:800px;width:700px;padding:28px 36px;transform:rotate(1.5deg)"><span class="flag r" style="font-size:30px"><i></i>red</span><div class="t" style="font-size:58px;margin-top:16px">Pergunta sobre a capital da Mongólia.</div></div>
-      <div class="abs" style="left:780px;top:330px;transform:rotate(8deg)">{av('coruja.-.redondos.6', 250)}</div>
-      <div class="abs" style="left:60px;top:1010px;transform:rotate(-8deg)">{av('quati.bone.-.4', 240)}</div></div>'''
-    piece(id='Q-R20', fmt='reel', day=1, slot='19h45', title='Trend green flag × red flag: o quiz da família', total=T, poster=.4, kind='trend',
-          music='S05/quiddo/reels/Q-R17.mp4',
-          html=doc('Q-R20', FONTS, CSS + tl.style(), body, 1080, 1920, reel=True, total=T),
-          cover=cover_from_feed(cover, '', 'var(--tinta)'),
-          caption=('Quiz da família: green flag × red flag. 🟩🟥\n'
-                   'Green: pergunta sobre a própria família, cada um no seu celular, pódio no telão.\n'
-                   'Red: "fui eu que fiz as perguntas, então eu ganho".\n\n'
-                   'Manda no grupo da família e marca quem é a red flag 👇\n'
-                   'Faça o seu. Teste grátis: quiddo.com.br\n#quiddo #familia #natal #quiz #greenflag'),
-          notes='Trend "green flag × red flag" (formato de lista em alta; circulação no Brasil sem dado do DOT nesta semana). Ideia nova para o Quiddo. Bandeiras desenhadas em CSS, bichos do site. Música de banco do Q-R17 aprovado (S05), com saída suave. Motivo de envio: marcar a red flag da família.')
+def confete(seed=0, n=18, area=(0, 0, 1080, 1350)):
+    cores = ['var(--amarelo)', 'var(--laranja)', 'var(--verde)', 'var(--azul)', 'var(--vermelho)', '#fff']
+    x0, y0, w, h = area; out = ''
+    for i in range(n):
+        k = (i * 37 + seed * 11) % 97
+        x = x0 + (k * 53 + i * 131) % w; y = y0 + (k * 29 + i * 71) % h
+        out += f'<div class="conf" style="left:{x}px;top:{y}px;background:{cores[(i + seed) % 6]};transform:rotate({(k * 17) % 90}deg)"></div>'
+    return out
 
 # -------------------------------------------------------------------------------------
-# Q-R21 · Reel MEME (qui 17/12) · As 4 fases de quem disse "não vou jogar"
+# Q-C20 · Carrossel (ter 22/12) · 8 perguntas sobre a família pro quiz da ceia (pra preencher)
 # -------------------------------------------------------------------------------------
-FASES = [('"Não vou jogar."', 'Braço cruzado no sofá.', 'tamandua.-.escuros.3', 'var(--creme)'),
-         ('"Só vou olhar."', 'Já pegou o celular.', 'tamandua.-.-.3', '#fff'),
-         ('"Essa eu sei!"', 'Gritou antes de todo mundo.', 'tamandua.festa.-.3', 'var(--amarelo)'),
-         ('1º lugar.', '"Mais uma rodada?"', 'tamandua.coroa.-.3', 'var(--verde)')]
+PERG_FAM = ['Quem é a pessoa mais velha da família?',
+            'Em que cidade a vó (ou o vô) nasceu?',
+            'Qual foi a primeira viagem que a família fez junta?',
+            'Qual prato não pode faltar na ceia?',
+            'Quem sempre chega por último?',
+            'Qual foi o primeiro carro da família?',
+            'Quem foi o primeiro neto?',
+            'Que música toca em toda festa da família?']
 
-def q_r21():
-    T = 15.0; tl = TL(T)
-    s0 = f'''<div {SC(tl, 0, 2.4)}>
-      <div class="abs" style="inset:0;background:var(--laranja)"></div>
-      <div class="abs t" style="left:90px;top:520px;width:900px;font-size:116px;color:var(--tinta);{sat(.1,'rise')}">As 4 fases de quem disse <span class="mtw">"não vou jogar".</span></div>
-    </div>'''
-    sc = ''
-    for i, (fala, sub, b, bg) in enumerate(FASES):
-        a, z = 2.4 + i * 2.6, 2.4 + (i + 1) * 2.6
-        cor = '#fff' if bg == 'var(--verde)' else 'var(--tinta)'
-        bars = ''.join(f'<b class="{"on" if j <= i else ""}" style="{"background:#fff" if j <= i and cor == "#fff" else ""}"></b>' for j in range(4))
-        sc += f'''<div {SC(tl, a, z)}>
-          <div class="abs" style="inset:0;background:{bg}"></div>
-          <div class="abs fase" style="left:90px;right:90px;top:290px">{bars}</div>
-          <div class="abs" style="left:90px;top:350px;{sat(a + .05,'fade')}"><span class="selo5">Fase {i + 1}</span></div>
-          <div class="abs" style="left:0;right:0;top:500px;display:flex;justify-content:center;--r:{-4 if i % 2 else 4}deg;{sat(a + .1,'drop')}">{av(b, 500)}</div>
-          <div class="abs t" style="left:90px;top:1080px;width:900px;font-size:110px;color:{cor};{sat(a + .4,'rise')}">{fala}</div>
-          <div class="abs" style="left:90px;top:1240px;width:900px;font-size:56px;font-weight:900;color:{cor};opacity:.85;{sat(a + .8,'fade')}">{sub}</div>
-        </div>'''
-    e = 2.4 + 4 * 2.6
-    s9 = f'''<div {SC(tl, e, T)}>
-      <div class="abs" style="inset:0;background:var(--tinta)"></div>
-      <div class="abs" style="left:0;right:0;top:300px;{sat(e + .1,'pop')}">{podio(['tamandua.coroa.-.3', 'capivara.festa.-.1', 'arara.gorro.-.4'], 160)}</div>
-      <div class="abs t" style="left:90px;top:880px;width:900px;font-size:80px;color:var(--creme);text-align:center;{sat(e + .5,'rise')}">Marca quem vai dizer "não vou jogar" no Natal.</div>
-      <div class="abs" style="left:0;right:0;top:1180px;text-align:center;{sat(e + 1.0,'rise')}">{cta_fim(0)}</div>
-      <div class="abs url" style="left:0;right:0;top:1310px;text-align:center;color:var(--amarelo);{sat(e + 1.2,'fade')}">quiddo.com.br</div>
-    </div>'''
-    body = f'<section class="page" style="width:1080px;height:1920px">{s0}{sc}{s9}</section>'
-    cells = ''.join(f'<div style="background:{bg};border:6px solid var(--tinta);border-radius:30px;box-shadow:0 10px 0 var(--tinta);height:440px;position:relative;overflow:hidden">'
-                    f'<div style="position:absolute;left:20px;top:18px"><span class="selo5" style="font-size:24px">Fase {k + 1}</span></div>'
-                    f'<div style="position:absolute;left:0;right:0;top:70px;display:flex;justify-content:center">{av(b, 230)}</div>'
-                    f'<div class="t" style="position:absolute;left:22px;right:16px;bottom:22px;font-size:46px;color:{"#fff" if bg == "var(--verde)" else INK}">{fala}</div></div>'
-                    for k, (fala, sub, b, bg) in enumerate(FASES))
-    cover = f'''<div class="page" style="width:1080px;height:1350px;background:var(--laranja)">
-      <div class="abs t" style="left:80px;top:70px;width:920px;font-size:86px">As 4 fases de quem disse <span class="mtw">"não vou jogar".</span></div>
-      <div class="abs" style="left:80px;top:360px;width:920px;display:grid;grid-template-columns:1fr 1fr;gap:28px">{cells}</div></div>'''
-    piece(id='Q-R21', fmt='reel', day=3, slot='19h45', title='Meme: as 4 fases de quem disse "não vou jogar"', total=T, poster=.5, kind='meme',
-          music='S04/quiddo/reels/Q-R12.mp4',
-          html=doc('Q-R21', FONTS, CSS + tl.style(), body, 1080, 1920, reel=True, total=T),
-          cover=cover_from_feed(cover, '', 'var(--laranja)'),
-          caption=('As 4 fases de quem disse "não vou jogar". 🙅\n'
-                   '"Não vou jogar." "Só vou olhar." "Essa eu sei!" E, no fim, 1º lugar pedindo mais uma rodada.\n\n'
-                   'Marca quem vai dizer "não vou jogar" nesse Natal e manda no grupo da família 👇\n'
-                   'Faça o seu. Teste grátis: quiddo.com.br\n#quiddo #familia #natal #quiz #meme'),
-          notes='Meme de fases (formato "as X fases de…"), com o mesmo bicho (tamanduá) trocando de acessório a cada fase. Ideia nova: não repete tipos de jogador (Q-R17) nem tradução (Q-R18). Música de banco do Q-R12 aprovado (S04), saída suave. Motivo de envio: marcar o parente que "não vai jogar".')
-
-# -------------------------------------------------------------------------------------
-# Q-R22 · Reel MEME (sáb 19/12) · Coisas que só acontecem no quiz da família
-# -------------------------------------------------------------------------------------
-SO_QUIZ = [('A vó acerta a pergunta de tecnologia.', 'coruja.cartola.redondos.6'),
-           ('O mais novo da mesa ganha de todo mundo.', 'mico.festa.estrela.7'),
-           ('A pergunta do casamento dos pais vira debate de 20 minutos.', 'jabuti.flor.-.3'),
-           ('O cachorro ganha ponto honorário.', 'caramelo.gorro.-.3')]
-
-def q_r22():
-    T = 15.0; tl = TL(T)
-    s0 = f'''<div {SC(tl, 0, 2.3)}>
-      <div class="abs" style="inset:0;background:var(--vermelho)"></div>
-      <div class="abs t" style="left:90px;top:560px;width:900px;font-size:116px;color:#fff;{sat(.1,'rise')}">Coisas que só acontecem no quiz da <span class="mt">família.</span></div>
-    </div>'''
-    itens = ''
-    for k, (txt, b) in enumerate(SO_QUIZ):
-        t = 2.6 + k * 2.4
-        itens += (f'<div style="display:flex;align-items:center;gap:24px;padding:20px 0;border-bottom:5px dashed rgba(14,42,34,.22);{sat(t,"rise")}">'
-                  f'<span class="num" style="font-size:84px;width:64px;flex:none">{k + 1}</span><span class="t" style="flex:1;font-size:{70 if len(txt) < 44 else 60}px;line-height:1.02">{txt}</span>'
-                  f'<span style="flex:none;--r:{(-1) ** k * 6}deg;{sat(t + .3,"pop")}">{av(b, 180)}</span></div>')
-    s1 = f'''<div {SC(tl, 2.3, 12.4)}>
-      <div class="abs" style="inset:0;background:var(--vermelho)"></div>
-      <div class="abs nota" style="left:70px;top:260px;width:940px;height:1300px;transform:rotate(-1deg);padding:50px 50px">
-        <div class="t" style="font-size:72px;margin-bottom:20px">Só no quiz da família:</div>{itens}</div>
-    </div>'''
-    e = 12.4
-    s9 = f'''<div {SC(tl, e, T)}>
-      <div class="abs" style="inset:0;background:var(--tinta)"></div>
-      <div class="abs t" style="left:90px;top:420px;width:900px;font-size:88px;color:var(--creme);{sat(e + .05,'rise')}">Qual desses acontece na sua?</div>
-      <div class="abs" style="left:90px;top:740px;{sat(e + .4,'pop')}">{logo('neg', 420)}</div>
-      <div class="abs" style="left:90px;top:940px;transform:scale(1.3);transform-origin:left top;{sat(e + .7,'rise')}">{cta_fim(0)}</div>
-    </div>'''
-    body = f'<section class="page" style="width:1080px;height:1920px">{s0}{s1}{s9}</section>'
-    lista = ''.join(f'<div style="display:flex;gap:20px;align-items:center;padding:14px 0;border-bottom:5px dashed rgba(14,42,34,.22)"><span class="num" style="font-size:56px;width:44px">{k + 1}</span><span class="t" style="font-size:46px;line-height:1.02">{t}</span></div>' for k, (t, b) in enumerate(SO_QUIZ))
-    cover = f'''<div class="page" style="width:1080px;height:1350px;background:var(--vermelho)">
-      <div class="abs t" style="left:80px;top:70px;width:920px;font-size:84px;color:#fff">Coisas que só acontecem no quiz da <span class="mt">família.</span></div>
-      <div class="abs nota" style="left:80px;top:400px;width:920px;padding:30px 40px;transform:rotate(-1deg)">{lista}</div>
-      <div class="abs" style="left:800px;top:1080px;transform:rotate(8deg)">{av('caramelo.gorro.-.3', 230)}</div></div>'''
-    piece(id='Q-R22', fmt='reel', day=5, slot='19h45', title='Meme: coisas que só acontecem no quiz da família', total=T, poster=.7, kind='meme',
-          music='S05/quiddo/reels/Q-R18.mp4',
-          html=doc('Q-R22', FONTS, CSS + tl.style(), body, 1080, 1920, reel=True, total=T),
-          cover=cover_from_feed(cover, '', 'var(--vermelho)'),
-          caption=('Coisas que só acontecem no quiz da família: 📝\n'
-                   'A vó acerta a pergunta de tecnologia, o mais novo ganha de todo mundo e o cachorro leva ponto honorário.\n\n'
-                   'Qual desses acontece na sua? Manda no grupo da família 👇\n'
-                   'Faça o seu. Teste grátis: quiddo.com.br\n#quiddo #familia #natal #quiz #meme'),
-          notes='Meme de lista ("coisas que só acontecem…"), no bloco de notas amarelo da marca com bichos do site, sobre vermelho (o azul ficava colado no céu do Q-C17 na grade). Itens novos, sem repetir tia, vô, revanche ou desculpas das últimas 4 semanas. Música de banco do Q-R18 aprovado (S05), saída suave. Motivo de envio: identificação da família.')
-
-# -------------------------------------------------------------------------------------
-# Q-R23 · Reel TREND "trailer de filme" (seg 21/12) · O quiz da ceia
-# -------------------------------------------------------------------------------------
-def q_r23():
-    T = 15.0; tl = TL(T)
-    linhas = [('Neste Natal…', 0.0, 2.0), ('uma família.', 2.0, 3.8), ('12 perguntas.', 3.8, 5.6), ('Um único pódio.', 5.6, 7.4)]
-    sc = ''
-    for txt, a, z in linhas:
-        sc += f'''<div {SC(tl, a, z)}>
-          <div class="abs" style="inset:0;background:#06140F"></div>
-          <div class="abs t" style="left:90px;right:90px;top:820px;text-align:center;font-size:104px;color:var(--creme);{sat(a + .15,'fade')}">{txt}</div>
-        </div>'''
-    bich = ['onca.-.escuros.2', 'capivara.gorro.-.1', 'preguica.festa.-.2', 'boto.gorro.-.3']
-    s5 = f'''<div {SC(tl, 7.4, 9.6)}>
-      <div class="abs" style="inset:0;background:#06140F"></div>
-      <div class="abs" style="left:90px;right:90px;top:640px;display:grid;grid-template-columns:1fr 1fr;gap:30px">{''.join(f'<div style="display:flex;justify-content:center;--r:{(-1) ** k * 6}deg;{sat(7.45 + k * .35,"pop")}">{av(b, 300)}</div>' for k, b in enumerate(bich))}</div>
-      <div class="abs t" style="left:90px;right:90px;top:1400px;text-align:center;font-size:70px;color:var(--amarelo);{sat(8.6,'fade')}">Ninguém vai sair igual.</div>
-    </div>'''
-    s6 = f'''<div {SC(tl, 9.6, 12.0)}>
-      <div class="abs" style="inset:0;background:#06140F"></div>
-      <div class="abs" style="left:0;right:0;top:700px;text-align:center;{sat(9.7,'fade')}"><span class="selo5" style="font-size:34px">Em breve na sua sala</span></div>
-      <div class="abs t" style="left:60px;right:60px;top:800px;text-align:center;font-size:150px;color:var(--amarelo);letter-spacing:.02em;{sat(9.9,'stamp')}">O QUIZ DA CEIA</div>
-      <div class="abs" style="left:0;right:0;top:1110px;text-align:center;font-size:48px;font-weight:900;color:var(--creme);{sat(10.6,'fade')}">24 de dezembro · no telão</div>
-    </div>'''
-    s9 = f'''<div {SC(tl, 12.0, T)}>
-      <div class="abs" style="inset:0;background:var(--tinta)"></div>
-      <div class="abs" style="left:240px;top:600px;{sat(12.05,'pop')}">{logo('neg', 600)}</div>
-      <div class="abs t" style="left:90px;right:90px;top:880px;text-align:center;font-size:62px;color:var(--creme);{sat(12.4,'rise')}">Faltam 3 dias. Dá tempo de escrever as perguntas.</div>
-      <div class="abs" style="left:0;right:0;top:1130px;text-align:center;{sat(12.9,'rise')}">{cta_fim(0)}</div>
-      <div class="abs url" style="left:0;right:0;top:1260px;text-align:center;color:var(--amarelo);{sat(13.1,'fade')}">quiddo.com.br</div>
-    </div>'''
-    lb = '<div class="lb" style="top:0"></div><div class="lb" style="bottom:0"></div>'
-    body = f'<section class="page" style="width:1080px;height:1920px">{"".join([sc, s5, s6])}{s9}{lb}</section>'
-    cover = f'''<div class="page" style="width:1080px;height:1350px;background:#06140F">
-      <div class="lb" style="top:0;height:150px"></div><div class="lb" style="bottom:0;height:150px"></div>
-      <div class="abs" style="left:0;right:0;top:220px;text-align:center"><span class="selo5" style="font-size:30px">Em breve na sua sala</span></div>
-      <div class="abs t" style="left:60px;right:60px;top:320px;text-align:center;font-size:130px;color:var(--amarelo)">O QUIZ DA CEIA</div>
-      <div class="abs" style="left:70px;right:70px;top:640px;display:flex;justify-content:space-between">{''.join(f'<div style="transform:rotate({(-1) ** k * 6}deg)">{av(b, 210)}</div>' for k, b in enumerate(bich))}</div>
-      <div class="abs" style="left:0;right:0;top:960px;text-align:center;font-size:44px;font-weight:900;color:var(--creme)">24 de dezembro · no telão</div></div>'''
-    piece(id='Q-R23', fmt='reel', day=7, slot='19h45', title='Trend trailer de filme: o quiz da ceia', total=T, poster=.7, kind='trend',
-          music='S04/quiddo/reels/Q-R13.mp4',
-          html=doc('Q-R23', FONTS, CSS + tl.style(), body, 1080, 1920, reel=True, total=T),
-          cover=cover_from_feed(cover, '', '#06140F'),
-          caption=('Neste Natal… uma família. 12 perguntas. Um único pódio. 🎬\n'
-                   'O quiz da ceia, 24 de dezembro, no telão da sua sala. Faltam 3 dias: dá tempo de escrever as perguntas.\n\n'
-                   'Manda no grupo da família e escala o elenco 👇\n'
-                   'Faça o seu. Teste grátis: quiddo.com.br\n#quiddo #natal #ceiadenatal #familia #quiz'),
-          notes='Trend "trailer de filme" (só a estrutura: frases curtas em tela escura e título no fim; sem filme, pessoa ou marca). Sai seg 21/12, 3 dias antes da ceia. Música de banco do Q-R13 aprovado (S04), saída suave. Motivo de envio: chamar a família pro quiz da ceia.')
-
-# -------------------------------------------------------------------------------------
-# Q-C17 · Carrossel (qua 16/12) · Quiz do verão: 5 perguntas (o verão começa em 21/12)
-# -------------------------------------------------------------------------------------
-VERAO = [('Em que dia começa o verão de 2026 no Brasil?', ['20/12', '21/12', '22/12', '1º/01'], 1),
-         ('Por que é verão aqui e inverno na Europa ao mesmo tempo?', ['A Terra fica mais perto do Sol', 'A inclinação do eixo da Terra', 'O Brasil fica mais perto do Sol', 'Por causa do mar'], 1),
-         ('No começo do verão, o dia aqui é…', ['O mais curto do ano', 'O mais longo do ano', 'Igual à noite', 'Igual ao do inverno'], 1),
-         ('No sol forte, qual camiseta esquenta menos?', ['Preta', 'Azul-marinho', 'Branca', 'Vermelha'], 2),
-         ('No protetor solar, FPS quer dizer…', ['Fator de proteção solar', 'Filtro para sol', 'Força do protetor', 'Fórmula para sol'], 0)]
-
-def q_c17():
-    sol = '<div style="width:300px;height:300px;border-radius:50%;background:var(--amarelo);border:7px solid var(--tinta);box-shadow:0 12px 0 var(--tinta)"></div>'
-    pages = [page(f'''
-      <div class="abs" style="inset:0;background:var(--ceu)"></div>
-      <div class="abs" style="left:700px;top:70px">{sol}</div>
-      <div class="abs" style="left:80px;top:80px"><span class="chip" style="background:var(--amarelo)">Quiz do verão</span></div>
-      <div class="abs t" style="left:80px;top:200px;width:640px;font-size:104px">5 perguntas pra estreia da <span class="mtw">estação.</span></div>
-      <div class="abs" style="left:80px;top:760px;transform:rotate(-6deg)">{av('capivara.palha.-.1', 300)}</div>
-      <div class="abs" style="left:420px;top:820px;transform:rotate(4deg)">{av('jacare.laranja.escuros.5', 260)}</div>
-      <div class="abs" style="left:720px;top:800px;transform:rotate(-3deg)">{av('tucano.palha.-.5', 250)}</div>
-      <div class="abs" style="left:80px;top:1150px;font-size:40px;font-weight:900">Pra jogar na praia, na piscina ou no carro. Gabarito no fim.</div>''')]
-    bich = ['capivara.palha.-.1', 'tucano.palha.-.5', 'jacare.laranja.escuros.5', 'arara.palha.escuros.4', 'boto.-.-.1']
-    for i, (q, opts, ok) in enumerate(VERAO):
-        dark = i % 2 == 1
-        pages.append(page(f'''
-          <div class="abs" style="inset:0;background:{'var(--mata)' if dark else 'var(--creme)'}"></div>
-          <div class="abs" style="left:80px;top:70px"><span class="chip" style="background:var(--amarelo)">Verão · {i + 1} de 5</span></div>
-          <div class="abs" style="right:80px;top:40px;transform:rotate({-7 if dark else 7}deg)">{av(bich[i], 200)}</div>
-          <div class="abs t" style="left:80px;top:260px;width:920px;font-size:{80 if len(q) < 40 else 68}px;color:{'var(--creme)' if dark else 'var(--tinta)'}">{q}</div>
-          <div class="abs" style="left:80px;top:{(600 if len(q) < 40 else 640) if max(len(o) for o in opts) < 20 else 540}px;width:920px">{opcoes(opts, fs=40 if max(len(o) for o in opts) > 16 else 44, h=150 if max(len(o) for o in opts) < 20 else 120, cols=2 if max(len(o) for o in opts) < 20 else 1)}</div>
-          <div class="abs" style="left:80px;top:1220px;font-size:36px;font-weight:900;color:{'var(--amarelo)' if dark else 'var(--txt2)'}">Gabarito no último card →</div>'''))
-    gab = ''.join(f'<div style="display:flex;justify-content:space-between;align-items:center;gap:30px;padding:18px 0;border-bottom:5px dashed rgba(14,42,34,.25)">'
-                  f'<span style="font-size:32px;font-weight:900;flex:1">{i + 1}. {q}</span><span class="t" style="font-size:42px;color:var(--mata);text-align:right;width:330px">{o[k]}</span></div>' for i, (q, o, k) in enumerate(VERAO))
-    pages.append(page(f'''
-      <div class="abs" style="inset:0;background:var(--amarelo)"></div>
-      <div class="abs q5card" style="left:70px;top:70px;width:940px;height:1200px;padding:46px 52px">
-        <div class="t" style="font-size:88px">Gabarito</div>
-        <div style="margin-top:20px">{gab}</div>
-        <div style="margin-top:34px;font-size:36px;font-weight:900">O verão de 2026 começa seg 21/12, às 17h50 (Brasília). Quem acertou as 5 escolhe a música da praia.</div>
-      </div>'''))
-    pages.append(C.endcard(END_Q))
-    piece(id='Q-C17', fmt='carrossel', day=2, slot='12h30', title='Quiz do verão: 5 perguntas pra estreia da estação', kind='engajamento', w=1080, h=1350,
-          html=doc('Q-C17', FONTS, CSS, ''.join(pages), 1080, 1350),
-          caption=('O verão começa segunda, 21/12. Bora estrear com um quiz? ☀️\n'
-                   '5 perguntas pra jogar na praia, na piscina ou no carro. Gabarito no último card.\n\n'
-                   'Manda no grupo da viagem e vê quem acerta as 5 👇\n'
-                   'Faça o seu. Teste grátis: quiddo.com.br\n#quiddo #verao #ferias #quiz #familia'),
-          notes='Tema novo (início do verão). Conferido: solstício de dezembro de 2026 em 21/12, 20h50 UTC (17h50 em Brasília); as estações vêm da inclinação do eixo da Terra, não da distância ao Sol; no solstício de verão o dia é o mais longo do ano no hemisfério sul; roupa clara absorve menos calor; FPS = fator de proteção solar. Sol desenhado, bichos do site. Card final = CTA aprovado do S04. Motivo de envio: grupo da viagem.')
-
-# -------------------------------------------------------------------------------------
-# Q-C18 · Carrossel (sex 18/12) · "Feliz Natal" em 5 línguas: qual é qual?
-# -------------------------------------------------------------------------------------
-LINGUAS = [('Frohe Weihnachten', ['Alemão', 'Holandês', 'Sueco', 'Dinamarquês'], 0),
-           ('Buon Natale', ['Espanhol', 'Italiano', 'Romeno', 'Português'], 1),
-           ('Joyeux Noël', ['Catalão', 'Italiano', 'Francês', 'Romeno'], 2),
-           ('God Jul', ['Alemão', 'Inglês', 'Holandês', 'Sueco'], 3),
-           ('Mele Kalikimaka', ['Havaiano', 'Japonês', 'Maori', 'Filipino'], 0)]
-
-def q_c18():
+def q_c20():
     pages = [page(f'''
       <div class="abs" style="inset:0;background:var(--creme)"></div>
-      <div class="abs" style="left:80px;top:80px"><span class="chip" style="background:var(--vermelho);color:#fff">Quiz de Natal</span></div>
-      <div class="abs t" style="left:80px;top:200px;width:920px;font-size:110px;color:var(--tinta)">"Feliz Natal" em 5 línguas. <span class="mt">Qual é qual?</span></div>
-      <div class="abs card" style="left:120px;top:700px;width:560px;padding:26px 34px;transform:rotate(-4deg)"><div class="t" style="font-size:58px">Joyeux Noël</div></div>
-      <div class="abs card" style="left:300px;top:860px;width:600px;padding:26px 34px;transform:rotate(3deg)"><div class="t" style="font-size:58px">Mele Kalikimaka</div></div>
-      <div class="abs" style="left:760px;top:640px;transform:rotate(8deg)">{av('papagaio.gorro.-.4', 250)}</div>
-      <div class="abs" style="left:80px;top:1150px;font-size:42px;font-weight:900;color:var(--tinta)">Responde de cabeça. Gabarito no fim.</div>''')]
-    bich = ['papagaio.gorro.-.4', 'gato.gorro.redondos.6', 'loboguara.gorro.-.2', 'bemtevi.gorro.-.5', 'tatu.gorro.-.3']
-    for i, (fr, opts, ok) in enumerate(LINGUAS):
-        light = i % 2 == 0
+      <div class="abs" style="left:80px;top:80px"><span class="chip" style="background:var(--vermelho);color:#fff">Pra usar na ceia</span></div>
+      <div class="abs t" style="left:80px;top:200px;width:920px;font-size:104px">8 perguntas sobre a família pro <span class="mt">quiz da ceia.</span></div>
+      <div class="abs caderno" style="left:150px;top:700px;width:640px;height:420px;transform:rotate(-2deg);padding:40px 40px 0 150px">
+        <div style="font-size:40px;font-weight:900;line-height:73px">1. Quem é a pessoa mais velha da família?</div>
+        <div style="font-size:40px;font-weight:700;line-height:73px;color:var(--txt2)">Resposta: ____________</div></div>
+      <div class="abs" style="left:760px;top:760px;transform:rotate(8deg)">{av('coruja.gorro.redondos.6', 250)}</div>
+      <div class="abs" style="left:80px;top:1190px;font-size:40px;font-weight:900">Salva, preenche e joga no dia 24 →</div>''')]
+    for k in range(4):
+        dark = k % 2 == 1
+        par = PERG_FAM[k * 2:k * 2 + 2]
+        cards = ''.join(f'''<div class="caderno" style="height:430px;padding:36px 40px 0 150px;margin-bottom:46px;transform:rotate({(-1) ** (k + j)}deg)">
+            <div class="num" style="position:absolute;left:30px;top:34px;font-size:80px;color:var(--vermelho)">{k * 2 + j + 1}</div>
+            <div class="t" style="font-size:{60 if len(q) < 42 else 54}px;line-height:1.08">{q}</div>
+            <div style="position:absolute;left:150px;bottom:44px;font-size:40px;font-weight:800;color:var(--txt2)">Resposta: _______________</div></div>''' for j, q in enumerate(par))
+        b = ['quati.gorro.-.4', 'jabuti.gorro.-.3', 'tucano.gorro.-.5', 'capivara.gorro.-.1'][k]
         pages.append(page(f'''
-          <div class="abs" style="inset:0;background:{'var(--creme)' if light else 'var(--mata)'}"></div>
-          <div class="abs" style="left:80px;top:70px"><span class="chip">Língua {i + 1} de 5</span></div>
-          <div class="abs" style="left:80px;top:200px;font-size:44px;font-weight:900;color:{'var(--txt2)' if light else 'var(--creme)'}">Em que língua é…</div>
-          <div class="abs card" style="left:80px;top:280px;width:920px;padding:44px 50px;transform:rotate({-1 if light else 1}deg)"><div class="t" style="font-size:{104 if len(fr) < 14 else 86}px">"{fr}"</div></div>
-          <div class="abs" style="left:80px;top:600px;width:920px">{opcoes(opts, fs=46, h=150)}</div>
-          <div class="abs" style="right:90px;top:930px;transform:rotate({7 if light else -7}deg)">{av(bich[i], 220)}</div>
-          <div class="abs" style="left:80px;top:1160px;font-size:38px;font-weight:900;color:{'var(--tinta)' if light else 'var(--amarelo)'}">Gabarito no último card →</div>'''))
-    gab = ''.join(f'<div style="display:flex;justify-content:space-between;align-items:center;padding:22px 0;border-bottom:5px dashed rgba(14,42,34,.25)">'
-                  f'<span class="t" style="font-size:52px">{f}</span><span style="font-size:44px;font-weight:900;color:var(--vermelho)">{o[k]}</span></div>' for f, o, k in LINGUAS)
+          <div class="abs" style="inset:0;background:{'var(--mata)' if dark else 'var(--creme)'}"></div>
+          <div class="abs" style="left:80px;top:70px"><span class="chip" style="background:var(--amarelo)">Perguntas {k * 2 + 1} e {k * 2 + 2} de 8</span></div>
+          <div class="abs" style="right:70px;top:30px;transform:rotate({-7 if dark else 7}deg)">{av(b, 170)}</div>
+          <div class="abs" style="left:80px;top:230px;width:920px;position:absolute">{cards}</div>'''))
     pages.append(page(f'''
       <div class="abs" style="inset:0;background:var(--amarelo)"></div>
       <div class="abs q5card" style="left:70px;top:80px;width:940px;height:1180px;padding:50px 56px">
-        <div class="t" style="font-size:92px">Gabarito</div>
-        <div style="margin-top:24px">{gab}</div>
-        <div style="margin-top:40px;font-size:38px;font-weight:900">Bônus: "God Jul" também é "Feliz Natal" em norueguês. Manda no grupo da família e vê quem acerta as 5.</div>
+        <div class="t" style="font-size:86px">No dia 24, vira jogo.</div>
+        <div style="margin-top:36px;font-size:46px;font-weight:800;line-height:1.4">Escreve as 8 perguntas no Quiddo. Cada um responde no próprio celular e o pódio sai no telão da sala.</div>
+        <div style="margin-top:40px">{podio(['coruja.gorro.redondos.6', 'quati.gorro.-.4', 'capivara.gorro.-.1'], 150)}</div>
+        <div style="position:absolute;left:56px;bottom:60px">{cta_fim(0)}</div>
       </div>'''))
     pages.append(C.endcard(END_Q))
-    piece(id='Q-C18', fmt='carrossel', day=4, slot='12h30', title='Quiz de Natal: "Feliz Natal" em 5 línguas, qual é qual?', kind='engajamento', w=1080, h=1350,
-          html=doc('Q-C18', FONTS, CSS, ''.join(pages), 1080, 1350),
-          caption=('"Feliz Natal" em 5 línguas: qual é qual? 🎄🌍\n'
-                   'Frohe Weihnachten, Buon Natale, Joyeux Noël, God Jul e Mele Kalikimaka. Gabarito no último card.\n\n'
-                   'Manda no grupo da família e vê quem acerta as 5 sem pesquisar 👇\n'
-                   'Faça o seu. Teste grátis: quiddo.com.br\n#quiddo #natal #feliznatal #quiz #familia'),
-          notes='Tema novo (Natal pelo mundo). Conferido: Frohe Weihnachten (alemão), Buon Natale (italiano), Joyeux Noël (francês), God Jul (sueco, também norueguês, por isso o norueguês ficou fora das opções e entrou como bônus), Mele Kalikimaka (havaiano). Card final = CTA aprovado do S04. Motivo de envio: desafio no grupo da família.')
+    piece(id='Q-C20', fmt='carrossel', day=1, slot='12h30', title='8 perguntas sobre a família pro quiz da ceia (pra preencher)', kind='utilidade', w=1080, h=1350,
+          html=doc('Q-C20', FONTS, CSS, ''.join(pages), 1080, 1350),
+          caption=('8 perguntas sobre a família pro quiz da ceia. 📝🎄\n'
+                   'Quem é a mais velha, onde a vó nasceu, qual foi a primeira viagem juntos… Salva, preenche e joga no dia 24.\n\n'
+                   'Manda pra quem vai organizar a ceia 👇\n'
+                   'Faça o seu. Teste grátis: quiddo.com.br\n#quiddo #natal #ceiadenatal #familia #quiz'),
+          notes='Utilidade (lista pra preencher), 2 dias antes da ceia. Perguntas novas: não repete casamento dos pais, tia, vô, revanche nem cachorro (S05/S06). Caderno pautado da marca, bichos de gorro do site. Card final = CTA aprovado do S04. Motivo de envio: mandar pra quem organiza a ceia.')
 
 # -------------------------------------------------------------------------------------
-# Q-C19 · Carrossel (dom 20/12) · 5 brincadeiras pra noite do dia 24 (enquanto a ceia não sai)
+# Q-R24 · Reel MEME "Ninguém: / Eu, no dia 23:" (qua 23/12)
 # -------------------------------------------------------------------------------------
-BRINC = [('Mímica de Natal', 'Só vale coisa de Natal: montar a árvore, embrulhar presente, abrir o panetone.', 'mico.gorro.estrela.7', 'var(--laranja)'),
-         ('Quem sou eu?', 'Um papel na testa com o nome de um parente. Só vale pergunta de sim ou não.', 'coruja.gorro.redondos.6', 'var(--azul)'),
-         ('Adedonha da ceia', 'Sorteia a letra. Categorias: comida da ceia, presente, parente e lugar de viagem.', 'quati.gorro.-.4', 'var(--verde)'),
-         ('Telefone sem fio', 'A frase começa com a vó e chega no primo. Ninguém sabe como.', 'preguica.gorro.-.2', 'var(--vermelho)'),
-         ('O quiz da família', 'Perguntas sobre vocês, cada um responde no próprio celular e o pódio sai no telão da sala.', 'onca.coroa.escuros.2', 'var(--amarelo)')]
+NINGUEM = ['Quem comeu o último pedaço do pavê no Natal passado?',
+           'Quantas vezes o tio vai contar a história do pneu furado?',
+           'Quem demora mais pra responder no grupo da família?']
 
-def q_c19():
+def q_r24():
+    T = 15.0; tl = TL(T)
+    s0 = f'''<div {SC(tl, 0, 3.4)}>
+      <div class="abs" style="inset:0;background:var(--tinta)"></div>
+      <div class="abs t" style="left:90px;top:560px;width:900px;font-size:110px;color:var(--creme);{sat(.1,'fade')}">Ninguém:</div>
+      <div class="abs t" style="left:90px;top:740px;width:900px;font-size:110px;color:var(--creme);{sat(1.0,'fade')}">Absolutamente ninguém:</div>
+      <div class="abs t" style="left:90px;top:1040px;width:900px;font-size:120px;color:var(--amarelo);{sat(2.1,'rise')}">Eu, no dia 23:</div>
+    </div>'''
+    linhas = ''
+    for k, q in enumerate(NINGUEM):
+        t = 4.0 + k * 2.1
+        linhas += (f'<div style="font-size:54px;font-weight:900;line-height:73px;{sat(t,"wipe")}"><span style="color:var(--vermelho)">Pergunta {k + 1}:</span> {q}</div>'
+                   f'<div style="height:73px"></div>')
+    s1 = f'''<div {SC(tl, 3.4, 11.4)}>
+      <div class="abs" style="inset:0;background:var(--tinta)"></div>
+      <div class="abs" style="left:90px;top:250px;{sat(3.45,'fade')}"><span class="selo5">23/12 · 23h47</span></div>
+      <div class="abs caderno" style="left:70px;top:360px;width:940px;height:1060px;padding:40px 40px 0 150px;transform:rotate(-1deg);{sat(3.5,'rise')}">{linhas}</div>
+      <div class="abs" style="left:720px;top:1330px;--r:6deg;{sat(3.9,'drop')}">{av('coruja.fone.redondos.6', 280)}</div>
+    </div>'''
+    e = 11.4
+    s9 = f'''<div {SC(tl, e, T)}>
+      <div class="abs" style="inset:0;background:var(--amarelo)"></div>
+      <div class="abs t" style="left:90px;top:440px;width:900px;font-size:104px;color:var(--tinta);{sat(e + .05,'rise')}">Amanhã tem quiz da ceia.</div>
+      <div class="abs" style="left:90px;top:780px;{sat(e + .5,'pop')}">{logo('cor', 420)}</div>
+      <div class="abs" style="left:90px;top:980px;transform:scale(1.3);transform-origin:left top;{sat(e + .8,'rise')}">{cta_fim(0, '#fff')}</div>
+      <div class="abs" style="right:90px;top:1250px;--r:-6deg;{sat(e + .4,'drop')}">{av('coruja.gorro.redondos.6', 260)}</div>
+    </div>'''
+    body = f'<section class="page" style="width:1080px;height:1920px">{s0}{s1}{s9}</section>'
+    cover = f'''<div class="page" style="width:1080px;height:1350px;background:var(--tinta)">
+      <div class="abs t" style="left:80px;top:80px;width:920px;font-size:80px;color:var(--creme)">Ninguém:</div>
+      <div class="abs t" style="left:80px;top:190px;width:920px;font-size:96px;color:var(--amarelo)">Eu, no dia 23:</div>
+      <div class="abs caderno" style="left:80px;top:420px;width:920px;height:420px;padding:40px 40px 0 150px;transform:rotate(-1.5deg)">
+        <div style="font-size:56px;font-weight:900;line-height:73px"><span style="color:var(--vermelho)">Pergunta 1:</span> {NINGUEM[0]}</div></div>
+      <div class="abs" style="left:760px;top:930px;transform:rotate(6deg)">{av('coruja.fone.redondos.6', 260)}</div></div>'''
+    piece(id='Q-R24', fmt='reel', day=2, slot='19h45', title='Meme "Ninguém: / Eu, no dia 23:" escrevendo o quiz da ceia', total=T, poster=.45, kind='meme',
+          music='S04/quiddo/reels/Q-R13.mp4',
+          html=doc('Q-R24', FONTS, CSS + tl.style(), body, 1080, 1920, reel=True, total=T),
+          cover=cover_from_feed(cover, '', 'var(--tinta)'),
+          caption=('Ninguém pediu. Mas o quiz da ceia tá pronto. 📝\n'
+                   'Pergunta 1: quem comeu o último pedaço do pavê no Natal passado?\n\n'
+                   'Marca quem da sua família faria isso no dia 23 👇\n'
+                   'Faça o seu. Teste grátis: quiddo.com.br\n#quiddo #natal #ceiadenatal #familia #meme'),
+          notes='Meme "Ninguém: / Absolutamente ninguém: / Eu:" (formato da lista do Playbook). Coruja de fone escrevendo as perguntas no caderno da marca, véspera da véspera. Perguntas novas (pavê, história do pneu, quem demora no grupo). Música de banco do Q-R13 aprovado (S04), saída suave. Motivo de envio: marcar o organizador da família.')
+
+# -------------------------------------------------------------------------------------
+# Q-C21 · Carrossel (qui 24/12) · Receita: o quiz da ceia (rende 1 família)
+# -------------------------------------------------------------------------------------
+INGRED = ['1 TV ou notebook na sala', '1 celular por pessoa', '10 perguntas sobre a família', '1 pódio no telão', 'Torcida a gosto']
+PREPARO = [('Escreva as perguntas no Quiddo.', 'Sobre vocês: viagens, apelidos, a ceia do ano passado.'),
+           ('Abra o quiz na TV da sala.', 'Todo mundo vê a pergunta ao mesmo tempo.'),
+           ('Cada um responde no próprio celular.', 'Da vó ao primo mais novo.'),
+           ('Sirva o pódio no telão.', 'De preferência antes da sobremesa.')]
+
+def q_c21():
     pages = [page(f'''
+      <div class="abs" style="inset:0;background:var(--amarelo)"></div>
+      <div class="abs" style="left:80px;top:80px"><span class="chip">Receita de Natal</span></div>
+      <div class="abs t" style="left:80px;top:200px;width:920px;font-size:120px">Quiz da ceia.</div>
+      <div class="abs" style="left:80px;top:360px;display:flex;gap:20px;flex-wrap:wrap">
+        <span class="chip" style="background:#fff">⏱ Preparo: 20 min</span><span class="chip" style="background:#fff">🍽 Rende: 1 família</span></div>
+      <div class="abs" style="left:290px;top:560px">{telao(['onca.gorro.escuros.2', 'capivara.gorro.-.1', 'arara.gorro.-.4'])}</div>
+      <div class="abs" style="left:70px;top:820px;transform:rotate(-8deg)">{av('preguica.gorro.-.2', 230)}</div>
+      <div class="abs" style="left:80px;top:1190px;font-size:40px;font-weight:900">Dá tempo de fazer hoje. Arrasta →</div>''')]
+    ing = ''.join(f'<div style="display:flex;gap:24px;align-items:center;padding:20px 0;border-bottom:5px dashed rgba(14,42,34,.22)"><span style="width:26px;height:26px;border-radius:50%;background:var(--vermelho);border:4px solid var(--tinta);flex:none"></span><span class="t" style="font-size:58px">{i}</span></div>' for i in INGRED)
+    pages.append(page(f'''
       <div class="abs" style="inset:0;background:var(--mata)"></div>
-      <div class="abs" style="left:80px;top:80px"><span class="chip" style="background:var(--amarelo)">Noite do dia 24</span></div>
-      <div class="abs t" style="left:80px;top:200px;width:920px;font-size:104px;color:var(--creme)">5 brincadeiras enquanto a ceia <span class="mt">não sai.</span></div>
-      <div class="abs" style="left:0;right:0;top:700px">{podio(['onca.coroa.escuros.2', 'mico.gorro.estrela.7', 'quati.gorro.-.4'], 170)}</div>
-      <div class="abs" style="left:80px;top:1170px;font-size:40px;font-weight:900;color:var(--creme)">Salva pra noite de 24. Arrasta →</div>''', cls='esc')]
-    for i, (t, sub, b, cor) in enumerate(BRINC):
-        last = i == 4
+      <div class="abs q5card" style="left:70px;top:90px;width:940px;height:1150px;padding:50px 56px;transform:rotate(-1deg);color:var(--tinta)">
+        <div class="selo5">Ingredientes</div><div style="margin-top:24px">{ing}</div>
+        <div style="position:absolute;right:40px;bottom:30px;transform:rotate(6deg)">{av('quati.gorro.-.4', 220)}</div></div>''', cls='esc'))
+    for k in range(2):
+        passos = ''.join(f'''<div style="display:flex;gap:30px;margin-bottom:56px">
+            <div class="num" style="flex:none;width:130px;height:130px;border-radius:50%;background:var(--amarelo);border:6px solid var(--tinta);display:flex;align-items:center;justify-content:center;font-size:80px">{k * 2 + j + 1}</div>
+            <div><div class="t" style="font-size:66px">{t}</div><div style="margin-top:14px;font-size:42px;font-weight:800;color:var(--txt2);line-height:1.3">{s}</div></div></div>'''
+                         for j, (t, s) in enumerate(PREPARO[k * 2:k * 2 + 2]))
         pages.append(page(f'''
-          <div class="abs" style="inset:0;background:{cor}"></div>
-          <div class="abs q5card" style="left:70px;top:90px;width:940px;height:1150px;transform:rotate({(-1) ** i}deg)">
-            <div class="abs num" style="left:50px;top:40px;font-size:260px;color:{cor};-webkit-text-stroke:6px {INK}">{i + 1}</div>
-            <div class="abs" style="right:50px;top:60px;transform:rotate({(-1) ** i * 6}deg)">{av(b, 280)}</div>
-            <div class="abs t" style="left:50px;top:400px;width:840px;font-size:96px">{t}</div>
-            <div class="abs" style="left:50px;top:{560 if len(t) < 17 else 660}px;width:840px;font-size:46px;font-weight:800;line-height:1.35;color:var(--txt2)">{sub}</div>
-            {f'<div class="abs" style="left:50px;top:980px">{cta_fim(0)}</div>' if last else '<div class="abs" style="left:50px;top:1020px;font-size:36px;font-weight:900;color:var(--txt2)">Próxima →</div>'}
-          </div>'''))
+          <div class="abs" style="inset:0;background:{'var(--creme)' if k == 0 else 'var(--laranja)'}"></div>
+          <div class="abs q5card" style="left:70px;top:90px;width:940px;height:1150px;padding:50px 56px;transform:rotate({1 if k == 0 else -1}deg)">
+            <div class="selo5">Modo de preparo · {k + 1} de 2</div><div style="margin-top:50px">{passos}</div>
+            <div style="position:absolute;right:40px;bottom:30px;transform:rotate(-6deg)">{av(['tucano.gorro.-.5', 'onca.coroa.escuros.2'][k], 210)}</div></div>'''))
+    pages.append(page(f'''
+      <div class="abs" style="inset:0;background:var(--vermelho)"></div>
+      <div class="abs q5card" style="left:70px;top:90px;width:940px;height:1150px;padding:50px 56px">
+        <div class="selo5">Dica da casa</div>
+        <div class="t" style="margin-top:36px;font-size:84px">Deixa a última pergunta pra vó escolher.</div>
+        <div style="margin-top:30px;font-size:44px;font-weight:800;line-height:1.35;color:var(--txt2)">Ninguém discute com a pergunta da vó.</div>
+        <div style="position:absolute;right:60px;top:640px;transform:rotate(6deg)">{av('jabuti.coroa.-.3', 300)}</div>
+        <div style="position:absolute;left:56px;bottom:60px">{cta_fim(0)}</div></div>'''))
     pages.append(C.endcard(END_Q))
-    piece(id='Q-C19', fmt='carrossel', day=6, slot='12h30', title='5 brincadeiras pra noite do dia 24 (enquanto a ceia não sai)', kind='utilidade', w=1080, h=1350,
-          html=doc('Q-C19', FONTS, CSS, ''.join(pages), 1080, 1350),
-          caption=('5 brincadeiras pra noite do dia 24, enquanto a ceia não sai. 🎄\n'
-                   'Mímica de Natal, quem sou eu, adedonha da ceia, telefone sem fio e o quiz da família no telão.\n\n'
-                   'Salva e manda pra quem vai organizar a noite de 24 👇\n'
-                   'Faça o seu. Teste grátis: quiddo.com.br\n#quiddo #natal #ceiadenatal #brincadeiras #familia'),
-          notes='Utilidade de Natal (lista de brincadeiras), com o Quiddo como a 5ª, sem amigo secreto (Q-R11 "não traga mais"). Cada card numa cor da marca, bichos de gorro. Card final = CTA aprovado do S04. Motivo de envio: mandar pra quem organiza a noite.')
+    piece(id='Q-C21', fmt='carrossel', day=3, slot='12h30', title='Receita: o quiz da ceia (rende 1 família, 20 min)', kind='utilidade', w=1080, h=1350,
+          html=doc('Q-C21', FONTS, CSS, ''.join(pages), 1080, 1350),
+          caption=('Receita de Natal: quiz da ceia. 🎄📺\n'
+                   'Preparo: 20 min. Rende: 1 família. Ingredientes: 1 TV, 1 celular por pessoa e 10 perguntas sobre vocês. Dá tempo de fazer hoje.\n\n'
+                   'Manda no grupo da família antes da ceia 👇\n'
+                   'Faça o seu. Teste grátis: quiddo.com.br\n#quiddo #natal #ceiadenatal #familia #quiz'),
+          notes='Utilidade no dia 24 em formato de receita (ingredientes + modo de preparo), mostrando como o Quiddo funciona: perguntas escritas no Quiddo, quiz na TV, resposta no celular, pódio no telão (o que as peças aprovadas já dizem; sem prometer recurso novo). Sem "até 10 pessoas". Card final = CTA aprovado do S04. Motivo de envio: grupo da família antes da ceia.')
 
 # -------------------------------------------------------------------------------------
-# Stories (1 sequência de 3 quadros por dia, 12h, sem adesivo): Quiz de férias (layout aprovado no S05)
+# Q-R25 · Reel TREND "me diga sem dizer" (sex 25/12, Natal)
 # -------------------------------------------------------------------------------------
-QS6 = [
-    (1, 'Natal', 'Em que país começou a tradição da árvore de Natal?', ['Alemanha', 'Itália', 'Portugal', 'Estados Unidos'], 0, 'A árvore enfeitada em casa é um costume que se espalhou a partir da Alemanha.', 'tucano.gorro.-.5', 'familia'),
-    (2, 'Ciências', 'Qual é o planeta mais perto do Sol?', ['Vênus', 'Terra', 'Mercúrio', 'Marte'], 2, 'Mercúrio é o mais próximo do Sol. O mais quente, curiosamente, é Vênus.', 'coruja.palha.redondos.6', 'escola'),
-    (3, 'Bichos', 'Qual destes mamíferos bota ovos?', ['Morcego', 'Ornitorrinco', 'Golfinho', 'Canguru'], 1, 'O ornitorrinco é um mamífero que bota ovos e amamenta os filhotes.', 'peixeboi.palha.-.1', 'amigos'),
-    (4, 'Geografia', 'Qual é a capital do Canadá?', ['Toronto', 'Vancouver', 'Montreal', 'Ottawa'], 3, 'A capital é Ottawa. Toronto é a maior cidade do país.', 'loboguara.gorro.-.2', 'empresa'),
-    (5, 'Português', 'Qual é o plural de "cidadão"?', ['Cidadões', 'Cidadãos', 'Cidadães', 'Cidadãoes'], 1, 'Cidadãos. Diferente de "pão" (pães) e "limão" (limões): cada um tem o seu.', 'gato.cartola.redondos.6', 'escola'),
-    (6, 'Bichos', 'Quantos corações tem um polvo?', ['1', '2', '3', '8'], 2, 'O polvo tem 3 corações: dois bombeiam sangue pelas brânquias e um pelo resto do corpo.', 'boto.palha.-.3', 'familia'),
-    (7, 'Música', 'Quantas cordas tem um violão comum?', ['4', '5', '6', '7'], 2, 'O violão comum tem 6 cordas. O de 7 cordas é muito usado no choro e no samba.', 'sapo.fone.escuros.4', 'amigos'),
+SEM_DIZER = [('O pódio virou foto do grupo da família.', 'onca.coroa.escuros.2'),
+             ('O tio quer ver a pergunta 7 de novo.', 'tatu.gorro.-.3'),
+             ('Ninguém lembra a sobremesa. Todo mundo lembra o placar.', 'capivara.festa.-.1'),
+             ('Já tem gente escrevendo as perguntas do ano que vem.', 'coruja.cartola.redondos.6')]
+
+def q_r25():
+    T = 15.0; tl = TL(T)
+    s0 = f'''<div {SC(tl, 0, 2.8)}>
+      <div class="abs" style="inset:0;background:var(--mata)"></div>
+      <div class="abs t" style="left:90px;top:480px;width:900px;font-size:100px;color:var(--creme);{sat(.1,'rise')}">Me diga que sua família jogou quiz na ceia <span class="mt">sem dizer</span> que jogou quiz.</div>
+    </div>'''
+    sc = ''
+    for i, (txt, b) in enumerate(SEM_DIZER):
+        a, z = 2.8 + i * 2.5, 2.8 + (i + 1) * 2.5
+        bg = ['var(--creme)', '#fff', 'var(--amarelo)', 'var(--creme)'][i]
+        sc += f'''<div {SC(tl, a, z)}>
+          <div class="abs" style="inset:0;background:{bg}"></div>
+          <div class="abs" style="left:0;right:0;top:420px;display:flex;justify-content:center;--r:{-5 if i % 2 else 5}deg;{sat(a + .05,'drop')}">{av(b, 440)}</div>
+          <div class="abs card" style="left:90px;top:960px;width:900px;padding:40px 46px;{sat(a + .35,'rise')}"><div class="t" style="font-size:{78 if len(txt) < 44 else 68}px">{txt}</div></div>
+        </div>'''
+    e = 2.8 + 4 * 2.5
+    s9 = f'''<div {SC(tl, e, T)}>
+      <div class="abs" style="inset:0;background:var(--mata)"></div>
+      <div class="abs t" style="left:90px;top:420px;width:900px;font-size:120px;color:var(--creme);{sat(e + .05,'rise')}">Feliz Natal. 🎄</div>
+      <div class="abs" style="left:90px;top:640px;width:900px;font-size:50px;font-weight:900;color:var(--creme);{sat(e + .4,'fade')}">Marca quem ganhou ontem.</div>
+      <div class="abs" style="left:90px;top:800px;{sat(e + .6,'pop')}">{logo('neg', 420)}</div>
+      <div class="abs" style="left:90px;top:1000px;transform:scale(1.3);transform-origin:left top;{sat(e + .9,'rise')}">{cta_fim(0)}</div>
+    </div>'''
+    body = f'<section class="page" style="width:1080px;height:1920px">{s0}{sc}{s9}</section>'
+    cover = f'''<div class="page" style="width:1080px;height:1350px;background:var(--mata)">
+      <div class="abs t" style="left:80px;top:80px;width:920px;font-size:82px;color:var(--creme)">Me diga que sua família jogou quiz na ceia <span class="mt">sem dizer.</span></div>
+      <div class="abs card" style="left:80px;top:520px;width:640px;padding:30px 36px;transform:rotate(-2deg)"><div class="t" style="font-size:56px">{SEM_DIZER[0][0]}</div></div>
+      <div class="abs card" style="left:300px;top:850px;width:700px;padding:30px 36px;transform:rotate(1.5deg)"><div class="t" style="font-size:56px">{SEM_DIZER[1][0]}</div></div>
+      <div class="abs" style="left:760px;top:470px;transform:rotate(8deg)">{av('onca.coroa.escuros.2', 240)}</div>
+      <div class="abs" style="left:50px;top:960px;transform:rotate(-8deg)">{av('tatu.gorro.-.3', 220)}</div></div>'''
+    piece(id='Q-R25', fmt='reel', day=4, slot='19h45', title='Trend "me diga sem dizer": a família jogou quiz na ceia', total=T, poster=.4, kind='trend',
+          music='S04/quiddo/reels/Q-R14.mp4',
+          html=doc('Q-R25', FONTS, CSS + tl.style(), body, 1080, 1920, reel=True, total=T),
+          cover=cover_from_feed(cover, '', 'var(--mata)'),
+          caption=('Me diga que sua família jogou quiz na ceia sem dizer que jogou quiz. 🎄\n'
+                   'O pódio virou foto do grupo, o tio quer ver a pergunta 7 de novo e ninguém lembra a sobremesa, só o placar.\n\n'
+                   'Feliz Natal! Manda no grupo da família e marca quem ganhou ontem 👇\n'
+                   'Faça o seu. Teste grátis: quiddo.com.br\n#quiddo #natal #familia #quiz #trend'),
+          notes='Trend "me diga X sem dizer X" (formato da lista do Playbook; a SPORT DNA usou com surf no S06, aqui a ideia é outra). Sai no dia 25, o dia seguinte ao quiz da ceia. Frases novas, sem revanche, cachorro ou vó campeã. Música de banco do Q-R14 aprovado (S04), saída suave. Motivo de envio: marcar quem ganhou.')
+
+# -------------------------------------------------------------------------------------
+# Q-C22 · Carrossel (sáb 26/12) · Quiz do Réveillon pelo mundo: 5 tradições, qual é de onde?
+# -------------------------------------------------------------------------------------
+PAISES = ['Espanha', 'Japão', 'Escócia', 'Dinamarca', 'Brasil']
+REV = [('Onde a tradição é comer 12 uvas nas 12 badaladas da meia-noite?', 0, 'Uma uva por badalada, uma por mês do ano.'),
+       ('Onde os templos tocam o sino 108 vezes na virada?', 1, 'O sino budista toca 108 vezes entre 31/12 e 1º/01.'),
+       ('"Hogmanay" é o nome do Réveillon em que país?', 2, 'A festa de Ano-Novo escocesa dura dias.'),
+       ('Onde se quebra louça velha na porta dos amigos?', 3, 'Quanto mais caco na porta, mais amigos você tem.'),
+       ('Onde muita gente pula 7 ondas na virada?', 4, 'Uma onda por pedido, de roupa branca.')]
+
+def q_c22():
+    fogos = (f'<div class="fogo" style="left:740px;top:30px;width:300px;height:300px"></div>'
+             f'<div class="fogo" style="left:860px;top:380px;width:170px;height:170px;background:repeating-conic-gradient(#fff 0 8deg,transparent 8deg 30deg)"></div>')
+    pages = [page(f'''
+      <div class="abs" style="inset:0;background:var(--ceu)"></div>{fogos}
+      <div class="abs" style="left:80px;top:80px"><span class="chip" style="background:var(--amarelo)">Quiz do Réveillon</span></div>
+      <div class="abs t" style="left:80px;top:200px;width:620px;font-size:100px">Ano-Novo pelo mundo: <span class="mtw">qual é de onde?</span></div>
+      <div class="abs" style="left:80px;top:700px;display:flex;flex-wrap:wrap;gap:20px;width:920px">{''.join(f'<span class="chip" style="font-size:40px;background:{["#fff", "var(--amarelo)"][i % 2]}">{p}</span>' for i, p in enumerate(PAISES))}</div>
+      <div class="abs" style="left:640px;top:880px;transform:rotate(6deg)">{av('arara.festa.-.4', 280)}</div>
+      <div class="abs" style="left:80px;top:950px;transform:rotate(-6deg)">{av('boto.festa.-.3', 240)}</div>
+      <div class="abs" style="left:80px;top:1220px;font-size:40px;font-weight:900">5 tradições, 5 países. Gabarito no fim.</div>''')]
+    bich = ['arara.festa.-.4', 'gato.festa.redondos.6', 'loboguara.festa.-.2', 'tatu.festa.-.3', 'boto.festa.-.3']
+    for i, (q, ok, _) in enumerate(REV):
+        dark = i % 2 == 1
+        opts_idx = [j for j in range(5) if j != (ok + 2) % 5]
+        opts = [PAISES[j] for j in opts_idx]; okp = opts.index(PAISES[ok])
+        pages.append(page(f'''
+          <div class="abs" style="inset:0;background:{'#0B2E4F' if dark else 'var(--creme)'}"></div>
+          <div class="abs" style="left:80px;top:70px"><span class="chip" style="background:var(--amarelo)">Réveillon · {i + 1} de 5</span></div>
+          <div class="abs" style="right:80px;top:40px;transform:rotate({-7 if dark else 7}deg)">{av(bich[i], 200)}</div>
+          <div class="abs t" style="left:80px;top:270px;width:920px;font-size:{80 if len(q) < 46 else 70}px;color:{'var(--creme)' if dark else 'var(--tinta)'}">{q}</div>
+          <div class="abs" style="left:80px;top:700px;width:920px">{opcoes(opts, fs=46, h=150)}</div>
+          <div class="abs" style="left:80px;top:1220px;font-size:36px;font-weight:900;color:{'var(--amarelo)' if dark else 'var(--txt2)'}">Gabarito no último card →</div>'''))
+    gab = ''.join(f'<div style="padding:16px 0;border-bottom:5px dashed rgba(14,42,34,.25)"><div style="display:flex;justify-content:space-between;gap:20px"><span style="font-size:32px;font-weight:900;flex:1">{i + 1}. {q}</span>'
+                  f'<span class="t" style="font-size:46px;color:var(--mata)">{PAISES[ok]}</span></div><div style="font-size:28px;font-weight:700;color:var(--txt2);margin-top:6px">{x}</div></div>' for i, (q, ok, x) in enumerate(REV))
+    pages.append(page(f'''
+      <div class="abs" style="inset:0;background:var(--amarelo)"></div>
+      <div class="abs q5card" style="left:70px;top:70px;width:940px;height:1210px;padding:44px 52px">
+        <div class="t" style="font-size:84px">Gabarito</div><div style="margin-top:14px">{gab}</div>
+        <div style="margin-top:26px;font-size:34px;font-weight:900">Qual dessas a sua família vai fazer na virada?</div></div>'''))
+    pages.append(C.endcard(END_Q))
+    piece(id='Q-C22', fmt='carrossel', day=5, slot='12h30', title='Quiz do Réveillon: 5 tradições de Ano-Novo, qual é de onde?', kind='engajamento', w=1080, h=1350,
+          html=doc('Q-C22', FONTS, CSS, ''.join(pages), 1080, 1350),
+          caption=('Ano-Novo pelo mundo: qual tradição é de onde? 🎆\n'
+                   '12 uvas, 108 badaladas, Hogmanay, louça quebrada na porta e 7 ondas. Espanha, Japão, Escócia, Dinamarca ou Brasil? Gabarito no último card.\n\n'
+                   'Manda no grupo da virada e vê quem acerta as 5 👇\n'
+                   'Faça o seu. Teste grátis: quiddo.com.br\n#quiddo #reveillon #anonovo #quiz #familia'),
+          notes='Tema novo (Réveillon pelo mundo); não repete o "Feliz Natal em 5 línguas" (S06) nem a origem dos pratos (S05). Conferido: 12 uvas = Espanha; sino tocado 108 vezes (joya no kane) = Japão; Hogmanay = Escócia; louça quebrada na porta = Dinamarca; 7 ondas = Brasil. Fogos desenhados em CSS, bichos de chapéu de festa do site. Card final = CTA aprovado do S04. Motivo de envio: grupo da virada.')
+
+# -------------------------------------------------------------------------------------
+# Q-R26 · Reel MEME tier list (dom 27/12) · Perguntas do quiz da família
+# -------------------------------------------------------------------------------------
+TIERS = [('S', 'var(--vermelho)', 'Quem dormiu primeiro na ceia?', 'Todo mundo sabe. Ninguém admite.'),
+         ('A', 'var(--laranja)', 'Qual era o apelido do pai na escola?', 'Ele nega até hoje.'),
+         ('B', 'var(--amarelo)', 'Quantos primos a gente tem?', 'Ninguém sabe a resposta. Nem a vó.'),
+         ('C', 'var(--verde)', 'Qual é a data de aniversário do tio?', 'Vira briga em 3, 2, 1…'),
+         ('D', 'var(--azul)', 'Quanto é 7 × 8?', 'Isso é prova, não quiz.')]
+
+def q_r26():
+    T = 15.0; tl = TL(T)
+    s0 = f'''<div {SC(tl, 0, 2.4)}>
+      <div class="abs" style="inset:0;background:var(--tinta)"></div>
+      <div class="abs" style="left:90px;top:480px;{sat(.05,'fade')}"><span class="chip" style="background:var(--amarelo)">Tier list</span></div>
+      <div class="abs t" style="left:90px;top:600px;width:900px;font-size:116px;color:var(--creme);{sat(.25,'rise')}">Perguntas do quiz da <span class="mt">família.</span></div>
+    </div>'''
+    rows = ''
+    for k, (l, cor, q, s) in enumerate(TIERS):
+        t = 2.7 + k * 1.75
+        rows += (f'<div class="tier" style="margin-bottom:40px;min-height:220px;{sat(t,"slideL")}"><div class="l" style="background:{cor};width:180px;font-size:120px">{l}</div>'
+                 f'<div class="x" style="padding:28px 32px"><div class="t" style="font-size:64px">{q}</div><div style="margin-top:12px;font-size:40px;font-weight:800;color:var(--txt2);{sat(t + .6,"fade")}">{s}</div></div></div>')
+    s1 = f'''<div {SC(tl, 2.4, 12.0)}>
+      <div class="abs" style="inset:0;background:var(--tinta)"></div>
+      <div class="abs" style="left:60px;top:250px;width:960px">{rows}</div>
+      <div class="abs" style="right:50px;top:1700px;--r:-6deg;{sat(3.0,'drop')}">{av('gato.cartola.redondos.6', 170)}</div>
+    </div>'''
+    e = 12.0
+    s9 = f'''<div {SC(tl, e, T)}>
+      <div class="abs" style="inset:0;background:var(--amarelo)"></div>
+      <div class="abs t" style="left:90px;top:420px;width:900px;font-size:92px;color:var(--tinta);{sat(e + .05,'rise')}">Qual você poria no S?</div>
+      <div class="abs" style="left:90px;top:700px;{sat(e + .4,'pop')}">{logo('cor', 420)}</div>
+      <div class="abs" style="left:90px;top:900px;transform:scale(1.3);transform-origin:left top;{sat(e + .7,'rise')}">{cta_fim(0, '#fff')}</div>
+    </div>'''
+    body = f'<section class="page" style="width:1080px;height:1920px">{s0}{s1}{s9}</section>'
+    crow = ''.join(f'<div class="tier" style="margin-bottom:22px"><div class="l" style="background:{cor};width:120px;font-size:76px">{l}</div><div class="x" style="padding:18px 24px"><div class="t" style="font-size:44px">{q}</div></div></div>' for l, cor, q, s in TIERS)
+    cover = f'''<div class="page" style="width:1080px;height:1350px;background:var(--tinta)">
+      <div class="abs t" style="left:80px;top:70px;width:920px;font-size:80px;color:var(--creme)">Tier list: perguntas do quiz da <span class="mt">família.</span></div>
+      <div class="abs" style="left:80px;top:330px;width:920px">{crow}</div></div>'''
+    piece(id='Q-R26', fmt='reel', day=6, slot='19h45', title='Meme tier list: perguntas do quiz da família', total=T, poster=.7, kind='meme',
+          music='S05/quiddo/reels/Q-R17.mp4',
+          html=doc('Q-R26', FONTS, CSS + tl.style(), body, 1080, 1920, reel=True, total=T),
+          cover=cover_from_feed(cover, '', 'var(--tinta)'),
+          caption=('Tier list: perguntas do quiz da família. 🏆\n'
+                   'S: quem dormiu primeiro na ceia. D: quanto é 7 × 8 (isso é prova, não quiz).\n\n'
+                   'Qual você poria no S? Manda no grupo da família e vê se concordam 👇\n'
+                   'Faça o seu. Teste grátis: quiddo.com.br\n#quiddo #familia #quiz #tierlist #meme'),
+          notes='Meme tier list (formato da lista do Playbook), faixas S a D nas cores da marca. Perguntas novas; o "apelido do pai" não está no Q-C20 (lá é o primeiro carro). Música de banco do Q-R17 aprovado (S05), saída suave. Motivo de envio: discutir a tier list no grupo da família.')
+
+# -------------------------------------------------------------------------------------
+# Q-C23 · Carrossel (seg 28/12) · Quiz do calendário: 5 perguntas sobre 2027
+# -------------------------------------------------------------------------------------
+CALQ = [('Quantos dias tem 2027?', ['364', '365', '366', '367'], 1, '365. 2027 não é bissexto.'),
+        ('Em que dia da semana cai 1º de janeiro de 2027?', ['Quinta', 'Sexta', 'Sábado', 'Domingo'], 1, 'Sexta-feira. E o Natal de 2026 também caiu numa sexta.'),
+        ('Qual é o próximo ano bissexto?', ['2027', '2028', '2029', '2030'], 1, '2028, com 29 de fevereiro.'),
+        ('"Janeiro" vem do nome de qual deus romano?', ['Júpiter', 'Marte', 'Jano', 'Netuno'], 2, 'Jano, o deus das portas e dos começos, com duas caras: uma olha pra trás, outra pra frente.'),
+        ('Qual mês ganhou o nome de um imperador romano?', ['Abril', 'Junho', 'Agosto', 'Outubro'], 2, 'Agosto, de Augusto. Julho vem de Júlio César.')]
+
+def q_c23():
+    def folha(n, mes, w=420, fs=220):
+        return (f'<div class="cal" style="width:{w}px"><div class="top"><i></i><i></i></div>'
+                f'<div style="text-align:center;padding:20px 0 30px"><div class="num" style="font-size:{fs}px">{n}</div>'
+                f'<div style="font-weight:900;font-size:{int(fs * .26)}px;letter-spacing:.08em">{mes}</div></div></div>')
+    pages = [page(f'''
+      <div class="abs" style="inset:0;background:var(--creme)"></div>{confete(1, 16, (60, 640, 960, 560))}
+      <div class="abs" style="left:80px;top:80px"><span class="chip" style="background:var(--vermelho);color:#fff">Quiz do calendário</span></div>
+      <div class="abs t" style="left:80px;top:200px;width:920px;font-size:104px">5 perguntas pra entrar em <span class="mt">2027</span> sabendo.</div>
+      <div class="abs" style="left:300px;top:640px;transform:rotate(-4deg)">{folha(1, 'JANEIRO')}</div>
+      <div class="abs" style="left:700px;top:860px;transform:rotate(8deg)">{av('jabuti.festa.-.3', 240)}</div>
+      <div class="abs" style="left:80px;top:1220px;font-size:40px;font-weight:900">Responde de cabeça. Gabarito no fim.</div>''')]
+    bich = ['coruja.festa.redondos.6', 'tamandua.festa.-.3', 'mico.festa.estrela.7', 'sapo.festa.-.4', 'onca.festa.escuros.2']
+    for i, (q, opts, ok, _) in enumerate(CALQ):
+        dark = i % 2 == 1
+        pages.append(page(f'''
+          <div class="abs" style="inset:0;background:{'var(--mata)' if dark else 'var(--creme)'}"></div>
+          <div class="abs" style="left:80px;top:70px"><span class="chip" style="background:var(--amarelo)">2027 · {i + 1} de 5</span></div>
+          <div class="abs" style="right:80px;top:40px;transform:rotate({-7 if dark else 7}deg)">{av(bich[i], 200)}</div>
+          <div class="abs t" style="left:80px;top:270px;width:920px;font-size:{84 if len(q) < 36 else 72}px;color:{'var(--creme)' if dark else 'var(--tinta)'}">{q}</div>
+          <div class="abs" style="left:80px;top:680px;width:920px">{opcoes(opts, fs=48, h=150)}</div>
+          <div class="abs" style="left:80px;top:1220px;font-size:36px;font-weight:900;color:{'var(--amarelo)' if dark else 'var(--txt2)'}">Gabarito no último card →</div>''', cls='esc' if dark else ''))
+    gab = ''.join(f'<div style="padding:16px 0;border-bottom:5px dashed rgba(14,42,34,.25)"><div style="display:flex;justify-content:space-between;gap:20px"><span style="font-size:32px;font-weight:900;flex:1">{i + 1}. {q}</span>'
+                  f'<span class="t" style="font-size:46px;color:var(--vermelho)">{o[k]}</span></div><div style="font-size:28px;font-weight:700;color:var(--txt2);margin-top:6px">{x}</div></div>' for i, (q, o, k, x) in enumerate(CALQ))
+    pages.append(page(f'''
+      <div class="abs" style="inset:0;background:var(--amarelo)"></div>
+      <div class="abs q5card" style="left:70px;top:70px;width:940px;height:1210px;padding:44px 52px">
+        <div class="t" style="font-size:84px">Gabarito</div><div style="margin-top:14px">{gab}</div>
+        <div style="margin-top:26px;font-size:34px;font-weight:900">Quem acertou as 5 faz a contagem regressiva.</div></div>'''))
+    pages.append(C.endcard(END_Q))
+    piece(id='Q-C23', fmt='carrossel', day=7, slot='12h30', title='Quiz do calendário: 5 perguntas pra entrar em 2027', kind='engajamento', w=1080, h=1350,
+          html=doc('Q-C23', FONTS, CSS, ''.join(pages), 1080, 1350),
+          caption=('5 perguntas pra entrar em 2027 sabendo. 📅\n'
+                   'Quantos dias tem o ano, em que dia cai 1º de janeiro e de onde vem o nome "janeiro". Gabarito no último card.\n\n'
+                   'Manda no grupo da virada e vê quem acerta as 5 👇\n'
+                   'Faça o seu. Teste grátis: quiddo.com.br\n#quiddo #anonovo #2027 #quiz #familia'),
+          notes='Tema novo (calendário de 2027). Conferido: 2027 tem 365 dias (não é bissexto); 1º/01/2027 é sexta-feira (25/12/2026 é sexta, +7 dias); próximo bissexto 2028; janeiro vem de Jano (Ianuarius); agosto vem de Augusto (julho de Júlio César). Folha de calendário e confete desenhados em CSS. Card final = CTA aprovado do S04. Motivo de envio: grupo da virada.')
+
+# -------------------------------------------------------------------------------------
+# Q-R27 · Reel TREND "metas pro ano novo" (ter 29/12) · Metas da família pra 2027
+# -------------------------------------------------------------------------------------
+METAS = ['Ganhar da vó no quiz. Pelo menos uma vez.',
+         'Acertar o aniversário de todos os primos.',
+         'Parar de discutir a pergunta 7.',
+         'Fazer quiz em todo almoço de domingo.']
+
+def q_r27():
+    T = 15.0; tl = TL(T)
+    NOITE = '#06140F'
+    s0 = f'''<div {SC(tl, 0, 2.5)}>
+      <div class="abs" style="inset:0;background:{NOITE}"></div>
+      <div class="fogo" style="left:620px;top:200px;width:380px;height:380px;{sat(.1,'pop')}"></div>
+      <div class="abs" style="left:90px;top:640px;{sat(.05,'fade')}"><span class="chip" style="background:var(--amarelo)">Metas pra 2027</span></div>
+      <div class="abs t" style="left:90px;top:760px;width:900px;font-size:120px;color:var(--creme);{sat(.3,'rise')}">Metas da família pro <span class="mt">ano novo.</span></div>
+    </div>'''
+    itens = ''
+    for k, m in enumerate(METAS):
+        t = 2.9 + k * 2.0
+        itens += (f'<div class="chk" style="margin-bottom:64px;{sat(t,"rise")}"><div class="bx"><span class="ok" style="{sat(t + .9,"stamp")}">✓</span></div>'
+                  f'<div class="t" style="font-size:72px;color:var(--creme)">{m}</div></div>')
+    s1 = f'''<div {SC(tl, 2.5, 11.6)}>
+      <div class="abs" style="inset:0;background:{NOITE}"></div>
+      <div class="abs" style="left:90px;top:300px;width:900px">{itens}</div>
+      <div class="abs" style="right:70px;top:1500px;--r:-6deg;{sat(2.8,'drop')}">{av('capivara.festa.-.1', 260)}</div>
+    </div>'''
+    e = 11.6
+    s9 = f'''<div {SC(tl, e, T)}>
+      <div class="abs" style="inset:0;background:var(--mata)"></div>{confete(3, 22, (40, 200, 1000, 1500))}
+      <div class="abs t" style="left:90px;top:440px;width:900px;font-size:90px;color:var(--creme);{sat(e + .05,'rise')}">Marca quem precisa da meta 1.</div>
+      <div class="abs" style="left:90px;top:760px;{sat(e + .4,'pop')}">{logo('neg', 420)}</div>
+      <div class="abs" style="left:90px;top:960px;transform:scale(1.3);transform-origin:left top;{sat(e + .7,'rise')}">{cta_fim(0)}</div>
+    </div>'''
+    body = f'<section class="page" style="width:1080px;height:1920px">{s0}{s1}{s9}</section>'
+    clist = ''.join(f'<div class="chk" style="margin-bottom:54px"><div class="bx" style="width:70px;height:70px"><span class="ok" style="font-size:76px">{"✓" if k < 2 else ""}</span></div><div class="t" style="font-size:64px;color:var(--creme)">{m}</div></div>' for k, m in enumerate(METAS))
+    cover = f'''<div class="page" style="width:1080px;height:1350px;background:{NOITE}">
+      <div class="fogo" style="left:810px;top:40px;width:230px;height:230px"></div>
+      <div class="abs t" style="left:80px;top:80px;width:700px;font-size:88px;color:var(--creme)">Metas da família pro <span class="mt">ano novo.</span></div>
+      <div class="abs" style="left:80px;top:420px;width:920px">{clist}</div></div>'''
+    piece(id='Q-R27', fmt='reel', day=8, slot='19h45', title='Trend metas pro ano novo: as metas da família pra 2027', total=T, poster=.7, kind='trend',
+          music='S04/quiddo/reels/Q-R12.mp4',
+          html=doc('Q-R27', FONTS, CSS + tl.style(), body, 1080, 1920, reel=True, total=T),
+          cover=cover_from_feed(cover, '', NOITE),
+          caption=('Metas da família pro ano novo. ✅🎆\n'
+                   'Ganhar da vó no quiz (pelo menos uma vez), acertar o aniversário de todos os primos e parar de discutir a pergunta 7.\n\n'
+                   'Marca quem precisa da meta 1 e manda no grupo da família 👇\n'
+                   'Faça o seu. Teste grátis: quiddo.com.br\n#quiddo #anonovo #metas2027 #familia #quiz'),
+          notes='Trend "metas / resoluções de ano novo" (checklist que se marca sozinho), 2 dias antes da virada. Metas novas. Fogos e confete desenhados em CSS, bicho do site. Música de banco do Q-R12 aprovado (S04), saída suave. Motivo de envio: marcar quem precisa da meta 1.')
+
+# -------------------------------------------------------------------------------------
+# Stories (1 sequência de 3 quadros por dia, 12h, sem adesivo): Quiz de férias (layout aprovado no S05/S06)
+# -------------------------------------------------------------------------------------
+QS7 = [
+    (1, 'Ciências', 'Qual é o maior órgão do corpo humano?', ['Coração', 'Fígado', 'Pele', 'Pulmão'], 2, 'A pele. Num adulto, ela cobre perto de 2 m².', 'coruja.palha.redondos.6', 'escola'),
+    (2, 'Geografia', 'Qual é o ponto mais alto do Brasil?', ['Pico da Bandeira', 'Pico da Neblina', 'Monte Roraima', 'Agulhas Negras'], 1, 'O Pico da Neblina, no Amazonas, com cerca de 2.995 m.', 'loboguara.palha.-.2', 'amigos'),
+    (3, 'Natal', 'O que quer dizer a palavra "Natal"?', ['Nascimento', 'Presente', 'Luz', 'Ceia'], 0, 'Vem do latim "natalis": relativo ao nascimento.', 'tucano.gorro.-.5', 'familia'),
+    (4, 'Bichos', 'Qual é o maior animal do planeta?', ['Elefante', 'Baleia-azul', 'Tubarão-baleia', 'Girafa'], 1, 'A baleia-azul: pode passar de 30 m. É o maior animal que já existiu.', 'boto.gorro.-.3', 'familia'),
+    (5, 'Matemática', 'Quantos lados tem um hexágono?', ['5', '6', '7', '8'], 1, 'Seis. "Hexa" quer dizer seis. Os favos de mel são hexágonos.', 'tatu.palha.-.3', 'escola'),
+    (6, 'Português', 'Qual é o coletivo de lobos?', ['Cardume', 'Alcateia', 'Matilha', 'Manada'], 1, 'Alcateia. Matilha é de cães; cardume, de peixes.', 'gato.cartola.redondos.6', 'empresa'),
+    (7, 'Espaço', 'Quantos planetas tem o Sistema Solar?', ['7', '8', '9', '10'], 1, 'São 8. Plutão virou planeta-anão em 2006.', 'sapo.fone.escuros.4', 'amigos'),
+    (8, 'Réveillon', 'Em que país o Ano-Novo chega primeiro?', ['Japão', 'Austrália', 'Kiribati', 'Nova Zelândia'], 2, 'Kiribati, no Pacífico: parte do país fica no fuso UTC+14, o primeiro do planeta.', 'arara.festa.-.4', 'familia'),
 ]
 
 def q_stories():
-    for n, (d, mat, q, opts, ok, expl, b, pub) in enumerate(QS6):
-        sid = f'Q-S{35 + n}'
+    for n, (d, mat, q, opts, ok, expl, b, pub) in enumerate(QS7):
+        sid = f'Q-S{42 + n}'
         rot = -1.2 if n % 2 else 1.2
+        lo = max(len(o) for o in opts) > 12
         f1 = f'''<section class="page" style="width:1080px;height:1920px;background:var(--amarelo)">
           <div class="abs carta" style="left:70px;top:290px;width:940px;height:1180px;transform:rotate({rot}deg)">
             <div class="abs" style="left:50px;top:50px"><span class="chip" style="background:var(--azul);color:#fff;border-color:var(--tinta)">Quiz de férias · {mat}</span></div>
             <div class="abs" style="right:40px;top:-70px;transform:rotate(8deg)">{av(b, 210)}</div>
             <div class="abs t" style="left:50px;top:200px;width:840px;font-size:{84 if len(q) < 40 else 74}px">{q}</div>
-            <div class="abs" style="left:50px;top:600px;width:840px">{opcoes(opts, fs=42, h=140)}</div>
+            <div class="abs" style="left:50px;top:600px;width:840px">{opcoes(opts, fs=36 if lo else 42, h=140)}</div>
             <div class="abs" style="left:50px;top:1010px;width:840px;font-size:40px;font-weight:900">Responde de cabeça. A resposta está no próximo story →</div>
           </div>
           <div class="abs" style="left:80px;top:1520px">{logo('cor', 190)}</div></section>'''
@@ -565,9 +656,9 @@ def q_stories():
           <div class="abs url" style="left:0;right:0;top:1620px;text-align:center">quiddo.com.br</div></section>'''
         piece(id=sid, fmt='story', day=d, slot='12h', title=f'Quiz de férias ({mat}): {q} · sequência de 3', w=1080, h=1920, frames=3,
               html=doc(sid, FONTS, CSS, f1 + f2 + f3, 1080, 1920), caption='(story, sem legenda; postar os 3 quadros em sequência, no mesmo horário)', sticker='', kind='story',
-              notes=f'Sequência de 3 sem adesivo (layout aprovado no S05), agora como "Quiz de férias" (chip azul): pergunta → resposta → CTA ({pub}). Fato conferido. Motivo de envio: "manda pra quem ia errar". Sem "até 10 pessoas".')
+              notes=f'Sequência de 3 sem adesivo (layout aprovado no S05/S06), "Quiz de férias": pergunta → resposta → CTA ({pub}). Fato conferido; pergunta nova nas últimas 4 semanas. Motivo de envio: "manda pra quem ia errar". Sem "até 10 pessoas".')
 
 def build():
-    q_r20(); q_c17(); q_r21(); q_c18(); q_r22(); q_c19(); q_r23(); q_stories()
+    q_c20(); q_r24(); q_c21(); q_r25(); q_c22(); q_r26(); q_c23(); q_r27(); q_stories()
 
 build()
