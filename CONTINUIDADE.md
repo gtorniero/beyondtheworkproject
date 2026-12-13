@@ -49,3 +49,7 @@ Regras permanentes do Gui. Valem para todas as sessões do Claude (Estúdio e Gr
 
 - A agenda tem a coluna `serie`. A trava do Growth usa uma janela de 30 dias por grupo (`growth/postagem/series.json`).
 - Não produzir mais peças das séries travadas: F-QD-2/4/5, F-RZ-1..4, D-RX4..7.
+
+## Filtro de duplo sentido (Gui, 13/12)
+
+O reel D-R21 (S05, "Meio metro pede volume") foi apagado e banido. Em SURF e RACKET, nunca usar em arte, legenda ou roteiro frases como "meio metro", "pede volume", "grossa" ou tamanho/medida/volume em tom que permita piada de duplo sentido. Falar de volume só como medida técnica da prancha ("o volume da prancha", "10 L de volume"), nunca como desejo ou pedido. Toda peça nova do SURF e do RACKET passa por esse filtro antes da Mesa.
