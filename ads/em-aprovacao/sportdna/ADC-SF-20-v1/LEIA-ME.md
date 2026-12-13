@@ -5,7 +5,7 @@ Versão: ADC-SF-20-v1 · SPORT DNA · aguardando aprovação na Mesa (lote conve
 - **Campanha sugerida:** SPORT DNA | Teste concluído | Descobrir equipamento
 - **Base:** Copy do ADC-SF-08 (aprovado) no layout do SF-13. Preço do SURF no site em 12/12: R$ 19,99.
 - **Texto principal:** Prancha nova custa R$ 1.500 a R$ 4.000. Acertar custa R$ 19,99. 🏄
-O SURF DNA calcula litros e modelo pelo seu peso, nível e mar. A prévia é grátis; o relatório completo sai por R$ 19,99, pagamento único.
+O SURF DNA calcula o volume e o modelo pelo seu peso, nível e mar. A prévia é grátis; o relatório completo sai por R$ 19,99, pagamento único.
 - **Título:** Acerte a sua prancha
 - **CTA na arte:** Acertar a minha prancha → · Botão do anúncio: Saiba mais.
 - **URL final:** https://sportdna.com.br/surf/?utm_source=meta&utm_medium=paid_social&utm_campaign=sd_conversao_1212&utm_term=conta&utm_content=ADC-SF-20-v1
