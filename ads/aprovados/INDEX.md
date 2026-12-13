@@ -36,12 +36,12 @@ Cada pasta tem os arquivos nomeados por posicionamento e um LEIA-ME.md com copy,
 | sportdna | ADC-RN-02 | v1 | atual | RUN · Black Friday: teste antes do carrinho | https://github.com/gtorniero/beyondtheworkproject/tree/social/ads/aprovados/sportdna/ADC-RN-02-v1 |
 | sportdna | ADC-RN-03 | v2 | atual | RUN DNA: seu tênis combina com você? | https://github.com/gtorniero/beyondtheworkproject/tree/social/ads/aprovados/sportdna/ADC-RN-03-v2 |
 | sportdna | ADC-SF-01 | v1 | atual | SURF DNA: a prancha certa | https://github.com/gtorniero/beyondtheworkproject/tree/social/ads/aprovados/sportdna/ADC-SF-01-v1 |
-| sportdna | ADC-SF-02 | v2 | atual | SURF: calculadora grátis de litragem | https://github.com/gtorniero/beyondtheworkproject/tree/social/ads/aprovados/sportdna/ADC-SF-02-v2 |
+| sportdna | ADC-SF-02 | v2 | NÃO USAR ("litros"; 13/12) | SURF: calculadora grátis de litragem | https://github.com/gtorniero/beyondtheworkproject/tree/social/ads/aprovados/sportdna/ADC-SF-02-v2 |
 | sportdna | ADC-SF-03 | v1 | atual | Hero SURF DNA: sua prancha é a certa? | https://github.com/gtorniero/beyondtheworkproject/tree/social/ads/aprovados/sportdna/ADC-SF-03-v1 |
 | sportdna | ADC-SF-04 | v1 | atual | SURF KV: errar a prancha custa caro | https://github.com/gtorniero/beyondtheworkproject/tree/social/ads/aprovados/sportdna/ADC-SF-04-v1 |
-| sportdna | ADC-SF-05 | v1 | atual | SURF KV: duas 6'0" com 10 litros de diferença | https://github.com/gtorniero/beyondtheworkproject/tree/social/ads/aprovados/sportdna/ADC-SF-05-v1 |
+| sportdna | ADC-SF-05 | v1 | NÃO USAR ("litros"; 13/12) | SURF KV: duas 6'0" com 10 litros de diferença | https://github.com/gtorniero/beyondtheworkproject/tree/social/ads/aprovados/sportdna/ADC-SF-05-v1 |
 | sportdna | ADC-SF-06 | v1 | atual | SURF KV: 200 trilhões de pranchas, a sua sob medida | https://github.com/gtorniero/beyondtheworkproject/tree/social/ads/aprovados/sportdna/ADC-SF-06-v1 |
-| sportdna | ADC-SF-07 | v1 | atual | SURF KV: a prancha do amigo foi feita pra outro surfista | https://github.com/gtorniero/beyondtheworkproject/tree/social/ads/aprovados/sportdna/ADC-SF-07-v1 |
+| sportdna | ADC-SF-07 | v1 | NÃO USAR ("litros"; 13/12) | SURF KV: a prancha do amigo foi feita pra outro surfista | https://github.com/gtorniero/beyondtheworkproject/tree/social/ads/aprovados/sportdna/ADC-SF-07-v1 |
 
 ## 14/11 · Lote vídeo real (aprovado na Mesa)
 - ADC-RZ-10 (ADC-RZ-10-v1) · Retrozap · Quem paga o jantar? (recibo real explicado) · `ads/aprovados/retrozap/ADC-RZ-10-v1/`
@@ -144,12 +144,12 @@ Cada pasta tem os arquivos nomeados por posicionamento e um LEIA-ME.md com copy,
 | sportdna | ADC-RK-17 | v2 | atual | RACKET Natal · Raquete de presente? Acerte · COM preço (preço depois) | https://github.com/gtorniero/beyondtheworkproject/tree/social/ads/aprovados/sportdna/ADC-RK-17-v2 |
 | sportdna | ADC-RK-18 | v1 | atual | RACKET · Raquete certa, setup errado? | https://github.com/gtorniero/beyondtheworkproject/tree/social/ads/aprovados/sportdna/ADC-RK-18-v1 |
 | sportdna | ADC-RK-19 | v1 | atual | RACKET · Seu perfil de jogo em um hexágono | https://github.com/gtorniero/beyondtheworkproject/tree/social/ads/aprovados/sportdna/ADC-RK-19-v1 |
-| sportdna | ADC-SF-11 | v1 | atual | SURF didático: qual prancha é a certa pra você? | https://github.com/gtorniero/beyondtheworkproject/tree/social/ads/aprovados/sportdna/ADC-SF-11-v1 |
-| sportdna | ADC-SF-12 | v1 | atual | SURF Black Friday: antes de comprar prancha, faça o teste | https://github.com/gtorniero/beyondtheworkproject/tree/social/ads/aprovados/sportdna/ADC-SF-12-v1 |
-| sportdna | ADC-SF-13 | v1 | atual | SURF · Sua prancha tem os litros certos? | https://github.com/gtorniero/beyondtheworkproject/tree/social/ads/aprovados/sportdna/ADC-SF-13-v1 |
+| sportdna | ADC-SF-11 | v1 | NÃO USAR ("litros"; 13/12) | SURF didático: qual prancha é a certa pra você? | https://github.com/gtorniero/beyondtheworkproject/tree/social/ads/aprovados/sportdna/ADC-SF-11-v1 |
+| sportdna | ADC-SF-12 | v1 | NÃO USAR ("litros"; 13/12) | SURF Black Friday: antes de comprar prancha, faça o teste | https://github.com/gtorniero/beyondtheworkproject/tree/social/ads/aprovados/sportdna/ADC-SF-12-v1 |
+| sportdna | ADC-SF-13 | v1 | NÃO USAR ("litros"; 13/12) | SURF · Sua prancha tem os litros certos? | https://github.com/gtorniero/beyondtheworkproject/tree/social/ads/aprovados/sportdna/ADC-SF-13-v1 |
 | sportdna | ADC-SF-14-SP | v1 | atual | SURF Natal · Prancha de presente? Acerte as medidas · SEM preço | https://github.com/gtorniero/beyondtheworkproject/tree/social/ads/aprovados/sportdna/ADC-SF-14-SP-v1 |
 | sportdna | ADC-SF-14 | v2 | atual | SURF Natal · Prancha de presente? Acerte as medidas · COM preço (preço depois) | https://github.com/gtorniero/beyondtheworkproject/tree/social/ads/aprovados/sportdna/ADC-SF-14-v2 |
-| sportdna | ADC-SF-15 | v1 | atual | SURF · Vai encomendar no shaper? Leve a ficha | https://github.com/gtorniero/beyondtheworkproject/tree/social/ads/aprovados/sportdna/ADC-SF-15-v1 |
+| sportdna | ADC-SF-15 | v1 | NÃO USAR ("litros"; 13/12) | SURF · Vai encomendar no shaper? Leve a ficha | https://github.com/gtorniero/beyondtheworkproject/tree/social/ads/aprovados/sportdna/ADC-SF-15-v1 |
 | sportdna | ADC-SF-16-SP | v1 | atual | SURF · Prancha usada? Confira antes de pagar · SEM preço | https://github.com/gtorniero/beyondtheworkproject/tree/social/ads/aprovados/sportdna/ADC-SF-16-SP-v1 |
 | sportdna | ADC-SF-16 | v2 | atual | SURF · Prancha usada? Confira antes de pagar · COM preço (preço depois) | https://github.com/gtorniero/beyondtheworkproject/tree/social/ads/aprovados/sportdna/ADC-SF-16-v2 |
 | sportdna | ADC-RN-06 | v1 | atual | TÊNIS DNA · Qual tênis de corrida é o seu? 100% grátis | https://github.com/gtorniero/beyondtheworkproject/tree/social/ads/aprovados/sportdna/ADC-RN-06-v1 |
@@ -170,3 +170,37 @@ Cada pasta tem os arquivos nomeados por posicionamento e um LEIA-ME.md com copy,
 | sportdna | ADC-RK-20-A | v1 | atual | ADC-RK-20-A-v1 · RACKET DNA · Não compre sua raquete antes de fazer este teste | https://github.com/gtorniero/beyondtheworkproject/tree/social/ads/aprovados/sportdna/ADC-RK-20-A-v1 |
 | sportdna | ADC-RK-20-B | v1 | atual | ADC-RK-20-B-v1 · RACKET DNA · Cotovelo doendo? Não compre outra raquete antes deste teste | https://github.com/gtorniero/beyondtheworkproject/tree/social/ads/aprovados/sportdna/ADC-RK-20-B-v1 |
 | sportdna | ADC-RK-20-C | v1 | atual | ADC-RK-20-C-v1 · RACKET DNA · Não compre raquete sem este teste de 3 minutos | https://github.com/gtorniero/beyondtheworkproject/tree/social/ads/aprovados/sportdna/ADC-RK-20-C-v1 |
+| sportdna | ADC-RK-09 | v6 | atual | ADC-RK-09-v6 · RACKET DNA · Raquete não é uma escolha. São seis. (fecho: prévia grátis) | https://github.com/gtorniero/beyondtheworkproject/tree/social/ads/aprovados/sportdna/ADC-RK-09-v6 |
+| sportdna | ADC-RK-09 | v7 | atual | ADC-RK-09-v7 · RACKET DNA · Raquete não é uma escolha. São seis. (fecho: relatório) | https://github.com/gtorniero/beyondtheworkproject/tree/social/ads/aprovados/sportdna/ADC-RK-09-v7 |
+| sportdna | ADC-RK-14 | v2 | atual | ADC-RK-14-v2 · RACKET DNA · Não troque de raquete antes deste teste grátis | https://github.com/gtorniero/beyondtheworkproject/tree/social/ads/aprovados/sportdna/ADC-RK-14-v2 |
+| sportdna | ADC-RK-21 | v1 | atual | ADC-RK-21-v1 · RACKET · Pare de jogar com a raquete errada | https://github.com/gtorniero/beyondtheworkproject/tree/social/ads/aprovados/sportdna/ADC-RK-21-v1 |
+| sportdna | ADC-RK-22 | v1 | atual | ADC-RK-22-v1 · RACKET · Sua raquete está te fazendo perder pontos | https://github.com/gtorniero/beyondtheworkproject/tree/social/ads/aprovados/sportdna/ADC-RK-22-v1 |
+| sportdna | ADC-RK-23 | v1 | atual | ADC-RK-23-v1 · RACKET · Cotovelo doendo? Pode ser a raquete | https://github.com/gtorniero/beyondtheworkproject/tree/social/ads/aprovados/sportdna/ADC-RK-23-v1 |
+| sportdna | ADC-RK-24 | v1 | atual | ADC-RK-24-v1 · RACKET · Não gaste mais de mil reais sem este teste | https://github.com/gtorniero/beyondtheworkproject/tree/social/ads/aprovados/sportdna/ADC-RK-24-v1 |
+| sportdna | ADC-RK-25 | v1 | atual | ADC-RK-25-v1 · RACKET · 3 minutos agora ou 1 ano com a raquete errada | https://github.com/gtorniero/beyondtheworkproject/tree/social/ads/aprovados/sportdna/ADC-RK-25-v1 |
+| sportdna | ADC-RK-26 | v1 | atual | ADC-RK-26-v1 · RACKET · A raquete certa ou dinheiro jogado fora | https://github.com/gtorniero/beyondtheworkproject/tree/social/ads/aprovados/sportdna/ADC-RK-26-v1 |
+| sportdna | ADC-RK-27 | v1 | atual | ADC-RK-27-v1 · RACKET · Você está jogando contra a sua raquete | https://github.com/gtorniero/beyondtheworkproject/tree/social/ads/aprovados/sportdna/ADC-RK-27-v1 |
+| sportdna | ADC-RK-28 | v1 | atual | ADC-RK-28-v1 · RACKET · Sua raquete: 83%. A ideal: 94%. | https://github.com/gtorniero/beyondtheworkproject/tree/social/ads/aprovados/sportdna/ADC-RK-28-v1 |
+| sportdna | ADC-RK-29 | v1 | atual | ADC-RK-29-v1 · RACKET · A loja quer vender. O teste quer acertar. | https://github.com/gtorniero/beyondtheworkproject/tree/social/ads/aprovados/sportdna/ADC-RK-29-v1 |
+| sportdna | ADC-RK-30 | v1 | atual | ADC-RK-30-v1 · RACKET · Raquete errada é o erro mais caro do seu tênis | https://github.com/gtorniero/beyondtheworkproject/tree/social/ads/aprovados/sportdna/ADC-RK-30-v1 |
+| sportdna | ADC-RK-31 | v1 | atual | ADC-RK-31-v1 · RACKET · Potência, controle, spin. Qual é o seu jogo? | https://github.com/gtorniero/beyondtheworkproject/tree/social/ads/aprovados/sportdna/ADC-RK-31-v1 |
+| sportdna | ADC-RK-32 | v1 | atual | ADC-RK-32-v1 · RACKET · R$ 24,99 ou mil reais numa raquete errada | https://github.com/gtorniero/beyondtheworkproject/tree/social/ads/aprovados/sportdna/ADC-RK-32-v1 |
+| sportdna | ADC-SF-17 | v2 | atual | ADC-SF-17-v2 · SURF · Prancha errada = menos ondas | https://github.com/gtorniero/beyondtheworkproject/tree/social/ads/aprovados/sportdna/ADC-SF-17-v2 |
+| sportdna | ADC-SF-18 | v2 | atual | ADC-SF-18-v2 · SURF · Pare de remar e perder a onda | https://github.com/gtorniero/beyondtheworkproject/tree/social/ads/aprovados/sportdna/ADC-SF-18-v2 |
+| sportdna | ADC-SF-19 | v1 | atual | ADC-SF-19-v1 · SURF · Qual é o seu DNA de surf? | https://github.com/gtorniero/beyondtheworkproject/tree/social/ads/aprovados/sportdna/ADC-SF-19-v1 |
+| sportdna | ADC-SF-20 | v1 | atual | ADC-SF-20-v1 · SURF · Prancha nova: R$ 1.500 a R$ 4.000. Acertar: R$ 19,99. | https://github.com/gtorniero/beyondtheworkproject/tree/social/ads/aprovados/sportdna/ADC-SF-20-v1 |
+| sportdna | ADC-SF-02 | v3 | atual | ADC-SF-02-v3 · SURF · Calculadora grátis de volume | https://github.com/gtorniero/beyondtheworkproject/tree/social/ads/aprovados/sportdna/ADC-SF-02-v3 |
+| sportdna | ADC-SF-05 | v2 | atual | ADC-SF-05-v2 · SURF · Duas 6'0" com 10 L de volume de diferença | https://github.com/gtorniero/beyondtheworkproject/tree/social/ads/aprovados/sportdna/ADC-SF-05-v2 |
+| sportdna | ADC-SF-07 | v2 | atual | ADC-SF-07-v2 · SURF · A prancha do amigo foi feita pra outro surfista | https://github.com/gtorniero/beyondtheworkproject/tree/social/ads/aprovados/sportdna/ADC-SF-07-v2 |
+| sportdna | ADC-SF-11 | v2 | atual | ADC-SF-11-v2 · SURF · Qual prancha é a certa pra você? | https://github.com/gtorniero/beyondtheworkproject/tree/social/ads/aprovados/sportdna/ADC-SF-11-v2 |
+| sportdna | ADC-SF-12 | v2 | atual | ADC-SF-12-v2 · SURF · Antes de comprar prancha, faça o teste | https://github.com/gtorniero/beyondtheworkproject/tree/social/ads/aprovados/sportdna/ADC-SF-12-v2 |
+| sportdna | ADC-SF-13 | v2 | atual | ADC-SF-13-v2 · SURF · Sua prancha tem o volume certo? | https://github.com/gtorniero/beyondtheworkproject/tree/social/ads/aprovados/sportdna/ADC-SF-13-v2 |
+| sportdna | ADC-SF-15 | v2 | atual | ADC-SF-15-v2 · SURF · Vai encomendar no shaper? Leve a ficha | https://github.com/gtorniero/beyondtheworkproject/tree/social/ads/aprovados/sportdna/ADC-SF-15-v2 |
+| retrozap | ADC-RZ-49 | v1 | atual | ADC-RZ-49-v1 · Grupo · Todo grupo tem um fantasma | https://github.com/gtorniero/beyondtheworkproject/tree/social/ads/aprovados/retrozap/ADC-RZ-49-v1 |
+| retrozap | ADC-RZ-50 | v1 | atual | ADC-RZ-50-v1 · Grupo · Quantas mensagens em 2026? | https://github.com/gtorniero/beyondtheworkproject/tree/social/ads/aprovados/retrozap/ADC-RZ-50-v1 |
+| retrozap | ADC-RZ-51 | v1 | atual | ADC-RZ-51-v1 · Grupo · Quem é o Tagarela? | https://github.com/gtorniero/beyondtheworkproject/tree/social/ads/aprovados/retrozap/ADC-RZ-51-v1 |
+| retrozap | ADC-RZ-52 | v1 | atual | ADC-RZ-52-v1 · Grupo · A retrospectiva que o seu grupo precisa ver | https://github.com/gtorniero/beyondtheworkproject/tree/social/ads/aprovados/retrozap/ADC-RZ-52-v1 |
+| retrozap | ADC-RZ-53 | v1 | atual | ADC-RZ-53-v1 · Grupo · Top 2% do Brasil? | https://github.com/gtorniero/beyondtheworkproject/tree/social/ads/aprovados/retrozap/ADC-RZ-53-v1 |
+| retrozap | ADC-RZ-54 | v1 | atual | ADC-RZ-54-v1 · Grupo · Antes do Natal, manda isso no grupo | https://github.com/gtorniero/beyondtheworkproject/tree/social/ads/aprovados/retrozap/ADC-RZ-54-v1 |
+| retrozap | ADC-RZ-55 | v1 | atual | ADC-RZ-55-v1 · Casal · Quem manda mais áudio? Agora tem prova. | https://github.com/gtorniero/beyondtheworkproject/tree/social/ads/aprovados/retrozap/ADC-RZ-55-v1 |
+| retrozap | ADC-RZ-56 | v1 | atual | ADC-RZ-56-v1 · Casal · Fim da discussão: o WhatsApp responde | https://github.com/gtorniero/beyondtheworkproject/tree/social/ads/aprovados/retrozap/ADC-RZ-56-v1 |
