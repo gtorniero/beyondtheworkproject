@@ -5804,6 +5804,40 @@
    "permalink": "https://www.instagram.com/stories/retrozap.app/4051495258364590034",
    "container_id": "17912269695396278",
    "publicado_em": "2026-12-13T18:04:59-03:00"
+  },
+  {
+   "marca": "retrozap",
+   "peca": "R-L6",
+   "versao": "LZ-R-L6-v1",
+   "pack": "RZ-LANCAMENTO",
+   "formato": "reel",
+   "plataforma": "instagram",
+   "agendado": "2026-12-13T19:45:00-03:00",
+   "blobs": [
+    "4cfecb04ed03c62b3ba158b569e4e24051898708"
+   ],
+   "status": "publicado",
+   "media_id": "18031995830923923",
+   "permalink": "https://www.instagram.com/reel/Dg5_YvNidXs/",
+   "container_id": "17912286168396278",
+   "publicado_em": "2026-12-13T19:50:32-03:00"
+  },
+  {
+   "marca": "sportdna",
+   "peca": "D-R21",
+   "versao": "S05-D-R21-v2",
+   "pack": "S05",
+   "formato": "reel",
+   "plataforma": "instagram",
+   "agendado": "2026-12-13T19:45:00-03:00",
+   "blobs": [
+    "b95fb828826935f4897cc254200cc9229a555618"
+   ],
+   "status": "publicado",
+   "media_id": "18205787263391047",
+   "permalink": "https://www.instagram.com/reel/Dg5_i-ThrHh/",
+   "container_id": "17932644576281754",
+   "publicado_em": "2026-12-13T19:51:56-03:00"
   }
  ]
 }
