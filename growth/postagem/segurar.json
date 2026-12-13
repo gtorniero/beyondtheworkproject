@@ -19,6 +19,123 @@
    "liberar_a_partir_de_v": 999,
    "motivo": "mesmo fundo e mesmo esqueleto do Tagarela (16/11); o Gui proibiu série/fundo repetido (22/11)",
    "desde": "2026-11-22"
+  },
+  {
+   "peca": "D-S39.1",
+   "versoes": [
+    "S06-D-S39.1-v1"
+   ],
+   "liberar_a_partir_de_v": 2,
+   "motivo": "o Gui (13/12): trocar 'litros/litragem' por 'volume' em tudo; refazer a peça antes de publicar",
+   "desde": "2026-12-13"
+  },
+  {
+   "peca": "D-S39.2",
+   "versoes": [
+    "S06-D-S39.2-v1"
+   ],
+   "liberar_a_partir_de_v": 2,
+   "motivo": "o Gui (13/12): trocar 'litros/litragem' por 'volume' em tudo; refazer a peça antes de publicar",
+   "desde": "2026-12-13"
+  },
+  {
+   "peca": "D-S39.3",
+   "versoes": [
+    "S06-D-S39.3-v1"
+   ],
+   "liberar_a_partir_de_v": 2,
+   "motivo": "o Gui (13/12): trocar 'litros/litragem' por 'volume' em tudo; refazer a peça antes de publicar",
+   "desde": "2026-12-13"
+  },
+  {
+   "peca": "D-S42.1",
+   "versoes": [
+    "S06-D-S42.1-v1"
+   ],
+   "liberar_a_partir_de_v": 2,
+   "motivo": "o Gui (13/12): trocar 'litros/litragem' por 'volume' em tudo; refazer a peça antes de publicar",
+   "desde": "2026-12-13"
+  },
+  {
+   "peca": "D-S42.2",
+   "versoes": [
+    "S06-D-S42.2-v1"
+   ],
+   "liberar_a_partir_de_v": 2,
+   "motivo": "o Gui (13/12): trocar 'litros/litragem' por 'volume' em tudo; refazer a peça antes de publicar",
+   "desde": "2026-12-13"
+  },
+  {
+   "peca": "D-S42.3",
+   "versoes": [
+    "S06-D-S42.3-v1"
+   ],
+   "liberar_a_partir_de_v": 2,
+   "motivo": "o Gui (13/12): trocar 'litros/litragem' por 'volume' em tudo; refazer a peça antes de publicar",
+   "desde": "2026-12-13"
+  },
+  {
+   "peca": "D-S46.1",
+   "versoes": [
+    "S07-D-S46.1-v1"
+   ],
+   "liberar_a_partir_de_v": 2,
+   "motivo": "o Gui (13/12): trocar 'litros/litragem' por 'volume' em tudo; refazer a peça antes de publicar",
+   "desde": "2026-12-13"
+  },
+  {
+   "peca": "D-S46.2",
+   "versoes": [
+    "S07-D-S46.2-v1"
+   ],
+   "liberar_a_partir_de_v": 2,
+   "motivo": "o Gui (13/12): trocar 'litros/litragem' por 'volume' em tudo; refazer a peça antes de publicar",
+   "desde": "2026-12-13"
+  },
+  {
+   "peca": "D-S46.3",
+   "versoes": [
+    "S07-D-S46.3-v1"
+   ],
+   "liberar_a_partir_de_v": 2,
+   "motivo": "o Gui (13/12): trocar 'litros/litragem' por 'volume' em tudo; refazer a peça antes de publicar",
+   "desde": "2026-12-13"
+  },
+  {
+   "peca": "D-S49.1",
+   "versoes": [
+    "S07-D-S49.1-v1"
+   ],
+   "liberar_a_partir_de_v": 2,
+   "motivo": "o Gui (13/12): trocar 'litros/litragem' por 'volume' em tudo; refazer a peça antes de publicar",
+   "desde": "2026-12-13"
+  },
+  {
+   "peca": "D-S49.2",
+   "versoes": [
+    "S07-D-S49.2-v1"
+   ],
+   "liberar_a_partir_de_v": 2,
+   "motivo": "o Gui (13/12): trocar 'litros/litragem' por 'volume' em tudo; refazer a peça antes de publicar",
+   "desde": "2026-12-13"
+  },
+  {
+   "peca": "D-S49.3",
+   "versoes": [
+    "S07-D-S49.3-v1"
+   ],
+   "liberar_a_partir_de_v": 2,
+   "motivo": "o Gui (13/12): trocar 'litros/litragem' por 'volume' em tudo; refazer a peça antes de publicar",
+   "desde": "2026-12-13"
+  },
+  {
+   "peca": "D-R23",
+   "versoes": [
+    "S06-D-R23-v1"
+   ],
+   "liberar_a_partir_de_v": 2,
+   "motivo": "o Gui (13/12): trocar 'litros/litragem' por 'volume' em tudo; refazer a peça antes de publicar",
+   "desde": "2026-12-13"
   }
  ]
 }
