@@ -5787,6 +5787,23 @@
    "permalink": "https://www.instagram.com/stories/sportdna.app/4051311021741869624",
    "container_id": "17932584153281754",
    "publicado_em": "2026-12-13T11:58:57-03:00"
+  },
+  {
+   "marca": "retrozap",
+   "peca": "R-LS8",
+   "versao": "LZ-R-LS8-v1",
+   "pack": "RZ-LANCAMENTO",
+   "formato": "story",
+   "plataforma": "instagram",
+   "agendado": "2026-12-13T18:00:00-03:00",
+   "blobs": [
+    "ae728b4fcd95ac6f23126af3e3a1f3b2d163b8bd"
+   ],
+   "status": "publicado",
+   "media_id": "17982486519170815",
+   "permalink": "https://www.instagram.com/stories/retrozap.app/4051495258364590034",
+   "container_id": "17912269695396278",
+   "publicado_em": "2026-12-13T18:04:59-03:00"
   }
  ]
 }
