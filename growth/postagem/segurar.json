@@ -136,6 +136,16 @@
    "liberar_a_partir_de_v": 2,
    "motivo": "o Gui (13/12): trocar 'litros/litragem' por 'volume' em tudo; refazer a peça antes de publicar",
    "desde": "2026-12-13"
+  },
+  {
+   "peca": "D-R21",
+   "versoes": [
+    "S05-D-R21-v1",
+    "S05-D-R21-v2"
+   ],
+   "liberar_a_partir_de_v": 999,
+   "motivo": "o Gui (13/12): apagado do Instagram; 'meio metro pede volume' dá margem a piada de duplo sentido. Nunca republicar",
+   "desde": "2026-12-13"
   }
  ]
 }
