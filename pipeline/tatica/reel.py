@@ -86,7 +86,7 @@ def layer():
         + C.player(0, 0, 'VOCÊ', LIME, moves=[(S3, -1.1, 2.6), (S3 + .4, -1.1, 2.6), (S3 + 1.4, 9.8, 4.4)])
         + f'<circle cx="9.8" cy="4.4" r="1.6" fill="none" stroke="{GREEN}" stroke-width=".12" style="transform-box:fill-box;transform-origin:center;animation:fade .3s {S3 + 1.6:.2f}s both,pulse .8s ease-in-out {S3 + 1.9:.2f}s 2"/>', True)
     crt = f'<div class="a" style="left:40px;top:{CT}px;width:1000px;border-radius:24px;overflow:hidden;box-shadow:0 30px 70px rgba(0,0,0,.5);animation:zin .5s .15s both">{C.svg(c0 + c1 + c2 + c3, width=1000)}</div>'
-    hook = scene(S0, S1, f'''<div class="a m" style="left:60px;top:262px;font-size:32px;color:{LIME};animation:fade .3s 0s both">TÁTICA EM 30 SEGUNDOS · #1</div>
+    hook = scene(S0, S1, f'''<div class="a m" style="left:60px;top:262px;font-size:32px;color:{LIME};animation:fade .3s 0s both">TÁTICA EM 30 SEGUNDOS</div>
         <div class="a t" style="left:60px;right:40px;top:330px;font-size:150px;line-height:.98">{words(['Subo na', '*rede agora?*'], .1, .1)}</div>''')
     t1 = scene(S1, S2, txt(S1, 'QUANDO SUBIR', GREEN, ['Bola funda e forte', 'sua? *Sobe.*'], 'Se a resposta dele vier <b>curta e fraca</b>, é a hora de ir pra rede.', S1 + 1.9))
     t2 = scene(S2, S3, txt(S2, 'ERRO COMUM', RED, ['Bola curta sua', 'e subiu? *Perigo.*'], 'Ele chega perto, com <b>tempo e ângulo</b> pra passar ou encobrir você.', S2 + 2.2))

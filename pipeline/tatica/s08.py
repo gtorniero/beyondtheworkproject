@@ -1,0 +1,177 @@
+"""S08 · SPORT DNA (qua 30/12 a ter 05/01): semana-modelo do briefing do Growth (16/12), estilo aprovado pelo Gui na prova de conceito.
+Uso: python3 s08.py stories|carrosseis|reels [IDs]"""
+import sys
+import court as C
+from court import player as P, arrow as AR, ball as BL, zone as Z, xmark as X, label as LB
+from kit import story, carousel, reel, scale, week, sea, PEAK, GREEN, RED, LIME, INK
+SURF, RUN = '#6CCFF6', '#FF8A3D'
+W_ = '#FFFFFF'
+you = lambda x=-1.1, y=2.4, **k: P(x, y, 'VOCÊ', LIME, **k)
+adv = lambda x=25.0, y=5.5, **k: P(x, y, 'ADV.', W_, **k)
+SRV = (-.3, 6.2); T_ = (17.9, 5.2); CORPO = (17.8, 3.0); ABERTO = (17.6, 1.6)
+def saques(sel=('T', 'CORPO', 'ABERTO'), cor=LIME):
+    s = ''
+    if 'ABERTO' in sel: s += AR([SRV, ABERTO], cor) + LB(18.7, 1.95, 'ABERTO', cor, .65, anchor='start')
+    if 'CORPO' in sel: s += AR([SRV, CORPO], cor) + LB(18.7, 3.85, 'CORPO', cor, .65, anchor='start')
+    if 'T' in sel: s += AR([SRV, T_], cor) + LB(18.7, 5.95, 'NO T', cor, .65, anchor='start')
+    return s
+srv_players = lambda: P(-1.0, 6.2, 'VOCÊ', LIME) + P(23.6, 3.4, 'ADV.', W_, below=True)
+
+def surfer(x, y, lab, cor=SURF, below=False): return P(x, y, lab, cor, below=below)
+
+# ======================= STORIES =======================
+ST = {
+ 'D-S53': lambda: story('D-S53', 'racket', 'ENQUETE · TÁTICA EM 30 SEGUNDOS',
+    'Ele devolveu bem os seus 3 últimos saques abertos. *O próximo vai:*',
+    srv_players() + AR([SRV, ABERTO], LIME) + AR([SRV, (17.5, 1.9)], LIME) + AR([SRV, (17.7, 1.75)], LIME) + LB(18.7, 1.95, '3× ABERTO', LIME, .65, anchor='start')
+      + AR([(23.0, 3.6), (2.0, 8.4)], W_, dashed=True) + LB(8.0, 8.7, 'DEVOLVEU BEM', W_, .65),
+    ['Aberto de novo', 'No T ou no corpo'], 1, 'B: *troque o lugar.*',
+    srv_players() + saques(),
+    'Quem repete o saque fica previsível. <b>Alterne aberto, T e corpo</b>, e guarde o que mais funciona pro ponto importante.',
+    'No feed, 12h30: *os 3 saques* e quando usar cada um.'),
+ 'D-S54': lambda: story('D-S54', 'racket', 'ENQUETE · TÁTICA EM 30 SEGUNDOS',
+    'Contra alguém que joga melhor, *você tenta:*',
+    you(-1.1, 4.4) + adv(25.0, 7.6) + AR([(-.4, 4.4), (21.5, 7.6)], W_) + AR([(24.4, 7.2), (.8, 3.4)], W_, dashed=True) + LB(11.9, 3.3, 'BOLA RÁPIDA E RETA = RITMO DELE', W_, .65),
+    ['Ganhar o ponto rápido', 'Fazer ele jogar mais uma bola'], 1, 'B: *mais uma bola.*',
+    you(-1.1, 5.0) + adv(25.0, 5.5) + Z(18.3, 3.4, 5.4, 4.2, GREEN, 'FUNDO E NO MEIO', lsize=.62) + AR([(-.4, 5.0), (21.0, 5.4)], LIME) + LB(9.0, 4.3, 'ALTA E FUNDA', LIME, .65),
+    'Ele gosta de ritmo. <b>Varie altura e velocidade, jogue fundo e no meio</b>, e deixe o erro vir dele.',
+    'Hoje, 19h45: *o reel completo* de como jogar contra quem joga melhor.'),
+ 'D-S56': lambda: story('D-S56', 'racket', 'ENQUETE · TÁTICA EM 30 SEGUNDOS',
+    'Veio uma cruzada rápida e funda. *Você devolve:*',
+    you(-1.1, 2.4) + adv(25.0, 8.6) + AR([(24.2, 8.6), (.2, 2.6)], W_, dashed=True) + LB(16.5, 8.9, 'RÁPIDA E FUNDA', W_, .7),
+    ['Cruzada', 'Paralela'], 0, 'A: *cruzada.*',
+    you(-1.1, 2.4) + adv(25.0, 8.6) + AR([(-.4, 2.4), (21.8, 8.6)], LIME) + LB(8, 6.6, 'CRUZADA', LIME, .8)
+      + AR([(-.4, 2.4), (11.5, 2.4)], RED, head=False) + X(11.5, 2.4) + LB(5.2, 1.05, 'PARALELA', RED, .7),
+    'Mudar a direção de uma bola rápida é onde mais se erra. <b>Devolva cruzada</b> e espere a bola boa pra ir na paralela.',
+    'No feed, 12h30: *o guia cruzada x paralela.* Salve.'),
+ 'D-S57': lambda: story('D-S57', 'racket', 'ENQUETE · O SEU JOGO',
+    'Você joga mais *no fundo ou na rede?*',
+    Z(-1.6, C.SGL, 6.9, C.W - 2 * C.SGL, GREEN, 'FUNDO', lsize=.9) + Z(7.9, C.SGL, C.NET - 7.9, C.W - 2 * C.SGL, LIME, 'REDE', lsize=.9) + adv(25.0, 5.5),
+    ['No fundo de quadra', 'Perto da rede'], None, 'Cada estilo *pede uma raquete.*',
+    Z(-1.6, C.SGL, 6.9, C.W - 2 * C.SGL, GREEN, 'ESTABILIDADE', lsize=.72) + Z(7.9, C.SGL, C.NET - 7.9, C.W - 2 * C.SGL, LIME, 'MANEJO', lsize=.72) + adv(25.0, 5.5),
+    '<b>No fundo</b>, com golpe longo, costuma pesar a estabilidade e o controle. <b>Na rede</b>, costuma ajudar o equilíbrio mais perto do cabo: a raquete vira mais rápido no voleio.',
+    'O RACKET DNA cruza *o seu jeito de jogar* com 183 raquetes medidas.'),
+ 'D-S58': lambda: story('D-S58', 'racket', 'ENQUETE · TÁTICA EM 30 SEGUNDOS',
+    'Sua bola saiu curta, no meio da quadra. *E agora?*',
+    you(-1.1, 4.0) + adv(25.0, 5.5) + AR([(-.4, 4.0), (14.6, 4.5)], LIME) + LB(7.6, 3.3, 'SUA BOLA: CURTA', LIME, .7),
+    ['Subo na rede', 'Fico no fundo'], 1, 'B: *fica no fundo.*',
+    P(9.6, 4.6, 'VOCÊ', LIME, below=True) + adv(16.6, 4.4) + AR([(16.2, 4.8), (1.0, 9.2)], RED, dashed=True) + LB(6.0, 10.5, 'PASSADA', RED, .7)
+      + AR([(16.2, 4.0), (1.4, 3.4)], RED, dashed=True) + LB(4.5, 2.8, 'LOB', RED, .7),
+    'Subir depois de uma bola curta sua dá <b>tempo e ângulo</b> pra ele. Suba depois de uma bola <b>funda e forte</b>.',
+    'Hoje, 19h45: *quando subir na rede*, no reel.'),
+ 'D-S55': lambda: story('D-S55', 'run', 'ENQUETE · DICA DE CORRIDA',
+    'Primeira corrida do ano. *Qual ritmo?*',
+    scale(None, acc=RUN),
+    ['Forte, pra começar bem', 'Leve, dá pra conversar'], 1, 'B: *leve.*',
+    scale(3, acc=RUN) + f'<text x="9.6" y="3.6" text-anchor="middle" font-family="JB" font-weight="700" font-size=".8" fill="#3DDC84">DÁ PRA CONVERSAR</text>',
+    '<b>Teste da conversa:</b> se dá pra falar frases inteiras correndo, o ritmo é leve. A maior parte dos treinos da semana costuma ser assim.',
+    'Hoje, 19h45: *como dividir* a semana de treino.'),
+ 'D-S59': lambda: story('D-S59', 'surf', 'ENQUETE · DICA DE SURF',
+    'Chegou na praia. *Você:*',
+    sea() + surfer(6.0, 13.2, 'VOCÊ', SURF, below=False),
+    ['Entra direto', 'Olha o mar uns minutos'], 1, 'B: *olha o mar antes.*',
+    sea() + AR([(26.3, 11.8), (26.3, 3.2)], SURF) + LB(26.3, 2.6, 'VOLTA', SURF, .6) + surfer(11.4, 4.4, '', W_) + surfer(14.6, 4.6, '', W_)
+      + LB(PEAK[0], 3.4, 'ONDE QUEBRA', SURF, .62) + LB(6.0, 11.7, 'A SÉRIE', W_, .62),
+    'Veja <b>onde a onda quebra</b>, de quanto em quanto tempo vem a série e <b>por onde o pessoal volta</b> pro outside.',
+    'No feed, 12h30: *quem tem a vez* na onda.'),
+}
+
+# ======================= CARROSSÉIS =======================
+CA = {
+ 'D-C25': lambda: carousel('D-C25', 'racket', [
+   dict(kind='capa', title='Os 3 saques e quando usar cada um.', fs=100, subtop=480, sub='Um diagrama por saque. Salve pro próximo jogo.', d=srv_players() + saques()),
+   dict(kind='diag', tag='NO T', title='Pelo meio, onde a *rede é mais baixa.*', d=srv_players() + saques(('T',)),
+        body='Passa pela parte mais baixa da rede e <b>tira o ângulo da devolução</b>. Bom pra começar o ponto na frente.'),
+   dict(kind='diag', tag='NO CORPO', title='Na direção *de quem devolve.*', d=srv_players() + saques(('CORPO',)),
+        body='A bola vem em cima dele e <b>tira o espaço pra armar o golpe</b>. Bom contra quem devolve forte quando tem espaço.'),
+   dict(kind='diag', tag='ABERTO', title='Puxa ele *pra fora da quadra.*', d=srv_players() + saques(('ABERTO',)) + Z(18.3, 5.6, 5.4, 4.0, GREEN, 'QUADRA ABERTA', lsize=.62),
+        body='Ele sai pela lateral e <b>abre espaço pra sua próxima bola</b>, no lado oposto.'),
+   dict(kind='texto', tag='QUANDO VARIAR', big='1·2·3', title='Repetiu e ele acertou? *Troque.*',
+        body='Quem repete o saque fica previsível. <b>Variar o lugar costuma render mais do que só bater mais forte.</b>'),
+   dict(kind='texto', tag='2º SAQUE', big='2º', title='Segurança *antes de velocidade.*',
+        body='Com efeito, a bola passa alta sobre a rede e desce dentro. <b>Escolha o lugar, não a força.</b>'),
+   dict(kind='fecho', title='Mire em 3 lugares, não em 1.', fs=104, qtop=600, q='E você: qual é o seu saque de confiança? Conta nos comentários.'),
+ ]),
+ 'D-C26': lambda: carousel('D-C26', 'surf', [
+   dict(kind='capa', title='Quem tem a vez na onda?', fs=140, subtop=470, sub='5 regras do pico. Salve e mande pro seu grupo do surf.', d=sea() + surfer(12.3, 5.0, 'A', SURF) + surfer(18.6, 6.4, 'B', W_)),
+   dict(kind='diag', tag='1 · PREFERÊNCIA', title='Quem está *mais perto do pico.*', d=sea() + surfer(12.3, 5.0, 'A', SURF) + surfer(18.6, 6.4, 'B', W_) + AR([(13.4, 6.9), (21.0, 8.9)], W_, dashed=True) + LB(17.5, 10.9, 'A ONDA QUEBRA PRA CÁ', W_, .6) + LB(12.3, 2.6, 'A VEZ É DO A', SURF, .7),
+        body='A vez é de quem está <b>mais perto de onde a onda começa a quebrar</b>. O resto espera a próxima.'),
+   dict(kind='diag', tag='2 · NÃO RABEIE', title='Tem alguém na onda? *Ela é dele.*', tagc=RED, d=sea() + AR([(13.0, 7.1), (20.6, 9.2)], SURF) + surfer(13.0, 7.1, 'A', SURF) + surfer(18.4, 7.2, 'B', W_) + X(18.4, 8.6),
+        body='Entrar na frente de quem já está surfando, mais perto do pico, é a <b>rabeada</b>. Atrapalha os dois e pode machucar.'),
+   dict(kind='diag', tag='3 · NÃO FURE A FILA', title='Furar a fila *pra ganhar a vez.*', tagc=RED, d=sea() + surfer(11.0, 4.6, '', W_) + surfer(13.0, 4.3, '', W_) + surfer(15.0, 4.7, '', W_) + AR([(19.5, 6.0), (13.2, 5.6)], RED, dashed=True, curve=(16.5, 7.4)) + X(14.0, 6.4) + LB(19.5, 5.2, 'FURANDO A FILA', RED, .6),
+        body='Quem chegou depois espera a vez. <b>Remar em volta de quem está esperando</b> pra pegar a próxima não vale.'),
+   dict(kind='diag', tag='4 · VOLTE PELO CANAL', title='Pra voltar, *onde não quebra.*', d=sea() + AR([(26.2, 11.8), (26.2, 3.0)], SURF) + LB(26.2, 2.4, 'VOLTA', SURF, .6) + AR([(14.0, 11.8), (14.0, 7.4)], RED, dashed=True, head=False) + X(14.0, 7.4) + LB(16.4, 11.6, 'PELO MEIO', RED, .6),
+        body='Use o <b>canal</b>, onde a onda não quebra. Remar pelo meio da onda atrapalha quem está surfando e cansa mais.'),
+   dict(kind='diag', tag='5 · SEGURE A PRANCHA', title='Veio a série? *Não solte.*', d=sea() + surfer(13.0, 8.6, 'VOCÊ', SURF) + surfer(13.0, 11.4, 'OUTRO', W_, below=True) + Z(11.6, 9.4, 2.8, 1.2, RED, '', lsize=.5),
+        body='Passe por baixo da onda <b>segurando a prancha</b>. Solta, ela pode machucar outro surfista.'),
+   dict(kind='fecho', title='Menos ondas, mas as suas.', fs=124, qtop=520, prox='surf', q='Qual dessas regras mais falta no seu pico? Conta nos comentários.'),
+ ]),
+}
+
+# ======================= REELS =======================
+def r31(only=None):  # T3 · contra quem joga melhor
+    S1, S2, S3, S4, T = 2.8, 7.4, 11.8, 15.2, 18.3
+    base0 = you(-1.1, 5.0, t0=.5) + adv(25.0, 5.5, t0=.65)
+    sc = [
+     (S1, S2, 'O QUE ELE QUER', W_, ['Ele gosta', 'de *ritmo.*'], 'Bola <b>rápida e reta</b>, na altura certa, é a que ele mais gosta de bater.', S1 + 1.6,
+      you(-1.1, 5.0) + adv(25.0, 5.5)
+      + AR([(-.4, 4.8), (21.5, 6.4)], W_, t0=S1 + .2, dur=.45) + BL([(-.4, 4.8), (21.5, 6.4)], S1 + .2, .45)
+      + AR([(24.4, 6.0), (.6, 4.0)], W_, t0=S1 + .8, dur=.45) + BL([(24.4, 6.0), (.6, 4.0)], S1 + .8, .45)
+      + AR([(-.4, 4.2), (21.8, 3.6)], W_, t0=S1 + 1.4, dur=.45) + BL([(-.4, 4.2), (21.8, 3.6)], S1 + 1.4, .45)
+      + LB(11.9, 10.4, 'BOLA RÁPIDA E RETA = RITMO DELE', W_, .7, t0=S1 + 1.9)),
+     (S2, S3, 'O QUE FAZER', GREEN, ['Tire o *ritmo*', '*dele.*'], 'Varie <b>altura e velocidade</b> e jogue <b>fundo, no meio</b>. Ele vai ter que criar o ponto.', S2 + 1.8,
+      you(-1.1, 5.0) + adv(25.0, 5.5) + Z(18.3, 3.4, 5.4, 4.2, GREEN, 'FUNDO E NO MEIO', t0=S2 + .3, lsize=.66)
+      + AR([(-.4, 5.0), (21.0, 5.4)], LIME, t0=S2 + .7, dur=.9) + BL([(-.4, 5.0), (21.0, 5.4)], S2 + .7, .9, r=.38) + LB(9.0, 4.3, 'ALTA E FUNDA', LIME, .7, t0=S2 + 1.2)
+      + AR([(-.4, 5.4), (20.6, 6.3)], LIME, dashed=True, t0=S2 + 2.2, dur=.6) + LB(9.0, 7.4, 'MAIS LENTA', LIME, .7, t0=S2 + 2.6)),
+     (S3, S4, 'ERRO COMUM', RED, ['Arriscar a linha', '*cedo demais.*'], 'Faça ele <b>jogar mais uma bola</b>. Contra quem joga melhor, o erro costuma vir de quem força.', S3 + 1.4,
+      you(-1.1, 5.0) + adv(25.0, 5.5)
+      + AR([(-.4, 5.0), (22.5, 0.5)], RED, t0=S3 + .3, dur=.5) + BL([(-.4, 5.0), (22.5, 0.5)], S3 + .3, .5) + X(22.5, 0.5, t0=S3 + .8) + LB(18.0, 2.9, 'FORA', RED, .75, t0=S3 + .9)),
+    ]
+    return reel('D-R31', 'racket', (['Ele joga', '*melhor que você?*'], 112), base0, sc, ['Arrisca ou', '*espera a bola?*'], T, '830', 30, only)
+
+def r33(only=None):  # T4 · contra quem joga menos
+    S1, S2, S3, S4, T = 2.8, 7.2, 12.0, 15.4, 18.5
+    base0 = you(-1.1, 5.0, t0=.5) + adv(25.0, 5.5, t0=.65)
+    sc = [
+     (S1, S2, 'ERRO COMUM', RED, ['Querer ganhar', '*com uma bola só.*'], 'É assim que muito jogo ganho vira perdido: <b>erro seu, ponto dele.</b>', S1 + 1.8,
+      you(-1.1, 5.0) + adv(25.0, 5.5)
+      + AR([(-.4, 5.0), (23.6, 10.0)], RED, t0=S1 + .2, dur=.45) + X(23.6, 10.0, t0=S1 + .65) + LB(20.0, 10.6, 'FORA', RED, .7, t0=S1 + .7)
+      + AR([(-.4, 5.6), (11.6, 1.8)], RED, t0=S1 + 1.0, dur=.4, head=False) + X(11.6, 1.8, t0=S1 + 1.4) + LB(7.0, 1.05, 'NA REDE', RED, .7, t0=S1 + 1.5)
+      + AR([(-.4, 5.2), (24.2, 1.0)], RED, t0=S1 + 1.8, dur=.45) + X(24.2, 1.0, t0=S1 + 2.25)),
+     (S2, S3, 'O QUE FAZER', GREEN, ['Jogue os', '*seus padrões.*'], '<b>Pressione cedo</b>, mova ele de um lado pro outro e termine quando a quadra abrir.', S2 + 2.4,
+      you(-1.1, 5.0)
+      + AR([(-.4, 5.0), (21.6, 8.6)], LIME, t0=S2 + .2, dur=.55) + LB(15.0, 9.0, '1', LIME, .9, t0=S2 + .7)
+      + P(0, 0, 'ADV.', W_, moves=[(S2, 25.0, 5.5), (S2 + .8, 24.6, 9.0), (S2 + 1.6, 24.6, 9.0), (S2 + 2.4, 24.2, 2.4)])
+      + AR([(-.4, 5.0), (21.4, 2.2)], LIME, t0=S2 + 1.3, dur=.55) + LB(15.0, 1.05, '2', LIME, .9, t0=S2 + 1.8)
+      + Z(18.3, 5.6, 5.4, 4.0, GREEN, 'ABRIU', t0=S2 + 2.6, lsize=.7)
+      + AR([(-.4, 5.0), (20.8, 7.8)], LIME, t0=S2 + 3.0, dur=.5) + BL([(-.4, 5.0), (20.8, 7.8)], S2 + 3.0, .5) + LB(10.0, 8.0, '3 · TERMINA', LIME, .75, t0=S2 + 3.5)),
+     (S3, S4, 'DICA', LIME, ['Mire', '*dentro da quadra.*'], 'Deixe <b>um metro de margem</b> das linhas. Ele é quem vai ter que acertar várias seguidas.', S3 + 1.2,
+      you(-1.1, 5.0) + adv(25.0, 5.5)
+      + f'<rect x="{C.NET + 1}" y="{C.SGL + 1}" width="{C.L - C.NET - 2}" height="{C.W - 2 * C.SGL - 2}" rx=".3" fill="{GREEN}" fill-opacity=".2" stroke="{GREEN}" stroke-width=".1" stroke-dasharray=".3 .2" style="animation:fade .4s {S3 + .3:.2f}s both"/>'
+      + LB(17.8, 5.75, 'ALVO: 1 M PRA DENTRO', GREEN, .7, t0=S3 + .6)),
+    ]
+    return reel('D-R33', 'racket', (['Ele joga', '*menos que você?*'], 112), base0, sc, ['Já perdeu', '*jogo ganho?*'], T, '859', 40, only)
+
+def r32(only=None):  # RUN · primeira corrida do ano: como dividir a semana
+    S1, S2, S3, S4, T = 2.8, 7.2, 11.6, 15.0, 18.2
+    leve = [(0, 'off', 'DESCANSO'), (4.2, 'leve', 'LEVE'), (0, 'off', ''), (5.4, 'forte', 'FORTE'), (0, 'off', ''), (4.2, 'leve', 'LEVE'), (7.2, 'leve', 'LONGO LEVE')]
+    erro = [(0, 'off', ''), (6.4, 'erro', 'FORTE'), (0, 'off', ''), (6.8, 'erro', 'FORTE'), (0, 'off', ''), (6.4, 'erro', 'FORTE'), (7.6, 'erro', 'FORTE')]
+    sc = [
+     (S1, S2, 'COMECE LEVE', GREEN, ['Ritmo de', '*conversa.*'], 'Se dá pra <b>falar frases inteiras</b> correndo, o ritmo é leve. É esse.', S1 + 1.6,
+      scale(3, S1 + .3, S1 + 1.3, frm=8, acc=RUN) + f'<text x="9.6" y="3.6" text-anchor="middle" font-family="JB" font-weight="700" font-size=".8" fill="#3DDC84" style="animation:fade .3s {S1 + 1.4:.2f}s both">DÁ PRA CONVERSAR</text>'),
+     (S2, S3, 'A SEMANA', RUN, ['A maior parte', '*leve.*'], 'Muitos planos usam a regra <b>80/20</b>: perto de 80% do tempo leve e o resto forte.', S2 + 1.6,
+      week(leve, S2 + .2, acc=RUN)),
+     (S3, S4, 'ERRO COMUM', RED, ['Todo treino', '*no limite.*'], 'Correr forte todo dia cansa e <b>costuma travar a evolução</b>: falta descanso pro corpo assimilar.', S3 + 1.2,
+      week(erro, S3 + .2, acc=RUN)),
+    ]
+    base0 = scale(None, acc=RUN)
+    return reel('D-R32', 'run', (['Primeira corrida', '*do ano?*'], 128), base0, sc, ['Qual é o plano', '*pra 2027?*'], T, '830', 55, only, label='DICA DE CORRIDA')
+
+RE = {'D-R31': r31, 'D-R32': r32, 'D-R33': r33}
+
+if __name__ == '__main__':
+    what = sys.argv[1]; ids = sys.argv[2].split(',') if len(sys.argv) > 2 else None
+    reg = {'stories': ST, 'carrosseis': CA, 'reels': RE}[what]
+    for k, f in reg.items():
+        if ids and k not in ids: continue
+        f(); print('ok', k, flush=True)
