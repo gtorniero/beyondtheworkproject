@@ -26,3 +26,5 @@ Tela real do relatório do site (sportdna.com.br/racket), com marcas, modelos e 
 - `ADC-RK-38-v1_capa-9x16.jpg`: capa.
 
 Nada foi enviado à conta de anúncios.
+
+> Substituído pela v2 (16/12): motes novos (jogar melhor, raquete certa, errar custa caro) e telas sem "manter ou trocar". Ver ADC-RK-38-v2. Não subir esta versão.

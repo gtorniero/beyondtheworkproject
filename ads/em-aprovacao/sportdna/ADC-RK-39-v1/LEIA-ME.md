@@ -26,3 +26,5 @@ Tela real do relatório do site (sportdna.com.br/racket), com marcas, modelos e 
 - `ADC-RK-39-v1_stories-reels-9x16.png`: Stories e Reels (9:16).
 
 Nada foi enviado à conta de anúncios.
+
+> Substituído pela v2 (16/12): motes novos (jogar melhor, raquete certa, errar custa caro) e telas sem "manter ou trocar". Ver ADC-RK-39-v2. Não subir esta versão.
