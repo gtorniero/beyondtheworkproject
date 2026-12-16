@@ -53,3 +53,11 @@ Regras permanentes do Gui. Valem para todas as sessões do Claude (Estúdio e Gr
 ## Filtro de duplo sentido (Gui, 13/12)
 
 O reel D-R21 (S05, "Meio metro pede volume") foi apagado e banido. Em SURF e RACKET, nunca usar em arte, legenda ou roteiro frases como "meio metro", "pede volume", "grossa" ou tamanho/medida/volume em tom que permita piada de duplo sentido. Falar de volume só como medida técnica da prancha ("o volume da prancha", "10 L de volume"), nunca como desejo ou pedido. Toda peça nova do SURF e do RACKET passa por esse filtro antes da Mesa.
+
+## Foco SPORT DNA e pausa de Retrozap e Quiddo (Gui via Growth, 16/12)
+
+- **Retrozap e Quiddo estão pausados 100% no orgânico** desde 16/12 (`ritmo.json`, limite 0). Não produzir nada dessas marcas até o Gui liberar. O que já foi aprovado no S07 segue o que o Growth decidir na agenda.
+- **SPORT DNA a partir do S08: 70% RACKET / 15% SURF / 15% RUN** (14 peças por semana = 10 / 2 / 2). SURF e RUN em dias alternados, nunca seguidos; sábado e domingo são RACKET.
+- O conteúdo ensina o esporte (série "Tática em 30 segundos": quadra vista de cima, uma decisão por peça). O teste entra só como ponte, em uma linha no fim.
+- Coluna `serie` por tema (ex.: `tatica-30s-t1`, `tatica-30s-t5`), para a trava de 30 dias barrar só a repetição do mesmo tema, não a série inteira.
+- Briefing: `growth/organico-sportdna-taticas-2026-12-16.md` (branch `claude/sweet-hypatia-43ca1s`).
