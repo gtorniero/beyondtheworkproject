@@ -6445,6 +6445,77 @@
    "permalink": "https://www.instagram.com/stories/sportdna.app/4053485392019689878",
    "container_id": "17933129049281754",
    "publicado_em": "2026-12-16T11:59:02-03:00"
+  },
+  {
+   "marca": "retrozap",
+   "peca": "R-C17",
+   "versao": "S06-R-C17-v1",
+   "pack": "S06",
+   "formato": "carrossel",
+   "plataforma": "instagram",
+   "agendado": "2026-12-16T12:30:00-03:00",
+   "blobs": [
+    "963b8082292eeac6dd1327c4480fa29a1348de12",
+    "3e3278d11cea54546daa897d02a768b8ad834074",
+    "12e74b9d72216fe41ccda12a785708635925c499",
+    "a5d1cd0ebe564b5c489c83e918eb98d90d3df28a",
+    "0c33e4b77d36d980aca108481453e4ef285ac225",
+    "b1217a703b3f3fcd69bc806e427c152c0ac92e43",
+    "fe3ca36dca736137509881d211ac57a905fd305b",
+    "c6c554a2d155a27cd4ffa1a88a5a57ef88b7b1eb"
+   ],
+   "status": "publicado",
+   "media_id": "17958414633322377",
+   "permalink": "https://www.instagram.com/p/DhA8CdLlqjC/",
+   "container_id": "17912869572396278",
+   "publicado_em": "2026-12-16T12:35:28-03:00"
+  },
+  {
+   "marca": "quiddo",
+   "peca": "Q-C17",
+   "versao": "S06-Q-C17-v1",
+   "pack": "S06",
+   "formato": "carrossel",
+   "plataforma": "instagram",
+   "agendado": "2026-12-16T12:30:00-03:00",
+   "blobs": [
+    "cddf5747cbe3eb86f517d3a35d57eb691ba5dc51",
+    "ec83483ee0f1b5a9283460982c8b9b2fedf0b606",
+    "14872b187f3581cc1f58e60048351adaba8898e8",
+    "6bf48d58958325b1bacf4ec0cf8a99dcf2b56dac",
+    "5204c780ca088d92466c8f3d73902d0175d23054",
+    "af0e556ab1b9a7ba55cf3a97af65afe3d8cd5ef4",
+    "0b153ca1964fd135a23b14026d66e1fcadbc027e",
+    "3c159bc0b7991065dc9047eab89e8bc2a7af1e81"
+   ],
+   "status": "publicado",
+   "media_id": "18146527216725018",
+   "permalink": "https://www.instagram.com/p/DhA8H75FLcC/",
+   "container_id": "18135241558855686",
+   "publicado_em": "2026-12-16T12:36:14-03:00"
+  },
+  {
+   "marca": "sportdna",
+   "peca": "D-C17",
+   "versao": "S06-D-C17-v1",
+   "pack": "S06",
+   "formato": "carrossel",
+   "plataforma": "instagram",
+   "agendado": "2026-12-16T12:30:00-03:00",
+   "blobs": [
+    "34d2ca47dfa919432131a3795b8f70f8c9aa7a75",
+    "5b3e2d96b60fafb3c00def5919d8e125f810634c",
+    "c9fafc3e6870d6d538962292a44937e093cee0f6",
+    "7910396efb52640657063ba0a6aeda03931cfdaa",
+    "3dd85bdb9819b13a8ce53473fe93de686517fda4",
+    "e645be222c65f599b64f686776e83784051a3254",
+    "98a23fabe79c71b047b4266e5ca4e2e83f3687c9"
+   ],
+   "status": "publicado",
+   "media_id": "18131417383675777",
+   "permalink": "https://www.instagram.com/p/DhA8ND_nP_A/",
+   "container_id": "17933135097281754",
+   "publicado_em": "2026-12-16T12:36:58-03:00"
   }
  ]
 }
