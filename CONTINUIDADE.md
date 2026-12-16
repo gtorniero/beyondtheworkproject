@@ -61,3 +61,5 @@ O reel D-R21 (S05, "Meio metro pede volume") foi apagado e banido. Em SURF e RAC
 - O conteúdo ensina o esporte (série "Tática em 30 segundos": quadra vista de cima, uma decisão por peça). O teste entra só como ponte, em uma linha no fim.
 - Coluna `serie` por tema (ex.: `tatica-30s-t1`, `tatica-30s-t5`), para a trava de 30 dias barrar só a repetição do mesmo tema, não a série inteira.
 - Briefing: `growth/organico-sportdna-taticas-2026-12-16.md` (branch `claude/sweet-hypatia-43ca1s`).
+- **Gui na Mesa, 16/12:** as táticas também saem em carrossel ("vamos variar sempre posts de carrossel com essas táticas"): cada semana alterna reel e carrossel de tática. Trocar a música entre os reels (não repetir a mesma faixa Mixkit em sequência).
+- **Áudio dos vídeos:** conferir que o áudio vai até o fim (`ffprobe` mostra a duração de cada stream). Os ads RACKET v2 (16/12) saíram com o som parando no meio por causa da montagem; desde a v3 o áudio é gerado à parte e colado no vídeo pronto.

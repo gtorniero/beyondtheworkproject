@@ -74,6 +74,29 @@ ST = {
       + LB(PEAK[0], 3.4, 'ONDE QUEBRA', SURF, .62) + LB(6.0, 11.7, 'A SÉRIE', W_, .62),
     'Veja <b>onde a onda quebra</b>, de quanto em quanto tempo vem a série e <b>por onde o pessoal volta</b> pro outside.',
     'No feed, 12h30: *quem tem a vez* na onda.'),
+ 'D-S60': lambda: story('D-S60', 'racket', 'ENQUETE · TÁTICA EM 30 SEGUNDOS',
+    'Ele subiu na rede e você está esticado, fora da quadra. *Você:*',
+    P(-0.9, 10.3, 'VOCÊ', LIME, below=True) + P(13.6, 5.0, 'ADV.', W_) + AR([(20.5, 3.0), (1.0, 9.8)], W_, dashed=True) + LB(15.0, 2.4, 'BOLA ABERTA', W_, .65),
+    ['Tento a passada', 'Jogo o lob alto'], 1, 'B: *lob alto e fundo.*',
+    P(-0.9, 10.3, 'VOCÊ', LIME, below=True) + P(13.6, 5.0, 'ADV.', W_) + AR([(-.2, 10.0), (21.8, 5.0)], LIME, dashed=True) + LB(12.0, 9.0, 'ALTO E FUNDO', LIME, .7)
+      + AR([(-.9, 9.0), (-.9, 6.2)], GREEN, w=.16) + LB(2.4, 7.0, 'TEMPO PRA VOLTAR', GREEN, .6),
+    'Esticado e fora da quadra, a passada costuma sair fraca. <b>O lob alto e fundo te dá tempo de voltar pro meio.</b>',
+    'Defender bem também *é tática.*'),
+ 'D-S61': lambda: story('D-S61', 'surf', 'ENQUETE · DICA DE SURF',
+    'Veio a série. *Em qual onda você entra?*',
+    sea() + LB(21.4, 7.9, '1ª', W_, .7) + '<path d="M3,6.3 Q8,5.7 13,3.9 Q18,5.5 22.6,6.1" fill="none" stroke="#fff" stroke-width=".12" stroke-dasharray=".3 .25" opacity=".8"/>' + LB(21.4, 5.5, '2ª', W_, .7)
+      + '<path d="M3,3.9 Q8,3.4 13,1.8 Q18,3.2 22.6,3.7" fill="none" stroke="#fff" stroke-width=".1" stroke-dasharray=".3 .25" opacity=".6"/>' + LB(21.4, 3.1, '3ª', W_, .7) + surfer(7.0, 11.6, 'VOCÊ', SURF),
+    ['A primeira onda', 'A segunda ou a terceira'], 1, 'B: *deixa a primeira passar.*',
+    sea() + '<path d="M3,6.3 Q8,5.7 13,3.9 Q18,5.5 22.6,6.1" fill="none" stroke="#6CCFF6" stroke-width=".18"/>' + LB(18.6, 4.6, 'MELHOR ONDA', SURF, .62) + surfer(11.5, 2.4, 'VOCÊ', SURF) + X(13.0, 7.3, t0=None),
+    'A primeira onda da série costuma ser a menor. E quem entra nela pode <b>ficar no caminho das outras</b> que vêm atrás.',
+    'Ler a série *vale mais que remar muito.*'),
+ 'D-S62': lambda: story('D-S62', 'run', 'ENQUETE · DICA DE CORRIDA',
+    'Treinou forte ontem. *Hoje você:*',
+    week([(6.0, 'forte', 'ONTEM: FORTE'), (0.6, 'off', 'HOJE?'), (0, 'off', ''), (0, 'off', ''), (0, 'off', ''), (0, 'off', ''), (0, 'off', '')], acc=RUN),
+    ['Treina forte de novo', 'Corre leve ou descansa'], 1, 'B: *leve ou descanso.*',
+    week([(6.0, 'forte', 'FORTE'), (3.4, 'leve', 'LEVE'), (0, 'off', 'DESCANSO'), (6.0, 'forte', 'FORTE'), (3.4, 'leve', 'LEVE'), (0, 'off', ''), (0, 'off', '')], acc=RUN),
+    'Depois de um dia forte, o normal é <b>um dia leve ou de folga</b>. O corpo costuma evoluir no descanso entre um treino forte e outro.',
+    'Treino leve *também é treino.*'),
 }
 
 # ======================= CARROSSÉIS =======================
@@ -106,6 +129,21 @@ CA = {
         body='Passe por baixo da onda <b>segurando a prancha</b>. Solta, ela pode machucar outro surfista.'),
    dict(kind='fecho', title='Menos ondas, mas as suas.', fs=124, qtop=520, prox='surf', q='Qual dessas regras mais falta no seu pico? Conta nos comentários.'),
  ]),
+ 'D-C27': lambda: carousel('D-C27', 'racket', [
+   dict(kind='capa', title='Devolução de saque: onde ficar?', fs=100, subtop=480, sub='Um diagrama por situação. Salve pro próximo jogo.',
+        d=P(24.8, 4.8, 'ADV.', W_) + AR([(24.1, 4.8), (7.0, 8.8)], W_) + you(-0.9, 8.0)),
+   dict(kind='diag', tag='SAQUE FORTE', title='Um passo *atrás da linha.*', d=P(24.8, 4.8, 'ADV.', W_) + AR([(24.1, 4.8), (6.6, 8.4)], W_) + LB(17.0, 7.8, 'RÁPIDO', W_, .65) + Z(-2.4, 6.4, 2.2, 2.6, GREEN, 'AQUI', lsize=.55) + you(-1.3, 7.6),
+        body='Contra saque forte, ficar <b>um pouco atrás da linha</b> costuma dar mais tempo pra preparar o golpe.'),
+   dict(kind='diag', tag='SAQUE FRACO', title='Entre *na quadra.*', d=P(24.8, 4.8, 'ADV.', W_) + AR([(24.1, 4.8), (8.6, 7.2)], W_, dashed=True) + LB(17.0, 7.4, 'LENTO', W_, .65) + Z(0.2, 6.2, 3.0, 2.8, GREEN, 'AQUI', lsize=.55) + you(1.6, 7.6),
+        body='No segundo saque ou no saque lento, <b>um passo pra dentro</b> tira tempo de quem sacou e deixa você atacar.'),
+   dict(kind='diag', tag='NA LARGURA', title='No meio dos *dois saques.*', d=P(24.8, 4.8, 'ADV.', W_) + AR([(24.1, 4.8), (6.2, 5.8)], W_, dashed=True) + LB(8.6, 5.1, 'NO T', W_, .6) + AR([(24.1, 4.8), (6.2, 9.3)], W_, dashed=True) + LB(8.6, 10.4, 'ABERTO', W_, .6) + you(-0.9, 7.6) + LB(2.6, 8.9, 'NO MEIO', GREEN, .6),
+        body='Fique <b>no meio entre o saque no T e o aberto</b>. Assim você alcança os dois sem adivinhar.'),
+   dict(kind='diag', tag='PRA ONDE DEVOLVER', title='Fundo *e no meio.*', d=P(24.8, 4.8, 'ADV.', W_) + Z(18.3, 3.4, 5.4, 4.2, GREEN, 'FUNDO E NO MEIO', lsize=.6) + AR([(-.4, 7.6), (21.0, 5.6)], LIME) + you(-0.9, 7.6),
+        body='Na dúvida, <b>devolva fundo e no meio</b>: tira o ângulo de quem sacou e coloca a bola em jogo.'),
+   dict(kind='diag', tag='ERRO COMUM', tagc=RED, title='Querer o vencedor *na devolução.*', d=P(24.8, 4.8, 'ADV.', W_) + AR([(-.4, 7.6), (23.8, 10.4)], RED) + X(23.8, 10.4) + AR([(-.4, 7.6), (11.6, 1.6)], RED, head=False) + X(11.6, 1.6) + you(-0.9, 7.6),
+        body='A devolução começa o ponto, não termina. <b>Bola dentro primeiro</b>, ataque depois.'),
+   dict(kind='fecho', title='Devolver bem já é meio caminho.', fs=104, qtop=600, q='E você: devolve atrás ou em cima da linha? Conta nos comentários.'),
+ ]),
 }
 
 # ======================= REELS =======================
@@ -127,7 +165,7 @@ def r31(only=None):  # T3 · contra quem joga melhor
       you(-1.1, 5.0) + adv(25.0, 5.5)
       + AR([(-.4, 5.0), (22.5, 0.5)], RED, t0=S3 + .3, dur=.5) + BL([(-.4, 5.0), (22.5, 0.5)], S3 + .3, .5) + X(22.5, 0.5, t0=S3 + .8) + LB(18.0, 2.9, 'FORA', RED, .75, t0=S3 + .9)),
     ]
-    return reel('D-R31', 'racket', (['Ele joga', '*melhor que você?*'], 112), base0, sc, ['Arrisca ou', '*espera a bola?*'], T, '830', 30, only)
+    return reel('D-R31', 'racket', (['Ele joga', '*melhor que você?*'], 112), base0, sc, ['Arrisca ou', '*espera a bola?*'], T, '1000', 0, only)
 
 def r33(only=None):  # T4 · contra quem joga menos
     S1, S2, S3, S4, T = 2.8, 7.2, 12.0, 15.4, 18.5

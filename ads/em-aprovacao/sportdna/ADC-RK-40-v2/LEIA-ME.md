@@ -26,3 +26,5 @@ Tela real do relatório do site (sportdna.com.br/racket), com marcas, modelos e 
 - `ADC-RK-40-v2_stories-reels-9x16.png`: Stories e Reels (9:16).
 
 Nada foi enviado à conta de anúncios.
+
+> Substituído pela v3 (16/12): prévia nova do site, 22,5 s, telas inteiras e som do começo ao fim (o áudio desta v2 parava no meio). Ver ADC-RK-40-v3. Não subir esta versão.

@@ -1,7 +1,7 @@
 {
  "pack": "S06",
  "liberadas": 78,
- "total": 83,
+ "total": 93,
  "pecas": [
   {
    "peca": "Q-R20",
@@ -580,8 +580,8 @@
    "formato": "reel",
    "dia": "qui 17/12",
    "hora": "19h45",
-   "liberado": true,
-   "status_mesa": "aprovado (rodada 2 do S06, 11/12)"
+   "liberado": false,
+   "status_mesa": "substituída pela v2 (13/12: \"volume\" no lugar de \"litros\")"
   },
   {
    "peca": "D-C18",
@@ -690,8 +690,8 @@
    "formato": "story",
    "dia": "qui 17/12",
    "hora": "12h",
-   "liberado": true,
-   "status_mesa": "aprovado (rodada 2 do S06, 11/12)"
+   "liberado": false,
+   "status_mesa": "substituída pela v2 (13/12: \"volume\" no lugar de \"litros\")"
   },
   {
    "peca": "D-S39.2",
@@ -700,8 +700,8 @@
    "formato": "story",
    "dia": "qui 17/12",
    "hora": "12h",
-   "liberado": true,
-   "status_mesa": "aprovado (rodada 2 do S06, 11/12)"
+   "liberado": false,
+   "status_mesa": "substituída pela v2 (13/12: \"volume\" no lugar de \"litros\")"
   },
   {
    "peca": "D-S39.3",
@@ -710,8 +710,8 @@
    "formato": "story",
    "dia": "qui 17/12",
    "hora": "12h",
-   "liberado": true,
-   "status_mesa": "aprovado (rodada 2 do S06, 11/12)"
+   "liberado": false,
+   "status_mesa": "substituída pela v2 (13/12: \"volume\" no lugar de \"litros\")"
   },
   {
    "peca": "D-S40.1",
@@ -780,8 +780,8 @@
    "formato": "story",
    "dia": "dom 20/12",
    "hora": "12h",
-   "liberado": true,
-   "status_mesa": "aprovado (rodada 2 do S06, 11/12)"
+   "liberado": false,
+   "status_mesa": "substituída pela v2 (13/12: \"volume\" no lugar de \"litros\")"
   },
   {
    "peca": "D-S42.2",
@@ -790,8 +790,8 @@
    "formato": "story",
    "dia": "dom 20/12",
    "hora": "12h",
-   "liberado": true,
-   "status_mesa": "aprovado (rodada 2 do S06, 11/12)"
+   "liberado": false,
+   "status_mesa": "substituída pela v2 (13/12: \"volume\" no lugar de \"litros\")"
   },
   {
    "peca": "D-S42.3",
@@ -800,8 +800,8 @@
    "formato": "story",
    "dia": "dom 20/12",
    "hora": "12h",
-   "liberado": true,
-   "status_mesa": "aprovado (rodada 2 do S06, 11/12)"
+   "liberado": false,
+   "status_mesa": "substituída pela v2 (13/12: \"volume\" no lugar de \"litros\")"
   },
   {
    "peca": "D-S43.1",
@@ -832,6 +832,106 @@
    "hora": "12h",
    "liberado": false,
    "status_mesa": "reprovado (rodada 2 do S06, 11/12)"
+  },
+  {
+   "peca": "D-S39.1",
+   "versao": "S06-D-S39.1-v2",
+   "marca": "SPORT DNA",
+   "formato": "story",
+   "dia": "qui 17/12",
+   "hora": "12h",
+   "liberado": true,
+   "status_mesa": "aprovado (rodada 1 do S07, Mesa, 16/12)"
+  },
+  {
+   "peca": "D-S39.2",
+   "versao": "S06-D-S39.2-v2",
+   "marca": "SPORT DNA",
+   "formato": "story",
+   "dia": "qui 17/12",
+   "hora": "12h",
+   "liberado": true,
+   "status_mesa": "aprovado (rodada 1 do S07, Mesa, 16/12)"
+  },
+  {
+   "peca": "D-S39.3",
+   "versao": "S06-D-S39.3-v2",
+   "marca": "SPORT DNA",
+   "formato": "story",
+   "dia": "qui 17/12",
+   "hora": "12h",
+   "liberado": true,
+   "status_mesa": "aprovado (rodada 1 do S07, Mesa, 16/12)"
+  },
+  {
+   "peca": "D-S42.1",
+   "versao": "S06-D-S42.1-v2",
+   "marca": "SPORT DNA",
+   "formato": "story",
+   "dia": "dom 20/12",
+   "hora": "12h",
+   "liberado": false,
+   "status_mesa": "pendente"
+  },
+  {
+   "peca": "D-S42.2",
+   "versao": "S06-D-S42.2-v2",
+   "marca": "SPORT DNA",
+   "formato": "story",
+   "dia": "dom 20/12",
+   "hora": "12h",
+   "liberado": false,
+   "status_mesa": "pendente"
+  },
+  {
+   "peca": "D-S42.3",
+   "versao": "S06-D-S42.3-v2",
+   "marca": "SPORT DNA",
+   "formato": "story",
+   "dia": "dom 20/12",
+   "hora": "12h",
+   "liberado": false,
+   "status_mesa": "pendente"
+  },
+  {
+   "peca": "D-R23",
+   "versao": "S06-D-R23-v2",
+   "marca": "SPORT DNA",
+   "formato": "reel",
+   "dia": "qui 17/12",
+   "hora": "19h45",
+   "liberado": true,
+   "status_mesa": "aprovado (rodada 1 do S07, Mesa, 16/12)"
+  },
+  {
+   "peca": "D-S52.1",
+   "versao": "S06-D-S52.1-v1",
+   "marca": "SPORT DNA",
+   "formato": "story",
+   "dia": "seg 21/12",
+   "hora": "12h",
+   "liberado": true,
+   "status_mesa": "aprovado (rodada 1 do S07, Mesa, 16/12)"
+  },
+  {
+   "peca": "D-S52.2",
+   "versao": "S06-D-S52.2-v1",
+   "marca": "SPORT DNA",
+   "formato": "story",
+   "dia": "seg 21/12",
+   "hora": "12h",
+   "liberado": true,
+   "status_mesa": "aprovado (rodada 1 do S07, Mesa, 16/12)"
+  },
+  {
+   "peca": "D-S52.3",
+   "versao": "S06-D-S52.3-v1",
+   "marca": "SPORT DNA",
+   "formato": "story",
+   "dia": "seg 21/12",
+   "hora": "12h",
+   "liberado": true,
+   "status_mesa": "aprovado (rodada 1 do S07, Mesa, 16/12)"
   }
  ]
 }

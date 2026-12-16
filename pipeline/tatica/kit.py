@@ -225,7 +225,7 @@ def reel(pid, sport, hook, base0, scenes, end_q, T, mus, ss, only=None, label='T
     asyncio.run(go())
     if only is not None: return tmp
     ff('-framerate', FPS, '-i', tmp / '%04d.png', '-ss', ss, '-i', MK / f'{mus}.mp3',
-       '-filter_complex', f'[0:v]format=yuv420p[v];[1:a]atrim=0:{T},asetpts=PTS-STARTPTS,afade=t=in:st=0:d=0.3,afade=t=out:st={T - 1.2}:d=1.2,loudnorm=I=-16:TP=-1.5:LRA=11,aresample=48000[a]',
+       '-filter_complex', f'[0:v]format=yuv420p[v];[1:a]atrim=0:{T},asetpts=PTS-STARTPTS,loudnorm=I=-16:TP=-1.5:LRA=11,aresample=48000,afade=t=in:st=0:d=0.6,afade=t=out:st={T - 2.5}:d=2.5[a]',
        '-map', '[v]', '-map', '[a]', '-c:v', 'libx264', '-crf', '18', '-preset', 'medium', '-r', FPS, '-c:a', 'aac', '-b:a', '192k', '-t', T, '-movflags', '+faststart', OUT / f'{pid}.mp4')
     ff('-ss', 2.4, '-i', OUT / f'{pid}.mp4', '-frames:v', 1, '-q:v', 2, OUT / f'{pid}-capa.jpg')
     ff('-i', OUT / f'{pid}-capa.jpg', '-vf', 'crop=1080:1350:0:200', '-q:v', 2, OUT / f'{pid}-capa45.jpg')

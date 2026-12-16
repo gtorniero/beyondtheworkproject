@@ -1,7 +1,7 @@
 {
  "pack": "S07",
- "liberadas": 0,
- "total": 96,
+ "liberadas": 10,
+ "total": 106,
  "pecas": [
   {
    "peca": "Q-C20",
@@ -11,7 +11,7 @@
    "dia": "ter 22/12",
    "hora": "12h30",
    "liberado": false,
-   "status_mesa": "pendente"
+   "status_mesa": "reprovado (rodada 1 do S07, Mesa, 16/12)"
   },
   {
    "peca": "Q-R24",
@@ -91,7 +91,7 @@
    "dia": "ter 22/12",
    "hora": "12h",
    "liberado": false,
-   "status_mesa": "pendente"
+   "status_mesa": "reprovado (rodada 1 do S07, Mesa, 16/12)"
   },
   {
    "peca": "Q-S42.2",
@@ -101,7 +101,7 @@
    "dia": "ter 22/12",
    "hora": "12h",
    "liberado": false,
-   "status_mesa": "pendente"
+   "status_mesa": "reprovado (rodada 1 do S07, Mesa, 16/12)"
   },
   {
    "peca": "Q-S42.3",
@@ -111,7 +111,7 @@
    "dia": "ter 22/12",
    "hora": "12h",
    "liberado": false,
-   "status_mesa": "pendente"
+   "status_mesa": "reprovado (rodada 1 do S07, Mesa, 16/12)"
   },
   {
    "peca": "Q-S43.1",
@@ -331,7 +331,7 @@
    "dia": "ter 22/12",
    "hora": "12h30",
    "liberado": false,
-   "status_mesa": "pendente"
+   "status_mesa": "reprovado (rodada 1 do S07, Mesa, 16/12)"
   },
   {
    "peca": "R-R25",
@@ -650,8 +650,8 @@
    "formato": "carrossel",
    "dia": "ter 22/12",
    "hora": "12h30",
-   "liberado": false,
-   "status_mesa": "pendente"
+   "liberado": true,
+   "status_mesa": "aprovado (rodada 1 do S07, Mesa, 16/12)"
   },
   {
    "peca": "D-R26",
@@ -660,8 +660,8 @@
    "formato": "reel",
    "dia": "qua 23/12",
    "hora": "19h45",
-   "liberado": false,
-   "status_mesa": "pendente"
+   "liberado": true,
+   "status_mesa": "aprovado (rodada 1 do S07, Mesa, 16/12)"
   },
   {
    "peca": "D-C21",
@@ -670,8 +670,8 @@
    "formato": "carrossel",
    "dia": "qui 24/12",
    "hora": "12h30",
-   "liberado": false,
-   "status_mesa": "pendente"
+   "liberado": true,
+   "status_mesa": "aprovado (rodada 1 do S07, Mesa, 16/12)"
   },
   {
    "peca": "D-R27",
@@ -680,8 +680,8 @@
    "formato": "reel",
    "dia": "sex 25/12",
    "hora": "19h45",
-   "liberado": false,
-   "status_mesa": "pendente"
+   "liberado": true,
+   "status_mesa": "aprovado (rodada 1 do S07, Mesa, 16/12)"
   },
   {
    "peca": "D-C22",
@@ -711,7 +711,7 @@
    "dia": "seg 28/12",
    "hora": "12h30",
    "liberado": false,
-   "status_mesa": "pendente"
+   "status_mesa": "reprovado (rodada 1 do S07, Mesa, 16/12)"
   },
   {
    "peca": "D-R29",
@@ -731,7 +731,7 @@
    "dia": "ter 22/12",
    "hora": "12h",
    "liberado": false,
-   "status_mesa": "pendente"
+   "status_mesa": "reprovado (rodada 1 do S07, Mesa, 16/12)"
   },
   {
    "peca": "D-S44.2",
@@ -741,7 +741,7 @@
    "dia": "ter 22/12",
    "hora": "12h",
    "liberado": false,
-   "status_mesa": "pendente"
+   "status_mesa": "reprovado (rodada 1 do S07, Mesa, 16/12)"
   },
   {
    "peca": "D-S44.3",
@@ -751,7 +751,7 @@
    "dia": "ter 22/12",
    "hora": "12h",
    "liberado": false,
-   "status_mesa": "pendente"
+   "status_mesa": "reprovado (rodada 1 do S07, Mesa, 16/12)"
   },
   {
    "peca": "D-S45.1",
@@ -760,8 +760,8 @@
    "formato": "story",
    "dia": "qua 23/12",
    "hora": "12h",
-   "liberado": false,
-   "status_mesa": "pendente"
+   "liberado": true,
+   "status_mesa": "aprovado (rodada 1 do S07, Mesa, 16/12)"
   },
   {
    "peca": "D-S45.2",
@@ -770,8 +770,8 @@
    "formato": "story",
    "dia": "qua 23/12",
    "hora": "12h",
-   "liberado": false,
-   "status_mesa": "pendente"
+   "liberado": true,
+   "status_mesa": "aprovado (rodada 1 do S07, Mesa, 16/12)"
   },
   {
    "peca": "D-S45.3",
@@ -780,8 +780,8 @@
    "formato": "story",
    "dia": "qua 23/12",
    "hora": "12h",
-   "liberado": false,
-   "status_mesa": "pendente"
+   "liberado": true,
+   "status_mesa": "aprovado (rodada 1 do S07, Mesa, 16/12)"
   },
   {
    "peca": "D-S46.1",
@@ -820,8 +820,8 @@
    "formato": "story",
    "dia": "sex 25/12",
    "hora": "12h",
-   "liberado": false,
-   "status_mesa": "pendente"
+   "liberado": true,
+   "status_mesa": "aprovado (rodada 1 do S07, Mesa, 16/12)"
   },
   {
    "peca": "D-S47.2",
@@ -830,8 +830,8 @@
    "formato": "story",
    "dia": "sex 25/12",
    "hora": "12h",
-   "liberado": false,
-   "status_mesa": "pendente"
+   "liberado": true,
+   "status_mesa": "aprovado (rodada 1 do S07, Mesa, 16/12)"
   },
   {
    "peca": "D-S47.3",
@@ -840,8 +840,8 @@
    "formato": "story",
    "dia": "sex 25/12",
    "hora": "12h",
-   "liberado": false,
-   "status_mesa": "pendente"
+   "liberado": true,
+   "status_mesa": "aprovado (rodada 1 do S07, Mesa, 16/12)"
   },
   {
    "peca": "D-S48.1",
@@ -911,7 +911,7 @@
    "dia": "seg 28/12",
    "hora": "12h",
    "liberado": false,
-   "status_mesa": "pendente"
+   "status_mesa": "reprovado (rodada 1 do S07, Mesa, 16/12)"
   },
   {
    "peca": "D-S50.2",
@@ -921,7 +921,7 @@
    "dia": "seg 28/12",
    "hora": "12h",
    "liberado": false,
-   "status_mesa": "pendente"
+   "status_mesa": "reprovado (rodada 1 do S07, Mesa, 16/12)"
   },
   {
    "peca": "D-S50.3",
@@ -931,7 +931,7 @@
    "dia": "seg 28/12",
    "hora": "12h",
    "liberado": false,
-   "status_mesa": "pendente"
+   "status_mesa": "reprovado (rodada 1 do S07, Mesa, 16/12)"
   },
   {
    "peca": "D-S51.1",
@@ -960,6 +960,106 @@
    "formato": "story",
    "dia": "ter 29/12",
    "hora": "12h",
+   "liberado": false,
+   "status_mesa": "pendente"
+  },
+  {
+   "peca": "D-S60.1",
+   "versao": "S07-D-S60.1-v1",
+   "marca": "SPORT DNA",
+   "formato": "story",
+   "dia": "ter 22/12",
+   "hora": "12h",
+   "liberado": false,
+   "status_mesa": "pendente"
+  },
+  {
+   "peca": "D-S60.2",
+   "versao": "S07-D-S60.2-v1",
+   "marca": "SPORT DNA",
+   "formato": "story",
+   "dia": "ter 22/12",
+   "hora": "12h",
+   "liberado": false,
+   "status_mesa": "pendente"
+  },
+  {
+   "peca": "D-S60.3",
+   "versao": "S07-D-S60.3-v1",
+   "marca": "SPORT DNA",
+   "formato": "story",
+   "dia": "ter 22/12",
+   "hora": "12h",
+   "liberado": false,
+   "status_mesa": "pendente"
+  },
+  {
+   "peca": "D-S61.1",
+   "versao": "S07-D-S61.1-v1",
+   "marca": "SPORT DNA",
+   "formato": "story",
+   "dia": "qui 24/12",
+   "hora": "12h",
+   "liberado": false,
+   "status_mesa": "pendente"
+  },
+  {
+   "peca": "D-S61.2",
+   "versao": "S07-D-S61.2-v1",
+   "marca": "SPORT DNA",
+   "formato": "story",
+   "dia": "qui 24/12",
+   "hora": "12h",
+   "liberado": false,
+   "status_mesa": "pendente"
+  },
+  {
+   "peca": "D-S61.3",
+   "versao": "S07-D-S61.3-v1",
+   "marca": "SPORT DNA",
+   "formato": "story",
+   "dia": "qui 24/12",
+   "hora": "12h",
+   "liberado": false,
+   "status_mesa": "pendente"
+  },
+  {
+   "peca": "D-S62.1",
+   "versao": "S07-D-S62.1-v1",
+   "marca": "SPORT DNA",
+   "formato": "story",
+   "dia": "seg 28/12",
+   "hora": "12h",
+   "liberado": false,
+   "status_mesa": "pendente"
+  },
+  {
+   "peca": "D-S62.2",
+   "versao": "S07-D-S62.2-v1",
+   "marca": "SPORT DNA",
+   "formato": "story",
+   "dia": "seg 28/12",
+   "hora": "12h",
+   "liberado": false,
+   "status_mesa": "pendente"
+  },
+  {
+   "peca": "D-S62.3",
+   "versao": "S07-D-S62.3-v1",
+   "marca": "SPORT DNA",
+   "formato": "story",
+   "dia": "seg 28/12",
+   "hora": "12h",
+   "liberado": false,
+   "status_mesa": "pendente"
+  },
+  {
+   "peca": "D-C27",
+   "versao": "S07-D-C27-v1",
+   "marca": "SPORT DNA",
+   "formato": "carrossel",
+   "dia": "seg 28/12",
+   "hora": "12h30",
    "liberado": false,
    "status_mesa": "pendente"
   }

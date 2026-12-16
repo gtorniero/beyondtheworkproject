@@ -260,3 +260,69 @@ S06-D-S43.3-v1 · seg 21/12 · 12h · STORY (quadro 3 de 3) · Dicionário DNA: 
 Arquivos: D-S43-3.png
 
 Notas: Sequência de 3 sem adesivo, layout tipográfico aprovado (sem ilustração de equipamento): termo → na prática → CTA RUN DNA (mesmo quadro aprovado no S05). Uma cor só (RUN DNA). Termo novo (não usado nas últimas 4 semanas).
+
+------------------------------------------------------------
+
+S06-D-S39.1-v2 · qui 17/12 · 12h · STORY (quadro 1 de 3) · Dicionário DNA: Funboard · sequência de 3 (v2: "volume")
+Arquivos: D-S39-1.png
+
+Notas: v2 (13/12): "volume" no lugar de "litros/litragem", pedido do Gui. Quadros 1 e 2 iguais ao v1.
+
+------------------------------------------------------------
+
+S06-D-S39.2-v2 · qui 17/12 · 12h · STORY (quadro 2 de 3) · Dicionário DNA: Funboard · sequência de 3 (v2: "volume")
+Arquivos: D-S39-2.png
+
+Notas: v2 (13/12): "volume" no lugar de "litros/litragem", pedido do Gui. Quadros 1 e 2 iguais ao v1.
+
+------------------------------------------------------------
+
+S06-D-S39.3-v2 · qui 17/12 · 12h · STORY (quadro 3 de 3) · Dicionário DNA: Funboard · sequência de 3 (v2: "volume")
+Arquivos: D-S39-3-v2.png
+
+Notas: v2 (13/12): "volume" no lugar de "litros/litragem", pedido do Gui. Quadros 1 e 2 iguais ao v1.
+
+------------------------------------------------------------
+
+S06-D-S42.1-v2 · dom 20/12 · 12h · STORY (quadro 1 de 3) · Dicionário DNA · sequência de 3 (v2: "volume")
+Arquivos: D-S42-1.png
+
+Notas: v2 (13/12): "volume" no lugar de "litros/litragem", pedido do Gui. Quadros 1 e 2 iguais ao v1.
+
+------------------------------------------------------------
+
+S06-D-S42.2-v2 · dom 20/12 · 12h · STORY (quadro 2 de 3) · Dicionário DNA · sequência de 3 (v2: "volume")
+Arquivos: D-S42-2.png
+
+Notas: v2 (13/12): "volume" no lugar de "litros/litragem", pedido do Gui. Quadros 1 e 2 iguais ao v1.
+
+------------------------------------------------------------
+
+S06-D-S42.3-v2 · dom 20/12 · 12h · STORY (quadro 3 de 3) · Dicionário DNA · sequência de 3 (v2: "volume")
+Arquivos: D-S42-3-v2.png
+
+Notas: v2 (13/12): "volume" no lugar de "litros/litragem", pedido do Gui. Quadros 1 e 2 iguais ao v1.
+
+------------------------------------------------------------
+
+S06-D-S52.1-v1 · seg 21/12 · 12h · STORY (quadro 1 de 3) · Enquete DNA · RUN: Qual treino você nunca pula? · sequência de 3
+Arquivos: D-S52-1.png
+
+Notas: Story novo no lugar do D-S43 (reprovado). Quadro 3 = CTA RUN DNA aprovado.
+
+------------------------------------------------------------
+
+S06-D-S52.2-v1 · seg 21/12 · 12h · STORY (quadro 2 de 3) · Enquete DNA · RUN: Qual treino você nunca pula? · sequência de 3
+Arquivos: D-S52-2.png
+
+Notas: Story novo no lugar do D-S43 (reprovado). Quadro 3 = CTA RUN DNA aprovado.
+
+------------------------------------------------------------
+
+S06-D-S52.3-v1 · seg 21/12 · 12h · STORY (quadro 3 de 3) · Enquete DNA · RUN: Qual treino você nunca pula? · sequência de 3
+Arquivos: D-S52-3.png
+
+Notas: Story novo no lugar do D-S43 (reprovado). Quadro 3 = CTA RUN DNA aprovado.
+
+------------------------------------------------------------
+

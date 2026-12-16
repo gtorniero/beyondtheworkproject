@@ -1,9 +1,33 @@
-== D-S53 · qua 30/12 12h · story · RACKET · série tatica-enquete-t2
-(story, sem legenda; postar os 3 quadros em sequência, no mesmo horário)
+SPORTDNA · PACK SEMANAL 08 (30/12/2026 a 05/01/2027) · Tática em 30 segundos
+Reels: 1080×1920, 30 fps, H.264, música de banco (Mixkit) sem narração. Feed: 1080×1350. Stories: sequências de 3 quadros 1080×1920, sem adesivo (a enquete está desenhada).
+
+------------------------------------------------------------
+
+S08-D-S53.1-v1 · qua 30/12 · 12h · STORY (quadro 1 de 3) · Enquete Tática: o próximo saque (T2) · sequência de 3
+Arquivos: D-S53-1.png
 
 Notas: Quadro 1: cenário na quadra + enquete A/B desenhada (A: aberto de novo, B: no T ou no corpo). Quadro 2: resposta + regra (variar o lugar). Quadro 3: ponte pro carrossel do dia e pro teste.
 
-== D-C25 · qua 30/12 12h30 · carrossel · RACKET · série guia-salvavel-saques
+------------------------------------------------------------
+
+S08-D-S53.2-v1 · qua 30/12 · 12h · STORY (quadro 2 de 3) · Enquete Tática: o próximo saque (T2) · sequência de 3
+Arquivos: D-S53-2.png
+
+Notas: Quadro 1: cenário na quadra + enquete A/B desenhada (A: aberto de novo, B: no T ou no corpo). Quadro 2: resposta + regra (variar o lugar). Quadro 3: ponte pro carrossel do dia e pro teste.
+
+------------------------------------------------------------
+
+S08-D-S53.3-v1 · qua 30/12 · 12h · STORY (quadro 3 de 3) · Enquete Tática: o próximo saque (T2) · sequência de 3
+Arquivos: D-S53-3.png
+
+Notas: Quadro 1: cenário na quadra + enquete A/B desenhada (A: aberto de novo, B: no T ou no corpo). Quadro 2: resposta + regra (variar o lugar). Quadro 3: ponte pro carrossel do dia e pro teste.
+
+------------------------------------------------------------
+
+S08-D-C25-v1 · qua 30/12 · 12h30 · CARROSSEL · RACKET · Os 3 saques e quando usar cada um (guia salvável)
+Arquivos: D-C25-1.png, D-C25-2.png, D-C25-3.png, D-C25-4.png, D-C25-5.png, D-C25-6.png, D-C25-7.png
+
+LEGENDA
 Os 3 saques e quando usar cada um. 🎾
 No T: passa pela parte mais baixa da rede e tira o ângulo da devolução.
 No corpo: vem em cima de quem devolve e tira o espaço pra armar o golpe.
@@ -15,12 +39,34 @@ Seu estilo de jogo muda a raquete ideal. Teste grátis no link da bio.
 
 Notas: Guia salvável, um diagrama por quadro: T, corpo, aberto, quando variar, 2º saque, fecho. Regras em tom de tendência (sem "2 devoluções seguidas", ajuste da conferência técnica).
 
-== D-S54 · qui 31/12 12h · story · RACKET · série tatica-enquete-t3
-(story, sem legenda; postar os 3 quadros em sequência, no mesmo horário)
+------------------------------------------------------------
+
+S08-D-S54.1-v1 · qui 31/12 · 12h · STORY (quadro 1 de 3) · Enquete Tática: contra quem joga melhor (T3) · sequência de 3
+Arquivos: D-S54-1.png
 
 Notas: A: ganhar o ponto rápido; B: fazer ele jogar mais uma bola. Resposta B: tirar o ritmo (altura, velocidade, fundo e no meio). Quadro 3 chama o reel das 19h45.
 
-== D-R31 · qui 31/12 19h45 · reel · RACKET · série tatica-30s-t3
+------------------------------------------------------------
+
+S08-D-S54.2-v1 · qui 31/12 · 12h · STORY (quadro 2 de 3) · Enquete Tática: contra quem joga melhor (T3) · sequência de 3
+Arquivos: D-S54-2.png
+
+Notas: A: ganhar o ponto rápido; B: fazer ele jogar mais uma bola. Resposta B: tirar o ritmo (altura, velocidade, fundo e no meio). Quadro 3 chama o reel das 19h45.
+
+------------------------------------------------------------
+
+S08-D-S54.3-v1 · qui 31/12 · 12h · STORY (quadro 3 de 3) · Enquete Tática: contra quem joga melhor (T3) · sequência de 3
+Arquivos: D-S54-3.png
+
+Notas: A: ganhar o ponto rápido; B: fazer ele jogar mais uma bola. Resposta B: tirar o ritmo (altura, velocidade, fundo e no meio). Quadro 3 chama o reel das 19h45.
+
+------------------------------------------------------------
+
+S08-D-R31-v2 · qui 31/12 · 19h45 · REEL · RACKET · Tática em 30 segundos (T3) · Ele joga melhor que você?
+Arquivos: D-R31.mp4, D-R31-capa.jpg, D-R31-capa45.jpg
+Áudio: Música de banco (Mixkit) já no vídeo, sem narração; entrada e saída suaves.
+
+LEGENDA
 Ele joga melhor que você? 🎾
 Quem joga melhor costuma gostar de ritmo: bola rápida e reta, na altura certa.
 Tire o ritmo dele: varie altura e velocidade e jogue fundo, no meio.
@@ -30,14 +76,36 @@ E você: arrisca ou espera a bola? Conta aqui 👇
 Seu estilo de jogo muda a raquete ideal. Teste grátis no link da bio.
 #tenis #tenisamador #taticadetenis #racketdna
 
-Notas: Molde aprovado do D-R30: gancho → o que ele quer (ritmo) → o que fazer (tirar o ritmo, fundo e no meio) → erro comum (arriscar a linha cedo) → pergunta + ponte. Sem voz; música Mixkit. 18,3 s.
+Notas: Molde aprovado do D-R30: gancho → o que ele quer (ritmo) → o que fazer (tirar o ritmo, fundo e no meio) → erro comum (arriscar a linha cedo) → pergunta + ponte. Sem voz; música Mixkit. 18,3 s. v2 (16/12): som novo (faixa Mixkit diferente), pedido do Gui na Mesa.
 
-== D-S55 · sex 01/01 12h · story · RUN · série run-dica-ritmo
-(story, sem legenda; postar os 3 quadros em sequência, no mesmo horário)
+------------------------------------------------------------
+
+S08-D-S55.1-v1 · sex 01/01 · 12h · STORY (quadro 1 de 3) · Enquete RUN: primeira corrida do ano, qual ritmo? · sequência de 3
+Arquivos: D-S55-1.png
 
 Notas: Escala de esforço de 1 a 10 desenhada. A: forte; B: leve, dá pra conversar. Resposta B com o teste da conversa. Sem promessa de saúde ou de lesão. Quadro 3 chama o reel das 19h45 + ponte RUN DNA.
 
-== D-R32 · sex 01/01 19h45 · reel · RUN · série run-dica-semana
+------------------------------------------------------------
+
+S08-D-S55.2-v1 · sex 01/01 · 12h · STORY (quadro 2 de 3) · Enquete RUN: primeira corrida do ano, qual ritmo? · sequência de 3
+Arquivos: D-S55-2.png
+
+Notas: Escala de esforço de 1 a 10 desenhada. A: forte; B: leve, dá pra conversar. Resposta B com o teste da conversa. Sem promessa de saúde ou de lesão. Quadro 3 chama o reel das 19h45 + ponte RUN DNA.
+
+------------------------------------------------------------
+
+S08-D-S55.3-v1 · sex 01/01 · 12h · STORY (quadro 3 de 3) · Enquete RUN: primeira corrida do ano, qual ritmo? · sequência de 3
+Arquivos: D-S55-3.png
+
+Notas: Escala de esforço de 1 a 10 desenhada. A: forte; B: leve, dá pra conversar. Resposta B com o teste da conversa. Sem promessa de saúde ou de lesão. Quadro 3 chama o reel das 19h45 + ponte RUN DNA.
+
+------------------------------------------------------------
+
+S08-D-R32-v1 · sex 01/01 · 19h45 · REEL · RUN · Dica de corrida · Primeira corrida do ano? Como dividir a semana
+Arquivos: D-R32.mp4, D-R32-capa.jpg, D-R32-capa45.jpg
+Áudio: Música de banco (Mixkit) já no vídeo, sem narração; entrada e saída suaves.
+
+LEGENDA
 Primeira corrida do ano? 🏃
 Comece leve: se dá pra falar frases inteiras correndo, o ritmo é leve.
 Muitos planos usam a regra 80/20: perto de 80% do tempo leve e o resto forte.
@@ -49,12 +117,33 @@ O RUN DNA mostra o tênis certo pro seu jeito de correr. Link na bio.
 
 Notas: Escala de esforço (ponteiro desce de 8 pra 3), semana com 3 leves + 1 forte, e o erro comum (4 treinos fortes). "80/20" dito como regra usada por muitos planos, não como número da marca. Sem promessa de lesão. 18,2 s, Mixkit.
 
-== D-S56 · sáb 02/01 12h · story · RACKET · série tatica-enquete-t5
-(story, sem legenda; postar os 3 quadros em sequência, no mesmo horário)
+------------------------------------------------------------
+
+S08-D-S56.1-v1 · sáb 02/01 · 12h · STORY (quadro 1 de 3) · Enquete Tática: cruzada ou paralela (T5) · sequência de 3
+Arquivos: D-S56-1.png
 
 Notas: Veio cruzada rápida e funda: A cruzada, B paralela. Resposta A (mudar a direção de bola rápida é onde mais se erra). Quadro 3 chama o carrossel D-C24 do dia.
 
-== D-C24 · sáb 02/01 12h30 · carrossel · RACKET · série tatica-30s-t5
+------------------------------------------------------------
+
+S08-D-S56.2-v1 · sáb 02/01 · 12h · STORY (quadro 2 de 3) · Enquete Tática: cruzada ou paralela (T5) · sequência de 3
+Arquivos: D-S56-2.png
+
+Notas: Veio cruzada rápida e funda: A cruzada, B paralela. Resposta A (mudar a direção de bola rápida é onde mais se erra). Quadro 3 chama o carrossel D-C24 do dia.
+
+------------------------------------------------------------
+
+S08-D-S56.3-v1 · sáb 02/01 · 12h · STORY (quadro 3 de 3) · Enquete Tática: cruzada ou paralela (T5) · sequência de 3
+Arquivos: D-S56-3.png
+
+Notas: Veio cruzada rápida e funda: A cruzada, B paralela. Resposta A (mudar a direção de bola rápida é onde mais se erra). Quadro 3 chama o carrossel D-C24 do dia.
+
+------------------------------------------------------------
+
+S08-D-C24-v1 · sáb 02/01 · 12h30 · CARROSSEL · RACKET · Tática em 30 segundos (T5) · Cruzada ou paralela? Guia salvável
+Arquivos: D-C24-1.png, D-C24-2.png, D-C24-3.png, D-C24-4.png, D-C24-5.png, D-C24-6.png, D-C24-7.png
+
+LEGENDA
 Cruzada ou paralela? 🎾
 A cruzada é a bola segura: mais quadra pra bola cair (25,2 m de canto a canto, contra 23,8 m na paralela) e ela passa pelo meio da rede, que é mais baixo.
 A paralela é mais curta e passa pela parte mais alta da rede. Use quando o adversário estiver fora da quadra.
@@ -66,12 +155,34 @@ Seu estilo de jogo muda a raquete ideal. Teste grátis no link da bio.
 
 Notas: Prova de conceito do carrossel salvável: um diagrama por quadro. Números conferidos nas medidas oficiais da ITF: rede com 91 cm no centro e 107 cm nos postes; canto a canto da quadra de simples 25,2 m (√(23,77² + 8,23²)) contra 23,8 m do comprimento. Quadro 6 = erro comum; quadro 7 = resumo + salvar + 1 linha de ponte pro teste.
 
-== D-S57 · dom 03/01 12h · story · RACKET · série ponte-equipamento-estilo
-(story, sem legenda; postar os 3 quadros em sequência, no mesmo horário)
+------------------------------------------------------------
+
+S08-D-S57.1-v1 · dom 03/01 · 12h · STORY (quadro 1 de 3) · Enquete: você joga no fundo ou na rede? (ponte equipamento) · sequência de 3
+Arquivos: D-S57-1.png
 
 Notas: Pilar B (ponte com o equipamento), em tom de tendência e sem desenho de raquete: no fundo pesa estabilidade e controle; na rede, equilíbrio mais perto do cabo vira mais rápido no voleio. Quadro 3: "183 raquetes medidas" (número da base do RACKET DNA, o mesmo dos ads).
 
-== D-R33 · dom 03/01 19h45 · reel · RACKET · série tatica-30s-t4
+------------------------------------------------------------
+
+S08-D-S57.2-v1 · dom 03/01 · 12h · STORY (quadro 2 de 3) · Enquete: você joga no fundo ou na rede? (ponte equipamento) · sequência de 3
+Arquivos: D-S57-2.png
+
+Notas: Pilar B (ponte com o equipamento), em tom de tendência e sem desenho de raquete: no fundo pesa estabilidade e controle; na rede, equilíbrio mais perto do cabo vira mais rápido no voleio. Quadro 3: "183 raquetes medidas" (número da base do RACKET DNA, o mesmo dos ads).
+
+------------------------------------------------------------
+
+S08-D-S57.3-v1 · dom 03/01 · 12h · STORY (quadro 3 de 3) · Enquete: você joga no fundo ou na rede? (ponte equipamento) · sequência de 3
+Arquivos: D-S57-3.png
+
+Notas: Pilar B (ponte com o equipamento), em tom de tendência e sem desenho de raquete: no fundo pesa estabilidade e controle; na rede, equilíbrio mais perto do cabo vira mais rápido no voleio. Quadro 3: "183 raquetes medidas" (número da base do RACKET DNA, o mesmo dos ads).
+
+------------------------------------------------------------
+
+S08-D-R33-v1 · dom 03/01 · 19h45 · REEL · RACKET · Tática em 30 segundos (T4) · Ele joga menos que você?
+Arquivos: D-R33.mp4, D-R33-capa.jpg, D-R33-capa45.jpg
+Áudio: Música de banco (Mixkit) já no vídeo, sem narração; entrada e saída suaves.
+
+LEGENDA
 Ele joga menos que você? 🎾
 Erro comum: querer ganhar com uma bola só. É assim que jogo ganho vira perdido.
 Jogue os seus padrões: pressione cedo, mova ele de um lado pro outro e termine quando a quadra abrir.
@@ -83,12 +194,34 @@ Seu estilo de jogo muda a raquete ideal. Teste grátis no link da bio.
 
 Notas: Erro comum primeiro (vencedor demais: fora e na rede) → padrões (1 cruzada, 2 paralela, 3 termina na quadra aberta) → dica de margem. 18,5 s, Mixkit.
 
-== D-S58 · seg 04/01 12h · story · RACKET · série tatica-enquete-t1
-(story, sem legenda; postar os 3 quadros em sequência, no mesmo horário)
+------------------------------------------------------------
+
+S08-D-S58.1-v1 · seg 04/01 · 12h · STORY (quadro 1 de 3) · Enquete Tática: sua bola saiu curta, e agora? (T1) · sequência de 3
+Arquivos: D-S58-1.png
 
 Notas: A: subo na rede; B: fico no fundo. Resposta B (bola curta sua dá tempo e ângulo pra passada ou lob). Quadro 3 chama o reel D-R30 das 19h45.
 
-== D-R30 · seg 04/01 19h45 · reel · RACKET · série tatica-30s-t1
+------------------------------------------------------------
+
+S08-D-S58.2-v1 · seg 04/01 · 12h · STORY (quadro 2 de 3) · Enquete Tática: sua bola saiu curta, e agora? (T1) · sequência de 3
+Arquivos: D-S58-2.png
+
+Notas: A: subo na rede; B: fico no fundo. Resposta B (bola curta sua dá tempo e ângulo pra passada ou lob). Quadro 3 chama o reel D-R30 das 19h45.
+
+------------------------------------------------------------
+
+S08-D-S58.3-v1 · seg 04/01 · 12h · STORY (quadro 3 de 3) · Enquete Tática: sua bola saiu curta, e agora? (T1) · sequência de 3
+Arquivos: D-S58-3.png
+
+Notas: A: subo na rede; B: fico no fundo. Resposta B (bola curta sua dá tempo e ângulo pra passada ou lob). Quadro 3 chama o reel D-R30 das 19h45.
+
+------------------------------------------------------------
+
+S08-D-R30-v2 · seg 04/01 · 19h45 · REEL · RACKET · Tática em 30 segundos (T1) · Subo na rede agora?
+Arquivos: D-R30.mp4, D-R30-capa.jpg, D-R30-capa45.jpg
+Áudio: Música de banco (Mixkit) já no vídeo, sem narração; entrada e saída suaves.
+
+LEGENDA
 Subo na rede agora? 🎾
 Suba depois de uma bola funda e forte sua, ou quando a resposta do adversário vier curta e fraca.
 Subir depois de uma bola curta sua dá tempo e ângulo pra ele passar ou encobrir você.
@@ -100,12 +233,33 @@ Seu estilo de jogo muda a raquete ideal. Teste grátis no link da bio.
 
 Notas: Prova de conceito da série nova (pedido do Gui via Growth, 16/12): o esporte primeiro, o teste só como ponte no fim. Quadra vista de cima em medidas oficiais, com a bola andando e setas; verde = boa decisão, vermelho = risco. Roteiro: gancho → quando subir (bola funda e forte sua + resposta curta) → erro comum (subir atrás de bola curta sua: passada ou lob) → dica (aproximar na paralela, ficar no meio dos ângulos) → pergunta pra comentário + 1 linha de ponte. Sem voz; música Mixkit. Sem equipamento desenhado, sem pessoa, sem marca. Se o estilo for aprovado, o S08 inteiro sai nesse molde.
 
-== D-S59 · ter 05/01 12h · story · SURF · série surf-dica-ler-o-mar
-(story, sem legenda; postar os 3 quadros em sequência, no mesmo horário)
+------------------------------------------------------------
+
+S08-D-S59.1-v1 · ter 05/01 · 12h · STORY (quadro 1 de 3) · Enquete SURF: chegou na praia, e agora? · sequência de 3
+Arquivos: D-S59-1.png
 
 Notas: Vista de cima do pico (onda, canal, areia). A: entra direto; B: olha o mar uns minutos. Resposta B: onde quebra, de quanto em quanto tempo vem a série e por onde se volta. Sem falar de prancha nem de volume.
 
-== D-C26 · ter 05/01 12h30 · carrossel · SURF · série surf-dica-prioridade
+------------------------------------------------------------
+
+S08-D-S59.2-v1 · ter 05/01 · 12h · STORY (quadro 2 de 3) · Enquete SURF: chegou na praia, e agora? · sequência de 3
+Arquivos: D-S59-2.png
+
+Notas: Vista de cima do pico (onda, canal, areia). A: entra direto; B: olha o mar uns minutos. Resposta B: onde quebra, de quanto em quanto tempo vem a série e por onde se volta. Sem falar de prancha nem de volume.
+
+------------------------------------------------------------
+
+S08-D-S59.3-v1 · ter 05/01 · 12h · STORY (quadro 3 de 3) · Enquete SURF: chegou na praia, e agora? · sequência de 3
+Arquivos: D-S59-3.png
+
+Notas: Vista de cima do pico (onda, canal, areia). A: entra direto; B: olha o mar uns minutos. Resposta B: onde quebra, de quanto em quanto tempo vem a série e por onde se volta. Sem falar de prancha nem de volume.
+
+------------------------------------------------------------
+
+S08-D-C26-v1 · ter 05/01 · 12h30 · CARROSSEL · SURF · Dica de surf · Quem tem a vez na onda? 5 regras do pico
+Arquivos: D-C26-1.png, D-C26-2.png, D-C26-3.png, D-C26-4.png, D-C26-5.png, D-C26-6.png, D-C26-7.png
+
+LEGENDA
 Quem tem a vez na onda? 🌊
 1. A vez é de quem está mais perto do pico. 2. Não rabeie: se alguém já está na onda, ela é dele.
 3. Não fure a fila pra ganhar a vez. 4. Volte pelo canal, onde a onda não quebra.
@@ -116,3 +270,6 @@ O SURF DNA calcula a prancha pro seu peso, o seu nível e o seu mar. Link na bio
 #surf #surfista #surfdna #regrasdosurf
 
 Notas: Etiqueta do pico, um diagrama por regra: preferência, rabeada, furar a fila, canal, segurar a prancha. Passou no filtro de duplo sentido (troquei "remar por dentro" e "quem está atrás"). Sem "volume".
+
+------------------------------------------------------------
+
