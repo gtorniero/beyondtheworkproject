@@ -97,6 +97,29 @@ ST = {
     week([(6.0, 'forte', 'FORTE'), (3.4, 'leve', 'LEVE'), (0, 'off', 'DESCANSO'), (6.0, 'forte', 'FORTE'), (3.4, 'leve', 'LEVE'), (0, 'off', ''), (0, 'off', '')], acc=RUN),
     'Depois de um dia forte, o normal é <b>um dia leve ou de folga</b>. O corpo costuma evoluir no descanso entre um treino forte e outro.',
     'Treino leve *também é treino.*'),
+ 'D-S63': lambda: story('D-S63', 'racket', 'ENQUETE · TÁTICA EM 30 SEGUNDOS',
+    'Ele está bem atrás da linha de base. *Você joga:*',
+    you(-1.1, 5.5) + P(25.5, 5.5, 'ADV.', W_) + LB(23.0, 3.9, 'LÁ ATRÁS', W_, .65),
+    ['Funda, de novo', 'Uma curtinha'], 1, 'B: *a curta.*',
+    you(-1.1, 5.5) + P(25.5, 5.5, 'ADV.', W_) + AR([(-.4, 5.5), (14.0, 4.2)], LIME, dashed=True) + LB(14.4, 3.3, 'CURTA', LIME, .7)
+      + AR([(24.8, 6.0), (16.2, 5.0)], W_, dashed=True, w=.12) + LB(21.0, 7.2, 'CORRE MUITO', W_, .62),
+    'Com ele lá atrás, <b>a curta costuma funcionar</b>: a bola morre antes de ele chegar. Com ele em cima da linha, é presente.',
+    'Variar a altura e o ritmo *também é tática.*'),
+ 'D-S64': lambda: story('D-S64', 'racket', 'ENQUETE · TÁTICA EM 30 SEGUNDOS',
+    'Perdeu dois games seguidos. *Você:*',
+    you(-1.1, 5.5) + adv(25.0, 5.5) + X(24.0, 0.6) + X(11.7, 3.0) + X(24.2, 10.4) + LB(12.0, 9.0, 'ERROS', RED, .7),
+    ['Muda tudo e arrisca mais', 'Volta pro básico'], 1, 'B: *volta pro básico.*',
+    you(-1.1, 5.5) + adv(25.0, 5.5) + Z(18.3, 3.4, 5.4, 4.2, GREEN, 'FUNDO E NO MEIO', lsize=.6) + AR([(-.4, 5.5), (21.0, 5.5)], LIME),
+    '<b>Primeiro saque dentro, bola funda no meio</b> e uma mudança de cada vez. Arriscar tudo de uma vez costuma aumentar o erro.',
+    'Cabeça fria *também ganha ponto.*'),
+ 'D-S65': lambda: story('D-S65', 'racket', 'ENQUETE · TÁTICA EM 30 SEGUNDOS',
+    'Break point a seu favor. *Você:*',
+    you(-1.1, 5.5) + adv(25.0, 5.5) + AR([(-.4, 5.5), (23.0, 1.5)], LIME, dashed=True) + LB(20.0, 0.95, 'NA LINHA?', LIME, .65),
+    ['Arrisca a linha', 'Bola dentro, com margem'], 1, 'B: *bola dentro.*',
+    you(-1.1, 5.5) + adv(25.0, 5.5) + f'<rect x="{C.NET + 1}" y="{C.SGL + 1}" width="{C.L - C.NET - 2}" height="{C.W - 2 * C.SGL - 2}" rx=".3" fill="{GREEN}" fill-opacity=".2" stroke="{GREEN}" stroke-width=".1" stroke-dasharray=".3 .2"/>'
+      + LB(17.8, 5.75, 'COM MARGEM', GREEN, .7) + AR([(-.4, 5.5), (21.0, 4.0)], LIME),
+    'No ponto importante, <b>quem erra menos costuma ganhar</b>. Coloque a bola em jogo e deixe ele ter que acertar.',
+    'O ponto importante *se joga com margem.*'),
 }
 
 # ======================= CARROSSÉIS =======================

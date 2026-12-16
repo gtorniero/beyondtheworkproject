@@ -86,6 +86,9 @@ NEW7 = [  # dia, data, hora, id, fmt, esp, título, série, substitui
  ('qui 24/12', '24/12/2026 (qui)', '12h', 'D-S61', 'story', 'SURF', 'Enquete SURF: em qual onda da série você entra? · sequência de 3', 'surf-dica-serie', 'D-S46'),
  ('seg 28/12', '28/12/2026 (seg)', '12h', 'D-S62', 'story', 'RUN', 'Enquete RUN: treinou forte ontem, e hoje? · sequência de 3', 'run-dica-descanso', 'D-S50'),
  ('seg 28/12', '28/12/2026 (seg)', '12h30', 'D-C27', 'carrossel', 'RACKET', 'Devolução de saque: onde ficar? (guia salvável)', 'guia-salvavel-devolucao', 'D-C23'),
+ ('sáb 26/12', '26/12/2026 (sáb)', '12h', 'D-S63', 'story', 'RACKET', 'Enquete Tática: ele está lá atrás, funda ou curta? · sequência de 3', 'tatica-enquete-curta', 'ALT:D-S48'),
+ ('dom 27/12', '27/12/2026 (dom)', '12h', 'D-S64', 'story', 'RACKET', 'Enquete Tática: perdeu dois games seguidos · sequência de 3', 'tatica-enquete-dois-games', 'ALT:D-S49'),
+ ('ter 29/12', '29/12/2026 (ter)', '12h', 'D-S65', 'story', 'RACKET', 'Enquete Tática: break point a seu favor · sequência de 3', 'tatica-enquete-ponto-importante', 'ALT:D-S51'),
 ]
 CAP27 = ('Devolução de saque: onde ficar? 🎾\nSaque forte: um passo atrás da linha. Saque fraco: um passo pra dentro.\nNa largura, fique no meio entre o saque no T e o aberto.\n'
          'Na dúvida, devolva fundo e no meio. Erro comum: querer o vencedor na devolução.\n\nSalve pro próximo jogo. E você: devolve atrás ou em cima da linha? 👇\n'
@@ -98,7 +101,9 @@ for dia, data, hora, pid, fmt, esp, tit, serie, sub in NEW7:
         files = [f'{pid}-{i}.png' for i in (1, 2, 3)]
         for f in files: shutil.copy(OUT / f, PK / 'S07/sportdna/stories')
         a += story_rows('S07', data, hora, pid, 1, tit, serie, files)
-        if f'S07-{pid}.1-v1' not in L: add += leg_story('S07', pid, 1, dia, hora, tit, f'No lugar do {sub} (reprovado na rodada 1). {STORY_NOTE}')
+        if sub.startswith('ALT:'):
+            for r in a[-3:]: r['observacao'] = f'sequência de 3, mesmo horário · alternativa ao {sub[4:]}: sai só um dos dois'
+        if f'S07-{pid}.1-v1' not in L: add += leg_story('S07', pid, 1, dia, hora, tit, (f'Alternativa ao {sub[4:]} (sem decisão na rodada 1): sai só um dos dois no horário. ' if sub.startswith('ALT:') else f'No lugar do {sub} (reprovado na rodada 1). ') + STORY_NOTE)
     else:
         files = [f'{pid}-{i}.png' for i in range(1, 8)]
         for f in files: shutil.copy(OUT / f, PK / 'S07/sportdna/carrosseis')

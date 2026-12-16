@@ -1,7 +1,7 @@
 {
  "pack": "S07",
  "liberadas": 10,
- "total": 106,
+ "total": 115,
  "pecas": [
   {
    "peca": "Q-C20",
@@ -1060,6 +1060,96 @@
    "formato": "carrossel",
    "dia": "seg 28/12",
    "hora": "12h30",
+   "liberado": false,
+   "status_mesa": "pendente"
+  },
+  {
+   "peca": "D-S63.1",
+   "versao": "S07-D-S63.1-v1",
+   "marca": "SPORT DNA",
+   "formato": "story",
+   "dia": "sáb 26/12",
+   "hora": "12h",
+   "liberado": false,
+   "status_mesa": "pendente"
+  },
+  {
+   "peca": "D-S63.2",
+   "versao": "S07-D-S63.2-v1",
+   "marca": "SPORT DNA",
+   "formato": "story",
+   "dia": "sáb 26/12",
+   "hora": "12h",
+   "liberado": false,
+   "status_mesa": "pendente"
+  },
+  {
+   "peca": "D-S63.3",
+   "versao": "S07-D-S63.3-v1",
+   "marca": "SPORT DNA",
+   "formato": "story",
+   "dia": "sáb 26/12",
+   "hora": "12h",
+   "liberado": false,
+   "status_mesa": "pendente"
+  },
+  {
+   "peca": "D-S64.1",
+   "versao": "S07-D-S64.1-v1",
+   "marca": "SPORT DNA",
+   "formato": "story",
+   "dia": "dom 27/12",
+   "hora": "12h",
+   "liberado": false,
+   "status_mesa": "pendente"
+  },
+  {
+   "peca": "D-S64.2",
+   "versao": "S07-D-S64.2-v1",
+   "marca": "SPORT DNA",
+   "formato": "story",
+   "dia": "dom 27/12",
+   "hora": "12h",
+   "liberado": false,
+   "status_mesa": "pendente"
+  },
+  {
+   "peca": "D-S64.3",
+   "versao": "S07-D-S64.3-v1",
+   "marca": "SPORT DNA",
+   "formato": "story",
+   "dia": "dom 27/12",
+   "hora": "12h",
+   "liberado": false,
+   "status_mesa": "pendente"
+  },
+  {
+   "peca": "D-S65.1",
+   "versao": "S07-D-S65.1-v1",
+   "marca": "SPORT DNA",
+   "formato": "story",
+   "dia": "ter 29/12",
+   "hora": "12h",
+   "liberado": false,
+   "status_mesa": "pendente"
+  },
+  {
+   "peca": "D-S65.2",
+   "versao": "S07-D-S65.2-v1",
+   "marca": "SPORT DNA",
+   "formato": "story",
+   "dia": "ter 29/12",
+   "hora": "12h",
+   "liberado": false,
+   "status_mesa": "pendente"
+  },
+  {
+   "peca": "D-S65.3",
+   "versao": "S07-D-S65.3-v1",
+   "marca": "SPORT DNA",
+   "formato": "story",
+   "dia": "ter 29/12",
+   "hora": "12h",
    "liberado": false,
    "status_mesa": "pendente"
   }
