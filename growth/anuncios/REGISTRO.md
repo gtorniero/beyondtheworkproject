@@ -15,3 +15,9 @@ O que quem opera as campanhas informou. O Claude só registra; não altera campa
   - Publicados DESLIGADOS, aguardando o Gui para ativar sem aumentar o orçamento: RK-02-v2 (120252067103930642), RK-04-v1 (120252067103940642), RK-06-v1 (120252067103950642) e RK-08-v2 (120252067103960642).
 - **RZ-03 e RZ-06:** o operador confirmou visualmente que estão sem preço.
 - **Biblioteca:** 35 imagens estão na biblioteca com outro nome, porque a Meta reaproveitou uma imagem idêntica já subida ou acrescentou "_105". Exemplos: o 1:1 do RZ-09 é "RZ09-1x1.png" e o do RZ-08 é "RZ08-1x1.png". A fila agora mostra o nome real e o hash.
+
+## 16/12/2026 · Growth (Claude) criou, pela API, a cópia diária da campanha de compra (tudo PAUSADO)
+- Pedido do Gui (16/12): duplicar a campanha que performa ("RACKET DNA | Compra | Escolher raquete", orçamento total R$ 1.285 até 31/12) com orçamento diário, para depois pausar a antiga.
+- Criado PAUSADO: campanha `120252564659410642` "RACKET DNA | Compra | Diário (cópia 16/12)" (OUTCOME_SALES, orçamento no conjunto), com 2 conjuntos: `120252564659550642` Brasil aberto · Reels+Stories · R$ 25/dia e `120252564659760642` Brasil · interesses de tênis · R$ 15/dia (mesma segmentação, pixel e exclusão de compradores 180d dos conjuntos originais).
+- Anúncios NÃO criados: a API recusou (subcode 1885183, "app em modo de desenvolvimento"). Falta o Gui colocar o app da Meta em modo público (developers.facebook.com → app → modo Live). Lista prevista: RK-20-A v1/v2 (oferta), RK-20-C v1/v2, RK-20-B no conjunto Reels; RK-02-v2, RK-02-v3 (dor), RK-19, RK-05-v1 no aberto. UTM `racket_diario_1612`.
+- Painel: SPORT DNA · Meta Ads (artifact https://claude.ai/artifact/Fzo2GEcbsBUJNSu13uYPXC), retrato de 16/11 a 15/12.
