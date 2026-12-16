@@ -66,3 +66,7 @@ O `postar.py` só publica uma peça se ela passar por todas estas travas:
 7. **Última checagem (20/11):** no feed, o perfil é lido de novo logo antes do `media_publish`. As rodadas rodam às 12h34 e às 19h49, depois do horário redondo em que o DOT agendava, para que um post dele já esteja visível na checagem.
 8. **Sem série repetida (22/11):** reel ou carrossel do mesmo grupo de `series.json` (mesma série, mesmo fundo ou mesmo esqueleto) só sai 30 dias depois do último que saiu da marca; na agenda, o primeiro do grupo ganha. O estúdio marca a série na coluna `serie` da agenda; peças antigas estão agrupadas em `series.json`.
 9. **Data mínima e Natal (22/11):** peça com `nao_antes` no STATUS.json não sai antes dessa data; em outubro e novembro, legenda ou título com Natal, Noel, ceia ou 🎄/🎅 fica bloqueado (Natal só a partir de 01/12).
+
+## Pendências operacionais
+
+- **16/12 · pares 26/12, 27/12 e 29/12 (SPORT DNA):** o Estúdio fez stories de tática D-S63 (26/12), D-S64 (27/12) e D-S65 (29/12) como alternativa aos stories do S07 do mesmo dia (D-S48, D-S49, D-S51). Regra combinada: **sai só um dos dois por dia**. Se o Gui aprovar os dois, publicar o de tática e pôr o do S07 em `segurar.json` (motivo "reserva: par do dia saiu em tática"). Conferir na checagem diária depois da próxima rodada da Mesa. D-S53 (30/12), D-S54 (31/12) e D-R31 v2 (31/12) seguem sem decisão na Mesa, não reprovados.
