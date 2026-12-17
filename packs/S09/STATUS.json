@@ -1,7 +1,7 @@
 {
  "pack": "S09",
  "liberadas": 15,
- "total": 28,
+ "total": 38,
  "pecas": [
   {
    "peca": "D-S67.1",
@@ -282,6 +282,106 @@
    "hora": "19h45",
    "liberado": true,
    "status_mesa": "aprovado (Mesa, 17/12)"
+  },
+  {
+   "peca": "D-S74.1",
+   "versao": "S09-D-S74.1-v1",
+   "marca": "SPORT DNA",
+   "formato": "story",
+   "dia": "qui 07/01",
+   "hora": "12h",
+   "liberado": false,
+   "status_mesa": "pendente"
+  },
+  {
+   "peca": "D-S74.2",
+   "versao": "S09-D-S74.2-v1",
+   "marca": "SPORT DNA",
+   "formato": "story",
+   "dia": "qui 07/01",
+   "hora": "12h",
+   "liberado": false,
+   "status_mesa": "pendente"
+  },
+  {
+   "peca": "D-S74.3",
+   "versao": "S09-D-S74.3-v1",
+   "marca": "SPORT DNA",
+   "formato": "story",
+   "dia": "qui 07/01",
+   "hora": "12h",
+   "liberado": false,
+   "status_mesa": "pendente"
+  },
+  {
+   "peca": "D-S75.1",
+   "versao": "S09-D-S75.1-v1",
+   "marca": "SPORT DNA",
+   "formato": "story",
+   "dia": "sex 08/01",
+   "hora": "12h",
+   "liberado": false,
+   "status_mesa": "pendente"
+  },
+  {
+   "peca": "D-S75.2",
+   "versao": "S09-D-S75.2-v1",
+   "marca": "SPORT DNA",
+   "formato": "story",
+   "dia": "sex 08/01",
+   "hora": "12h",
+   "liberado": false,
+   "status_mesa": "pendente"
+  },
+  {
+   "peca": "D-S75.3",
+   "versao": "S09-D-S75.3-v1",
+   "marca": "SPORT DNA",
+   "formato": "story",
+   "dia": "sex 08/01",
+   "hora": "12h",
+   "liberado": false,
+   "status_mesa": "pendente"
+  },
+  {
+   "peca": "D-C35",
+   "versao": "S09-D-C35-v1",
+   "marca": "SPORT DNA",
+   "formato": "carrossel",
+   "dia": "sex 08/01",
+   "hora": "12h30",
+   "liberado": false,
+   "status_mesa": "pendente"
+  },
+  {
+   "peca": "D-S76.1",
+   "versao": "S09-D-S76.1-v1",
+   "marca": "SPORT DNA",
+   "formato": "story",
+   "dia": "seg 11/01",
+   "hora": "12h",
+   "liberado": false,
+   "status_mesa": "pendente"
+  },
+  {
+   "peca": "D-S76.2",
+   "versao": "S09-D-S76.2-v1",
+   "marca": "SPORT DNA",
+   "formato": "story",
+   "dia": "seg 11/01",
+   "hora": "12h",
+   "liberado": false,
+   "status_mesa": "pendente"
+  },
+  {
+   "peca": "D-S76.3",
+   "versao": "S09-D-S76.3-v1",
+   "marca": "SPORT DNA",
+   "formato": "story",
+   "dia": "seg 11/01",
+   "hora": "12h",
+   "liberado": false,
+   "status_mesa": "pendente"
   }
  ]
 }

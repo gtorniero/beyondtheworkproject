@@ -1,6 +1,6 @@
 # ADC-RK-20-F-v1 · RACKET · Não compre antes do teste (estático 1:1)
 
-Versão: ADC-RK-20-F-v1 · SPORT DNA · APROVADO pelo Gui na Mesa em 17/12 (brief B2 do Growth, revisão semanal de 17/12). Só o formato principal vai pra Mesa; as outras dimensões saem depois da aprovação.
+Versão: ADC-RK-20-F-v1 · SPORT DNA · APROVADO pelo Gui na Mesa em 17/12 (brief B2 do Growth, revisão semanal de 17/12). Aprovado o 1:1, as outras dimensões foram geradas em 17/12 (noite) sem nova aprovação (regra de 15/11).
 
 - **Título:** Não compre antes do teste
 - **Botão do anúncio:** Saiba mais
@@ -22,3 +22,10 @@ Mesmo mote do RK-20-A, em estático 1:1 pra testar Feed contra Reels. Telas reai
 - `ADC-RK-20-F-v1_feed-1x1.png`: Feed 1:1 (formato principal)
 
 Nada foi enviado à conta de anúncios.
+
+## Formatos extras (17/12, noite; mesmas telas, recompostas)
+
+- `ADC-RK-20-F-v1_feed-4x5.png`: Feed 4:5
+- `ADC-RK-20-F-v1_stories-reels-9x16.png`: Stories e Reels 9:16 (texto e botão dentro das zonas seguras)
+- `ADC-RK-20-F-v1_busca-audience-1.91x1.png`: horizontal 1,91:1 (Audience Network, busca)
+As telas do DNA de jogo e do ranking são as mesmas capturas do 1:1 (recortadas do RK-20-D, que usa as mesmas).

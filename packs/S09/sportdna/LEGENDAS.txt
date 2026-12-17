@@ -277,3 +277,85 @@ Notas: Gancho → saque dele (abre no seu backhand) → devolução (um passo pr
 
 ------------------------------------------------------------
 
+S09-D-S74.1-v1 · qui 07/01 · 12h · STORY (quadro 1 de 3) · Enquete RUN: chegou a subida, você? · sequência de 3
+Arquivos: D-S74-1.png
+
+Notas: A: segura o mesmo ritmo; B: segura o esforço (passada mais curta, ritmo cai um pouco). Resposta B, com o perfil da subida desenhado. Sem promessa de saúde. Quadro 3 chama o carrossel das 12h30 (D-C30, aprovado).
+
+------------------------------------------------------------
+
+S09-D-S74.2-v1 · qui 07/01 · 12h · STORY (quadro 2 de 3) · Enquete RUN: chegou a subida, você? · sequência de 3
+Arquivos: D-S74-2.png
+
+Notas: A: segura o mesmo ritmo; B: segura o esforço (passada mais curta, ritmo cai um pouco). Resposta B, com o perfil da subida desenhado. Sem promessa de saúde. Quadro 3 chama o carrossel das 12h30 (D-C30, aprovado).
+
+------------------------------------------------------------
+
+S09-D-S74.3-v1 · qui 07/01 · 12h · STORY (quadro 3 de 3) · Enquete RUN: chegou a subida, você? · sequência de 3
+Arquivos: D-S74-3.png
+
+Notas: A: segura o mesmo ritmo; B: segura o esforço (passada mais curta, ritmo cai um pouco). Resposta B, com o perfil da subida desenhado. Sem promessa de saúde. Quadro 3 chama o carrossel das 12h30 (D-C30, aprovado).
+
+------------------------------------------------------------
+
+S09-D-S75.1-v1 · sex 08/01 · 12h · STORY (quadro 1 de 3) · Enquete Tática: ele subiu na rede, você? · sequência de 3
+Arquivos: D-S75-1.png
+
+Notas: A: tenta passar na força; B: joga baixa, nos pés dele. Resposta B (o voleio sai pra cima e a segunda bola é a passada ou o lob). Quadro 3 chama o carrossel das 12h30 (D-C35).
+
+------------------------------------------------------------
+
+S09-D-S75.2-v1 · sex 08/01 · 12h · STORY (quadro 2 de 3) · Enquete Tática: ele subiu na rede, você? · sequência de 3
+Arquivos: D-S75-2.png
+
+Notas: A: tenta passar na força; B: joga baixa, nos pés dele. Resposta B (o voleio sai pra cima e a segunda bola é a passada ou o lob). Quadro 3 chama o carrossel das 12h30 (D-C35).
+
+------------------------------------------------------------
+
+S09-D-S75.3-v1 · sex 08/01 · 12h · STORY (quadro 3 de 3) · Enquete Tática: ele subiu na rede, você? · sequência de 3
+Arquivos: D-S75-3.png
+
+Notas: A: tenta passar na força; B: joga baixa, nos pés dele. Resposta B (o voleio sai pra cima e a segunda bola é a passada ou o lob). Quadro 3 chama o carrossel das 12h30 (D-C35).
+
+------------------------------------------------------------
+
+S09-D-C35-v1 · sex 08/01 · 12h30 · CARROSSEL · RACKET · Tática em 30 segundos · Ele subiu na rede: 4 saídas (guia salvável)
+Arquivos: D-C35-1.png, D-C35-2.png, D-C35-3.png, D-C35-4.png, D-C35-5.png, D-C35-6.png, D-C35-7.png
+
+LEGENDA
+Ele subiu na rede: 4 saídas. 🎾
+1. Baixa nos pés: ele voleia pra cima e a próxima bola é sua.
+2. Cruzada curta, com ângulo.
+3. Lob, se ele colou na rede.
+4. Paralela, quando ele cobre a cruzada.
+Erro comum: tentar passar na força, na altura da cintura dele.
+
+Salve pro próximo jogo. Você passa ou dá lob? 👇
+Seu estilo de jogo muda a raquete ideal. Teste grátis no link da bio.
+#tenis #tenisamador #taticadetenis #passada #racketdna
+
+Notas: Guia salvável: baixa nos pés, cruzada curta, lob, paralela, erro comum (passar na força). Complementa o D-R36 (você sobe na rede) com o outro lado: ele subiu.
+
+------------------------------------------------------------
+
+S09-D-S76.1-v1 · seg 11/01 · 12h · STORY (quadro 1 de 3) · Enquete SURF: no drop, você olha pra onde? · sequência de 3
+Arquivos: D-S76-1.png
+
+Notas: A: pra base da onda; B: pra onde quer ir. Resposta B (o corpo vai pra onde o olhar vai). Sem prancha, sem volume; passou no filtro de duplo sentido. Quadro 3 chama o carrossel das 12h30 (D-C33, aprovado).
+
+------------------------------------------------------------
+
+S09-D-S76.2-v1 · seg 11/01 · 12h · STORY (quadro 2 de 3) · Enquete SURF: no drop, você olha pra onde? · sequência de 3
+Arquivos: D-S76-2.png
+
+Notas: A: pra base da onda; B: pra onde quer ir. Resposta B (o corpo vai pra onde o olhar vai). Sem prancha, sem volume; passou no filtro de duplo sentido. Quadro 3 chama o carrossel das 12h30 (D-C33, aprovado).
+
+------------------------------------------------------------
+
+S09-D-S76.3-v1 · seg 11/01 · 12h · STORY (quadro 3 de 3) · Enquete SURF: no drop, você olha pra onde? · sequência de 3
+Arquivos: D-S76-3.png
+
+Notas: A: pra base da onda; B: pra onde quer ir. Resposta B (o corpo vai pra onde o olhar vai). Sem prancha, sem volume; passou no filtro de duplo sentido. Quadro 3 chama o carrossel das 12h30 (D-C33, aprovado).
+
+------------------------------------------------------------
+

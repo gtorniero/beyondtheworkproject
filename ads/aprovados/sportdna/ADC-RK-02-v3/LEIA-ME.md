@@ -1,6 +1,6 @@
 # ADC-RK-02-v3 · RACKET · A raquete certa para o seu jogo e para o seu braço (números de hoje)
 
-Versão: ADC-RK-02-v3 · SPORT DNA · APROVADO pelo Gui na Mesa em 17/12 (brief B3 do Growth, revisão semanal de 17/12). Só o formato principal vai pra Mesa; as outras dimensões saem depois da aprovação.
+Versão: ADC-RK-02-v3 · SPORT DNA · APROVADO pelo Gui na Mesa em 17/12 (brief B3 do Growth, revisão semanal de 17/12). Aprovado o 9:16, as outras dimensões foram geradas em 17/12 (noite) sem nova aprovação (regra de 15/11), com os mesmos nomes do v2.
 
 - **Título:** As 10 raquetes do seu perfil
 - **Botão do anúncio:** Saiba mais
@@ -24,3 +24,9 @@ O brief pedia só copy nova sobre o mesmo vídeo, mas o vídeo do v2 (o que est�
 - `ADC-RK-02-v3_capa-9x16.jpg`: capa
 
 Nada foi enviado à conta de anúncios.
+
+## Formatos extras (17/12, noite; o mesmo motion recomposto, números de hoje)
+
+- `ADC-RK-02-v3_feed-4x5_hero.png` e `ADC-RK-02-v3_video-feed-4x5.mp4`: Feed 4:5 (estático e motion de 6 s, mudo)
+- `ADC-RK-02-v3_feed-coluna-1x1.png` e `ADC-RK-02-v3_video-feed-instream-1x1.mp4`: quadrado 1:1 (estático e motion)
+- `ADC-RK-02-v3_busca-audience-1.91x1.png`: horizontal 1,91:1

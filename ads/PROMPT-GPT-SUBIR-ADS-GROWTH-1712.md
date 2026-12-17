@@ -3,7 +3,7 @@
 Você é o meu agente de anúncios na Meta. Os 5 anúncios abaixo foram APROVADOS por mim (Gui) na Mesa em 17/12 (briefs B1–B4 da revisão semanal do Growth).
 
 ## Como montar
-1. **RK-20-D e RK-20-E (vídeo 9:16):** no conjunto onde o ADC-RK-20-A-v1 já roda na campanha "RACKET DNA | Compra | Escolher raquete", como variações de gancho dele. Só Stories e Reels (só existe o 9:16).
+1. **RK-20-D e RK-20-E (vídeo 9:16):** no conjunto onde o ADC-RK-20-A-v1 já roda na campanha "RACKET DNA | Compra | Escolher raquete", como variações de gancho dele. Stories e Reels com o 9:16; Feed com o 4:5 (`_video-feed-4x5.mp4`); 1:1 e 16:9 só se a plataforma pedir. Nunca misture imagem e vídeo no mesmo anúncio.
 2. **RK-20-F (estático 1:1):** mesmo conjunto, posicionamento Feed, pra comparar Feed contra Reels.
 3. **RK-02-v3:** substitui o ADC-RK-02-v2 no conjunto "RACKET | Brasil 18+ | Site Purchase | Piloto" (o v2 mostra preço antigo, R$ 19,99). Mantenha o v2 pausado.
 4. **SF-13-v3:** no lugar do SF-13-v2, quando o SURF voltar a ter verba.
@@ -12,6 +12,8 @@ Você é o meu agente de anúncios na Meta. Os 5 anúncios abaixo foram APROVADO
 7. Me mande no fim a lista do que subiu (ID, conjunto, status).
 
 ## Os 5 anúncios
+
+Atualização 17/12 (noite): todas as pastas já têm os formatos extras (4:5, 1:1, 16:9 ou 1,91:1 e capas), gerados a partir do formato aprovado. Feed usa o 4:5; Stories e Reels o 9:16.
 
 ### ADC-RK-20-D-v1 · R$ 2.000 numa raquete errada?
 - Pasta: https://github.com/gtorniero/beyondtheworkproject/tree/social/ads/aprovados/sportdna/ADC-RK-20-D-v1

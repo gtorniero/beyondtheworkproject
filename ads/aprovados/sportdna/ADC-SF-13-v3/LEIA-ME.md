@@ -1,6 +1,6 @@
 # ADC-SF-13-v3 · SURF · Sua prancha tem o volume certo? + oferta
 
-Versão: ADC-SF-13-v3 · SPORT DNA · APROVADO pelo Gui na Mesa em 17/12 (brief B4 do Growth, revisão semanal de 17/12). Só o formato principal vai pra Mesa; as outras dimensões saem depois da aprovação.
+Versão: ADC-SF-13-v3 · SPORT DNA · APROVADO pelo Gui na Mesa em 17/12 (brief B4 do Growth, revisão semanal de 17/12). Aprovado o 9:16, as outras dimensões foram geradas em 17/12 (noite) sem nova aprovação (regra de 15/11), a partir dos formatos do SF-13-v2 aprovado.
 
 - **Título:** O seu volume certo
 - **Botão do anúncio:** Saiba mais
@@ -23,3 +23,10 @@ O SF-13-v2 aprovado (13/12) com a oferta "Relatório R$ 19,99" na última cena (
 - `ADC-SF-13-v3_capa-9x16.jpg`: capa
 
 Nada foi enviado à conta de anúncios.
+
+## Formatos extras (17/12, noite; os formatos do SF-13-v2 + a oferta e o desfoque da legendinha do site)
+
+- `ADC-SF-13-v3_video-feed-4x5.mp4` e `ADC-SF-13-v3_capa-4x5.jpg`: Feed 4:5 (12 s, oferta entra aos 6 s, mesma música)
+- `ADC-SF-13-v3_video-feed-coluna-1x1.mp4` e `ADC-SF-13-v3_capa-1x1.jpg`: quadrado 1:1
+- Estáticos: `ADC-SF-13-v3_feed-4x5.png`, `ADC-SF-13-v3_feed-1x1.png`, `ADC-SF-13-v3_stories-reels-9x16.png`, `ADC-SF-13-v3_busca-audience-1.91x1.png` (oferta "Relatório R$ 19,99" em todos)
+Áudio conferido: 12 s de vídeo e de som nos três vídeos.
