@@ -1,6 +1,6 @@
 {
  "pack": "S07",
- "liberadas": 11,
+ "liberadas": 35,
  "total": 120,
  "pecas": [
   {
@@ -970,8 +970,8 @@
    "formato": "story",
    "dia": "ter 22/12",
    "hora": "12h",
-   "liberado": false,
-   "status_mesa": "pendente"
+   "liberado": true,
+   "status_mesa": "aprovado (rodada 1 do S07, Mesa, 16/12)"
   },
   {
    "peca": "D-S60.2",
@@ -980,8 +980,8 @@
    "formato": "story",
    "dia": "ter 22/12",
    "hora": "12h",
-   "liberado": false,
-   "status_mesa": "pendente"
+   "liberado": true,
+   "status_mesa": "aprovado (rodada 1 do S07, Mesa, 16/12)"
   },
   {
    "peca": "D-S60.3",
@@ -990,8 +990,8 @@
    "formato": "story",
    "dia": "ter 22/12",
    "hora": "12h",
-   "liberado": false,
-   "status_mesa": "pendente"
+   "liberado": true,
+   "status_mesa": "aprovado (rodada 1 do S07, Mesa, 16/12)"
   },
   {
    "peca": "D-S61.1",
@@ -1000,8 +1000,8 @@
    "formato": "story",
    "dia": "qui 24/12",
    "hora": "12h",
-   "liberado": false,
-   "status_mesa": "pendente"
+   "liberado": true,
+   "status_mesa": "aprovado (rodada 1 do S07, Mesa, 16/12)"
   },
   {
    "peca": "D-S61.2",
@@ -1010,8 +1010,8 @@
    "formato": "story",
    "dia": "qui 24/12",
    "hora": "12h",
-   "liberado": false,
-   "status_mesa": "pendente"
+   "liberado": true,
+   "status_mesa": "aprovado (rodada 1 do S07, Mesa, 16/12)"
   },
   {
    "peca": "D-S61.3",
@@ -1020,8 +1020,8 @@
    "formato": "story",
    "dia": "qui 24/12",
    "hora": "12h",
-   "liberado": false,
-   "status_mesa": "pendente"
+   "liberado": true,
+   "status_mesa": "aprovado (rodada 1 do S07, Mesa, 16/12)"
   },
   {
    "peca": "D-S62.1",
@@ -1030,8 +1030,8 @@
    "formato": "story",
    "dia": "seg 28/12",
    "hora": "12h",
-   "liberado": false,
-   "status_mesa": "pendente"
+   "liberado": true,
+   "status_mesa": "aprovado (rodada 1 do S07, Mesa, 16/12)"
   },
   {
    "peca": "D-S62.2",
@@ -1040,8 +1040,8 @@
    "formato": "story",
    "dia": "seg 28/12",
    "hora": "12h",
-   "liberado": false,
-   "status_mesa": "pendente"
+   "liberado": true,
+   "status_mesa": "aprovado (rodada 1 do S07, Mesa, 16/12)"
   },
   {
    "peca": "D-S62.3",
@@ -1050,8 +1050,8 @@
    "formato": "story",
    "dia": "seg 28/12",
    "hora": "12h",
-   "liberado": false,
-   "status_mesa": "pendente"
+   "liberado": true,
+   "status_mesa": "aprovado (rodada 1 do S07, Mesa, 16/12)"
   },
   {
    "peca": "D-C27",
@@ -1060,8 +1060,8 @@
    "formato": "carrossel",
    "dia": "seg 28/12",
    "hora": "12h30",
-   "liberado": false,
-   "status_mesa": "pendente"
+   "liberado": true,
+   "status_mesa": "aprovado (rodada 1 do S07, Mesa, 16/12)"
   },
   {
    "peca": "D-S63.1",
@@ -1070,8 +1070,8 @@
    "formato": "story",
    "dia": "sáb 26/12",
    "hora": "12h",
-   "liberado": false,
-   "status_mesa": "pendente"
+   "liberado": true,
+   "status_mesa": "aprovado (rodada 1 do S07, Mesa, 16/12)"
   },
   {
    "peca": "D-S63.2",
@@ -1080,8 +1080,8 @@
    "formato": "story",
    "dia": "sáb 26/12",
    "hora": "12h",
-   "liberado": false,
-   "status_mesa": "pendente"
+   "liberado": true,
+   "status_mesa": "aprovado (rodada 1 do S07, Mesa, 16/12)"
   },
   {
    "peca": "D-S63.3",
@@ -1090,8 +1090,8 @@
    "formato": "story",
    "dia": "sáb 26/12",
    "hora": "12h",
-   "liberado": false,
-   "status_mesa": "pendente"
+   "liberado": true,
+   "status_mesa": "aprovado (rodada 1 do S07, Mesa, 16/12)"
   },
   {
    "peca": "D-S64.1",
@@ -1100,8 +1100,8 @@
    "formato": "story",
    "dia": "dom 27/12",
    "hora": "12h",
-   "liberado": false,
-   "status_mesa": "pendente"
+   "liberado": true,
+   "status_mesa": "aprovado (rodada 1 do S07, Mesa, 16/12)"
   },
   {
    "peca": "D-S64.2",
@@ -1110,8 +1110,8 @@
    "formato": "story",
    "dia": "dom 27/12",
    "hora": "12h",
-   "liberado": false,
-   "status_mesa": "pendente"
+   "liberado": true,
+   "status_mesa": "aprovado (rodada 1 do S07, Mesa, 16/12)"
   },
   {
    "peca": "D-S64.3",
@@ -1120,8 +1120,8 @@
    "formato": "story",
    "dia": "dom 27/12",
    "hora": "12h",
-   "liberado": false,
-   "status_mesa": "pendente"
+   "liberado": true,
+   "status_mesa": "aprovado (rodada 1 do S07, Mesa, 16/12)"
   },
   {
    "peca": "D-S65.1",
@@ -1130,8 +1130,8 @@
    "formato": "story",
    "dia": "ter 29/12",
    "hora": "12h",
-   "liberado": false,
-   "status_mesa": "pendente"
+   "liberado": true,
+   "status_mesa": "aprovado (rodada 1 do S07, Mesa, 16/12)"
   },
   {
    "peca": "D-S65.2",
@@ -1140,8 +1140,8 @@
    "formato": "story",
    "dia": "ter 29/12",
    "hora": "12h",
-   "liberado": false,
-   "status_mesa": "pendente"
+   "liberado": true,
+   "status_mesa": "aprovado (rodada 1 do S07, Mesa, 16/12)"
   },
   {
    "peca": "D-S65.3",
@@ -1150,8 +1150,8 @@
    "formato": "story",
    "dia": "ter 29/12",
    "hora": "12h",
-   "liberado": false,
-   "status_mesa": "pendente"
+   "liberado": true,
+   "status_mesa": "aprovado (rodada 1 do S07, Mesa, 16/12)"
   },
   {
    "peca": "D-S66.1",
@@ -1160,8 +1160,8 @@
    "formato": "story",
    "dia": "dom 20/12",
    "hora": "12h",
-   "liberado": false,
-   "status_mesa": "pendente"
+   "liberado": true,
+   "status_mesa": "aprovado (rodada 1 do S07, Mesa, 16/12)"
   },
   {
    "peca": "D-S66.2",
@@ -1170,8 +1170,8 @@
    "formato": "story",
    "dia": "dom 20/12",
    "hora": "12h",
-   "liberado": false,
-   "status_mesa": "pendente"
+   "liberado": true,
+   "status_mesa": "aprovado (rodada 1 do S07, Mesa, 16/12)"
   },
   {
    "peca": "D-S66.3",
@@ -1180,8 +1180,8 @@
    "formato": "story",
    "dia": "dom 20/12",
    "hora": "12h",
-   "liberado": false,
-   "status_mesa": "pendente"
+   "liberado": true,
+   "status_mesa": "aprovado (rodada 1 do S07, Mesa, 16/12)"
   },
   {
    "peca": "D-C28",
@@ -1190,8 +1190,8 @@
    "formato": "carrossel",
    "dia": "dom 27/12",
    "hora": "12h30",
-   "liberado": false,
-   "status_mesa": "pendente"
+   "liberado": true,
+   "status_mesa": "aprovado (rodada 1 do S07, Mesa, 16/12)"
   },
   {
    "peca": "D-R34",
@@ -1200,8 +1200,8 @@
    "formato": "reel",
    "dia": "ter 29/12",
    "hora": "19h45",
-   "liberado": false,
-   "status_mesa": "pendente"
+   "liberado": true,
+   "status_mesa": "aprovado (rodada 1 do S07, Mesa, 16/12)"
   }
  ]
 }
