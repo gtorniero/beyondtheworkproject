@@ -1,6 +1,6 @@
 # ADC-RK-20-E-v1 · RACKET · Teste antes de comprar
 
-Versão: ADC-RK-20-E-v1 · SPORT DNA · aguardando aprovação na Mesa (brief B1b do Growth, revisão semanal de 17/12). Só o formato principal vai pra Mesa; as outras dimensões saem depois da aprovação.
+Versão: ADC-RK-20-E-v1 · SPORT DNA · APROVADO pelo Gui na Mesa em 17/12 (brief B1b do Growth, revisão semanal de 17/12). Só o formato principal vai pra Mesa; as outras dimensões saem depois da aprovação.
 
 - **Título:** Teste antes de comprar
 - **Botão do anúncio:** Saiba mais

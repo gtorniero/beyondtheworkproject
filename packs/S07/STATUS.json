@@ -1,6 +1,6 @@
 {
  "pack": "S07",
- "liberadas": 36,
+ "liberadas": 37,
  "total": 123,
  "pecas": [
   {
@@ -1230,8 +1230,8 @@
    "formato": "carrossel",
    "dia": "seg 21/12",
    "hora": "12h30",
-   "liberado": false,
-   "status_mesa": "pendente"
+   "liberado": true,
+   "status_mesa": "aprovado (Mesa, 17/12)"
   }
  ]
 }

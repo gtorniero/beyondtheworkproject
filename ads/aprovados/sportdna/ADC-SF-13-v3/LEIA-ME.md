@@ -1,6 +1,6 @@
 # ADC-SF-13-v3 · SURF · Sua prancha tem o volume certo? + oferta
 
-Versão: ADC-SF-13-v3 · SPORT DNA · aguardando aprovação na Mesa (brief B4 do Growth, revisão semanal de 17/12). Só o formato principal vai pra Mesa; as outras dimensões saem depois da aprovação.
+Versão: ADC-SF-13-v3 · SPORT DNA · APROVADO pelo Gui na Mesa em 17/12 (brief B4 do Growth, revisão semanal de 17/12). Só o formato principal vai pra Mesa; as outras dimensões saem depois da aprovação.
 
 - **Título:** O seu volume certo
 - **Botão do anúncio:** Saiba mais

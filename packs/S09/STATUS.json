@@ -1,6 +1,6 @@
 {
  "pack": "S09",
- "liberadas": 0,
+ "liberadas": 15,
  "total": 28,
  "pecas": [
   {
@@ -40,8 +40,8 @@
    "formato": "reel",
    "dia": "qua 06/01",
    "hora": "19h45",
-   "liberado": false,
-   "status_mesa": "pendente"
+   "liberado": true,
+   "status_mesa": "aprovado (Mesa, 17/12)"
   },
   {
    "peca": "D-S68.1",
@@ -51,7 +51,7 @@
    "dia": "qui 07/01",
    "hora": "12h",
    "liberado": false,
-   "status_mesa": "pendente"
+   "status_mesa": "reprovado (Mesa, 17/12, sem comentário)"
   },
   {
    "peca": "D-S68.2",
@@ -61,7 +61,7 @@
    "dia": "qui 07/01",
    "hora": "12h",
    "liberado": false,
-   "status_mesa": "pendente"
+   "status_mesa": "reprovado (Mesa, 17/12, sem comentário)"
   },
   {
    "peca": "D-S68.3",
@@ -71,7 +71,7 @@
    "dia": "qui 07/01",
    "hora": "12h",
    "liberado": false,
-   "status_mesa": "pendente"
+   "status_mesa": "reprovado (Mesa, 17/12, sem comentário)"
   },
   {
    "peca": "D-C30",
@@ -80,8 +80,8 @@
    "formato": "carrossel",
    "dia": "qui 07/01",
    "hora": "12h30",
-   "liberado": false,
-   "status_mesa": "pendente"
+   "liberado": true,
+   "status_mesa": "aprovado (Mesa, 17/12)"
   },
   {
    "peca": "D-S69.1",
@@ -91,7 +91,7 @@
    "dia": "sex 08/01",
    "hora": "12h",
    "liberado": false,
-   "status_mesa": "pendente"
+   "status_mesa": "reprovado (Mesa, 17/12, sem comentário)"
   },
   {
    "peca": "D-S69.2",
@@ -101,7 +101,7 @@
    "dia": "sex 08/01",
    "hora": "12h",
    "liberado": false,
-   "status_mesa": "pendente"
+   "status_mesa": "reprovado (Mesa, 17/12, sem comentário)"
   },
   {
    "peca": "D-S69.3",
@@ -111,7 +111,7 @@
    "dia": "sex 08/01",
    "hora": "12h",
    "liberado": false,
-   "status_mesa": "pendente"
+   "status_mesa": "reprovado (Mesa, 17/12, sem comentário)"
   },
   {
    "peca": "D-C31",
@@ -121,7 +121,7 @@
    "dia": "sex 08/01",
    "hora": "12h30",
    "liberado": false,
-   "status_mesa": "pendente"
+   "status_mesa": "reprovado (Mesa, 17/12, sem comentário)"
   },
   {
    "peca": "D-S70.1",
@@ -130,8 +130,8 @@
    "formato": "story",
    "dia": "sáb 09/01",
    "hora": "12h",
-   "liberado": false,
-   "status_mesa": "pendente"
+   "liberado": true,
+   "status_mesa": "aprovado (Mesa, 17/12)"
   },
   {
    "peca": "D-S70.2",
@@ -140,8 +140,8 @@
    "formato": "story",
    "dia": "sáb 09/01",
    "hora": "12h",
-   "liberado": false,
-   "status_mesa": "pendente"
+   "liberado": true,
+   "status_mesa": "aprovado (Mesa, 17/12)"
   },
   {
    "peca": "D-S70.3",
@@ -150,8 +150,8 @@
    "formato": "story",
    "dia": "sáb 09/01",
    "hora": "12h",
-   "liberado": false,
-   "status_mesa": "pendente"
+   "liberado": true,
+   "status_mesa": "aprovado (Mesa, 17/12)"
   },
   {
    "peca": "D-R37",
@@ -160,8 +160,8 @@
    "formato": "reel",
    "dia": "sáb 09/01",
    "hora": "19h45",
-   "liberado": false,
-   "status_mesa": "pendente"
+   "liberado": true,
+   "status_mesa": "aprovado (Mesa, 17/12)"
   },
   {
    "peca": "D-S71.1",
@@ -170,8 +170,8 @@
    "formato": "story",
    "dia": "dom 10/01",
    "hora": "12h",
-   "liberado": false,
-   "status_mesa": "pendente"
+   "liberado": true,
+   "status_mesa": "aprovado (Mesa, 17/12)"
   },
   {
    "peca": "D-S71.2",
@@ -180,8 +180,8 @@
    "formato": "story",
    "dia": "dom 10/01",
    "hora": "12h",
-   "liberado": false,
-   "status_mesa": "pendente"
+   "liberado": true,
+   "status_mesa": "aprovado (Mesa, 17/12)"
   },
   {
    "peca": "D-S71.3",
@@ -190,8 +190,8 @@
    "formato": "story",
    "dia": "dom 10/01",
    "hora": "12h",
-   "liberado": false,
-   "status_mesa": "pendente"
+   "liberado": true,
+   "status_mesa": "aprovado (Mesa, 17/12)"
   },
   {
    "peca": "D-C32",
@@ -200,8 +200,8 @@
    "formato": "carrossel",
    "dia": "dom 10/01",
    "hora": "12h30",
-   "liberado": false,
-   "status_mesa": "pendente"
+   "liberado": true,
+   "status_mesa": "aprovado (Mesa, 17/12)"
   },
   {
    "peca": "D-S72.1",
@@ -211,7 +211,7 @@
    "dia": "seg 11/01",
    "hora": "12h",
    "liberado": false,
-   "status_mesa": "pendente"
+   "status_mesa": "reprovado (Mesa, 17/12, sem comentário)"
   },
   {
    "peca": "D-S72.2",
@@ -221,7 +221,7 @@
    "dia": "seg 11/01",
    "hora": "12h",
    "liberado": false,
-   "status_mesa": "pendente"
+   "status_mesa": "reprovado (Mesa, 17/12, sem comentário)"
   },
   {
    "peca": "D-S72.3",
@@ -231,7 +231,7 @@
    "dia": "seg 11/01",
    "hora": "12h",
    "liberado": false,
-   "status_mesa": "pendente"
+   "status_mesa": "reprovado (Mesa, 17/12, sem comentário)"
   },
   {
    "peca": "D-C33",
@@ -240,8 +240,8 @@
    "formato": "carrossel",
    "dia": "seg 11/01",
    "hora": "12h30",
-   "liberado": false,
-   "status_mesa": "pendente"
+   "liberado": true,
+   "status_mesa": "aprovado (Mesa, 17/12)"
   },
   {
    "peca": "D-S73.1",
@@ -250,8 +250,8 @@
    "formato": "story",
    "dia": "ter 12/01",
    "hora": "12h",
-   "liberado": false,
-   "status_mesa": "pendente"
+   "liberado": true,
+   "status_mesa": "aprovado (Mesa, 17/12)"
   },
   {
    "peca": "D-S73.2",
@@ -260,8 +260,8 @@
    "formato": "story",
    "dia": "ter 12/01",
    "hora": "12h",
-   "liberado": false,
-   "status_mesa": "pendente"
+   "liberado": true,
+   "status_mesa": "aprovado (Mesa, 17/12)"
   },
   {
    "peca": "D-S73.3",
@@ -270,8 +270,8 @@
    "formato": "story",
    "dia": "ter 12/01",
    "hora": "12h",
-   "liberado": false,
-   "status_mesa": "pendente"
+   "liberado": true,
+   "status_mesa": "aprovado (Mesa, 17/12)"
   },
   {
    "peca": "D-R38",
@@ -280,8 +280,8 @@
    "formato": "reel",
    "dia": "ter 12/01",
    "hora": "19h45",
-   "liberado": false,
-   "status_mesa": "pendente"
+   "liberado": true,
+   "status_mesa": "aprovado (Mesa, 17/12)"
   }
  ]
 }

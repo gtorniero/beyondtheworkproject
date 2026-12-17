@@ -75,3 +75,7 @@ O reel D-R21 (S05, "Meio metro pede volume") foi apagado e banido. Em SURF e RAC
 ## Registro do Estúdio
 - 17/12: ADs dos briefs B1–B4 do Growth na Mesa v126, pendentes (`ads/em-aprovacao/sportdna/`: ADC-RK-20-D-v1, ADC-RK-20-E-v1, ADC-RK-20-F-v1, ADC-RK-02-v3, ADC-SF-13-v3). O relatório de hoje entrega "as 10 raquetes do seu perfil" (não 3); RK-20-A e RK-02-v2 no ar mostram a prévia e o preço antigos.
 - 17/12: S09 SPORT DNA (06–12/01) e D-C34 (seg 21/12, no lugar do D-R35 reprovado) pendentes na Mesa.
+- 17/12 (noite): Mesa limpa a pedido do Gui ("limpa tudo que tá em negativo"): saíram da Mesa os reprovados (D-R35, D-S68, D-S69, D-C31, D-S72 e os Q/R reprovados) e os pendentes de Retrozap/Quiddo do S07 (marcas pausadas). Nada foi apagado do repo; os STATUS seguem com liberado=false.
+- 17/12: aprovados na Mesa: D-C34 (S07 liberado) e S09 menos D-S68, D-S69, D-C31, D-S72 (reprovados sem comentário; ficam sem peça: story de 07/01, story e feed de 08/01, story de 11/01). D-S67 sem decisão.
+- 17/12: os 5 ADs dos briefs B1–B4 aprovados → ads/aprovados + `ads/PROMPT-GPT-SUBIR-ADS-GROWTH-1712.md`.
+- Visão de ADs por status (em aprovação, aprovados fora do ar, ativos na Meta e no Google Ads): https://claude.ai/artifact/RB4dUj7SZqq5PK1Vfv1Eqa (retrato de 17/12 18h31; o Estúdio atualiza quando pedido).

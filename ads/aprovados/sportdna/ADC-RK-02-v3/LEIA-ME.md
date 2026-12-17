@@ -1,6 +1,6 @@
 # ADC-RK-02-v3 · RACKET · A raquete certa para o seu jogo e para o seu braço (números de hoje)
 
-Versão: ADC-RK-02-v3 · SPORT DNA · aguardando aprovação na Mesa (brief B3 do Growth, revisão semanal de 17/12). Só o formato principal vai pra Mesa; as outras dimensões saem depois da aprovação.
+Versão: ADC-RK-02-v3 · SPORT DNA · APROVADO pelo Gui na Mesa em 17/12 (brief B3 do Growth, revisão semanal de 17/12). Só o formato principal vai pra Mesa; as outras dimensões saem depois da aprovação.
 
 - **Título:** As 10 raquetes do seu perfil
 - **Botão do anúncio:** Saiba mais

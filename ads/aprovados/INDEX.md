@@ -222,3 +222,8 @@ Cada pasta tem os arquivos nomeados por posicionamento e um LEIA-ME.md com copy,
 | sportdna | ADC-RK-46-S | v1 | atual | ADC-RK-46-S-v1 · No corredor da loja (sem preço) | https://github.com/gtorniero/beyondtheworkproject/tree/social/ads/aprovados/sportdna/ADC-RK-46-S-v1 |
 | sportdna | ADC-RK-47-P | v1 | atual | ADC-RK-47-P-v1 · A raquete que já está na bolsa (com preço) | https://github.com/gtorniero/beyondtheworkproject/tree/social/ads/aprovados/sportdna/ADC-RK-47-P-v1 |
 | sportdna | ADC-RK-47-S | v1 | atual | ADC-RK-47-S-v1 · A raquete que já está na bolsa (sem preço) | https://github.com/gtorniero/beyondtheworkproject/tree/social/ads/aprovados/sportdna/ADC-RK-47-S-v1 |
+| sportdna | ADC-RK-20-D | v1 | atual | ADC-RK-20-D-v1 · R$ 2.000 numa raquete errada? | https://github.com/gtorniero/beyondtheworkproject/tree/social/ads/aprovados/sportdna/ADC-RK-20-D-v1 |
+| sportdna | ADC-RK-20-E | v1 | atual | ADC-RK-20-E-v1 · Teste antes de comprar | https://github.com/gtorniero/beyondtheworkproject/tree/social/ads/aprovados/sportdna/ADC-RK-20-E-v1 |
+| sportdna | ADC-RK-20-F | v1 | atual | ADC-RK-20-F-v1 · Não compre antes do teste (estático 1:1) | https://github.com/gtorniero/beyondtheworkproject/tree/social/ads/aprovados/sportdna/ADC-RK-20-F-v1 |
+| sportdna | ADC-RK-02 | v3 | atual | ADC-RK-02-v3 · A raquete certa para o seu jogo e para o seu braço (números de hoje) | https://github.com/gtorniero/beyondtheworkproject/tree/social/ads/aprovados/sportdna/ADC-RK-02-v3 |
+| sportdna | ADC-SF-13 | v3 | atual | ADC-SF-13-v3 · Sua prancha tem o volume certo? + oferta | https://github.com/gtorniero/beyondtheworkproject/tree/social/ads/aprovados/sportdna/ADC-SF-13-v3 |
