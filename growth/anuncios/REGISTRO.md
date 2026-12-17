@@ -27,3 +27,8 @@ O que quem opera as campanhas informou. O Claude só registra; não altera campa
 - O Gui aprovou os 12 anúncios v3 (vídeos de 22,5 s com música, 6 estáticos). Arquivos em `ads/aprovados/sportdna/` no branch `social`; prompt pronto para o agente de anúncios em `ads/PROMPT-GPT-SUBIR-ADS-1712.md` (o Gui pediu "manda pro ChatGPT meter marcha").
 - Growth acrescentou as 12 linhas em `fila.csv` com status PAUSADO, conjunto sugerido "v3 · prévia nova · 17/12" na campanha de compra. Orçamento e ativação: só com ok do Gui. v1 e v2 nunca foram aprovadas: não usar.
 - Pela API daqui continua travado (app BTW Painel de Negócios em modo de desenvolvimento); quando destravar, o Growth sobe os mesmos 12 PAUSADOS se o ChatGPT ainda não tiver subido (conferir pelo nome `ADC-RK-NN-v3` antes, para não duplicar).
+
+## 17/12/2026 · "Compra do relatório" (RK-45/46/47, P e S) aprovados
+
+- O Gui aprovou os 6 anúncios do briefing de 16/12: ADC-RK-45-P/S-v1 (estático "A quadra decide"), ADC-RK-46-P/S-v1 (vídeo 15 s) e ADC-RK-47-P/S-v1 (vídeo 12 s). P = com preço, S = sem preço. Arquivos em `ads/aprovados/sportdna/`; prompt para o ChatGPT em `ads/PROMPT-GPT-SUBIR-ADS-RELATORIO-1712.md` (um par por vez contra o RK-20-A, CPA alvo R$ 15,62, verba e status para o Gui preencher).
+- Growth acrescentou as 6 linhas em `fila.csv` como PAUSADO. Ativação e verba só com ok do Gui.
