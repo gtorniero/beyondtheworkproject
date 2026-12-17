@@ -136,7 +136,7 @@ def story(pid, sport, label, q, d1, opts, win, ans, d2, body, bridge_head):
     f1 = (head(label) + f'<div class="a t" style="left:60px;right:60px;top:340px;font-size:80px">{hl(q)}</div>'
           f'<div class="a dg" style="left:60px;top:680px">{diag(sport, d1)}</div>'
           + ''.join(f'<div class="a opt" style="left:60px;right:60px;top:{1215 + k * 150}px"><i>{"AB"[k]}</i>{o}</div>' for k, o in enumerate(opts))
-          + '<div class="a m" style="left:0;right:0;top:1525px;text-align:center;font-size:26px;color:#A3A3A0">Manda A ou B na DM · a resposta no próximo story →</div>')
+          + '<div class="a m" style="left:0;right:0;top:1525px;text-align:center;font-size:26px;color:#A3A3A0">A resposta está no próximo story →</div>')
     f2 = (head('RESPOSTA') + f'<div class="a t" style="left:60px;right:60px;top:340px;font-size:96px">{hl(ans)}</div>'
           f'<div class="a dg" style="left:60px;top:640px">{diag(sport, d2)}</div>'
           f'<div class="a body" style="left:60px;right:60px;top:1170px">{body}</div>')
@@ -174,7 +174,7 @@ def carousel(pid, sport, slides):
                      f'<div class="a body" style="left:60px;top:1000px;width:960px;font-size:42px">{s["body"]}</div>')
         elif s['kind'] == 'texto':
             inner = (f'<div class="a tag" style="left:60px;top:150px;background:{s.get("tagc", acc)}">{s["tag"]}</div>'
-                     f'<div class="a" style="left:60px;top:250px;font-family:Syne;font-weight:800;font-size:220px;line-height:.9;color:{acc}">{s["big"]}</div>'
+                     f'<div class="a" style="left:60px;top:250px;font-family:Syne;font-weight:800;font-size:{s.get("bigfs", 220)}px;line-height:.9;color:{acc}">{s["big"]}</div>'
                      f'<div class="a t" style="left:60px;top:520px;width:960px;font-size:88px">{hl(s["title"])}</div>'
                      f'<div class="a body" style="left:60px;top:900px;width:960px;font-size:44px">{s["body"]}</div>')
         else:

@@ -120,6 +120,13 @@ ST = {
       + LB(17.8, 5.75, 'COM MARGEM', GREEN, .7) + AR([(-.4, 5.5), (21.0, 4.0)], LIME),
     'No ponto importante, <b>quem erra menos costuma ganhar</b>. Coloque a bola em jogo e deixe ele ter que acertar.',
     'O ponto importante *se joga com margem.*'),
+ 'D-S66': lambda: story('D-S66', 'racket', 'ENQUETE · TÁTICA EM 30 SEGUNDOS',
+    'Chegou na quadra. *Você:*',
+    you(-1.1, 5.5) + adv(25.0, 5.5) + LB(11.9, 9.0, 'PRIMEIRO PONTO?', W_, .7),
+    ['Já começa valendo', 'Bate bola 5 minutos antes'], 1, 'B: *bate bola antes.*',
+    you(-1.1, 5.5) + adv(25.0, 5.5) + AR([(-.4, 5.2), (21.5, 5.6)], LIME) + AR([(24.4, 6.0), (.8, 5.8)], W_, dashed=True) + LB(11.9, 3.4, 'BATE-BOLA NO MEIO', LIME, .7),
+    'Os primeiros games costumam sair melhores quando <b>você já achou o tempo da bola</b> antes de valer ponto. Começa no meio, devagar, e vai abrindo.',
+    'Entrar no ritmo *também é tática.*'),
 }
 
 # ======================= CARROSSÉIS =======================
@@ -163,9 +170,24 @@ CA = {
         body='Fique <b>no meio entre o saque no T e o aberto</b>. Assim você alcança os dois sem adivinhar.'),
    dict(kind='diag', tag='PRA ONDE DEVOLVER', title='Fundo *e no meio.*', d=P(24.8, 4.8, 'ADV.', W_) + Z(18.3, 3.4, 5.4, 4.2, GREEN, 'FUNDO E NO MEIO', lsize=.6) + AR([(-.4, 7.6), (21.0, 5.6)], LIME) + you(-0.9, 7.6),
         body='Na dúvida, <b>devolva fundo e no meio</b>: tira o ângulo de quem sacou e coloca a bola em jogo.'),
-   dict(kind='diag', tag='ERRO COMUM', tagc=RED, title='Querer o vencedor *na devolução.*', d=P(24.8, 4.8, 'ADV.', W_) + AR([(-.4, 7.6), (23.8, 10.4)], RED) + X(23.8, 10.4) + AR([(-.4, 7.6), (11.6, 1.6)], RED, head=False) + X(11.6, 1.6) + you(-0.9, 7.6),
+   dict(kind='diag', tag='ERRO COMUM', tagc=RED, title='Querer o winner *na devolução.*', d=P(24.8, 4.8, 'ADV.', W_) + AR([(-.4, 7.6), (23.8, 10.4)], RED) + X(23.8, 10.4) + AR([(-.4, 7.6), (11.6, 1.6)], RED, head=False) + X(11.6, 1.6) + you(-0.9, 7.6),
         body='A devolução começa o ponto, não termina. <b>Bola dentro primeiro</b>, ataque depois.'),
    dict(kind='fecho', title='Devolver bem já é meio caminho.', fs=104, qtop=600, q='E você: devolve atrás ou em cima da linha? Conta nos comentários.'),
+ ]),
+ 'D-C28': lambda: carousel('D-C28', 'racket', [
+   dict(kind='capa', title='Duplas: onde ficar e quem pega a bola.', fs=100, subtop=480, sub='Um diagrama por situação. Manda pro seu parceiro de dupla.',
+        d=P(-0.9, 7.6, 'VOCÊ', LIME) + P(8.6, 3.2, 'PARCEIRO', LIME) + P(24.8, 3.2, 'ADV.', W_) + P(15.2, 7.6, 'ADV.', W_)),
+   dict(kind='diag', tag='NO SAQUE', title='Um no fundo, *um na rede.*', d=P(-0.9, 7.6, 'SACA', LIME) + P(8.6, 3.2, 'NA REDE', LIME) + AR([(-.3, 7.6), (17.6, 2.6)], LIME, dashed=True) + P(24.8, 3.2, 'ADV.', W_) + P(15.2, 7.6, 'ADV.', W_),
+        body='Quem saca fica no fundo e o parceiro fica <b>na rede, do outro lado</b>. É a formação mais comum no tênis amador.'),
+   dict(kind='diag', tag='JUNTOS', title='Andem *como uma corda.*', d=P(4.0, 3.6, 'A', LIME) + P(4.0, 8.0, 'B', LIME) + '<line x1="4.6" y1="3.6" x2="4.6" y2="8.0" stroke="#DDF247" stroke-width=".12" stroke-dasharray=".3 .2"/>' + AR([(5.6, 3.0), (5.6, 1.0)], GREEN, w=.16) + AR([(5.6, 7.4), (5.6, 5.4)], GREEN, w=.16) + LB(8.6, 2.4, 'A BOLA FOI PRA CÁ', GREEN, .62),
+        body='Pensem como se estivessem <b>ligados por uma corda</b>: a bola foi pra um lado, os dois andam pra esse lado. Sem buraco no meio.'),
+   dict(kind='diag', tag='A BOLA DO MEIO', title='Combine *antes do jogo.*', d=P(4.0, 3.2, 'A', LIME) + P(4.0, 8.0, 'B', LIME) + AR([(23.0, 5.6), (5.4, 5.6)], W_, dashed=True) + LB(10.0, 6.8, 'QUEM PEGA?', W_, .7) + LB(4.0, 1.4, 'FOREHAND NO MEIO', GREEN, .55),
+        body='Uma regra comum: <b>pega quem está com o forehand no meio</b>. O que importa é combinar antes, pra ninguém ficar olhando o outro.'),
+   dict(kind='texto', tag='FALA!', big='MINHA!', bigfs=150, title='Quem vai, *avisa.*',
+        body='"Minha!", "Sua!", "Troca!". Uma palavra antes da bola chegar evita as duas raquetes no mesmo lugar e a bola passando no meio.'),
+   dict(kind='diag', tag='ERRO COMUM', tagc=RED, title='Ficar no meio *da quadra.*', d=Z(1.4, C.SGL - 1.37, 4.0, C.W, RED, 'TERRA DE NINGUÉM', lsize=.55, lpos=(3.4, 5.7)) + P(3.4, 3.4, 'A', LIME) + P(3.4, 7.6, 'B', LIME) + AR([(23.0, 6.0), (3.0, 9.2)], W_, dashed=True) + LB(13.0, 9.0, 'BOLA NO PÉ', W_, .62),
+        body='Entre a linha de saque e a de fundo, a bola costuma <b>cair no pé</b>. Ou rede, ou fundo: escolham e vão juntos.'),
+   dict(kind='fecho', title='Dupla boa joga junto.', fs=118, qtop=560, q='E você: joga mais simples ou duplas? Conta nos comentários.'),
  ]),
 }
 
@@ -228,7 +250,25 @@ def r32(only=None):  # RUN · primeira corrida do ano: como dividir a semana
     base0 = scale(None, acc=RUN)
     return reel('D-R32', 'run', (['Primeira corrida', '*do ano?*'], 128), base0, sc, ['Qual é o plano', '*pra 2027?*'], T, '830', 55, only, label='DICA DE CORRIDA')
 
-RE = {'D-R31': r31, 'D-R32': r32, 'D-R33': r33}
+def r34(only=None):  # T7 · lob: defesa ou ataque
+    S1, S2, S3, S4, T = 2.8, 7.4, 11.8, 15.2, 18.4
+    base0 = you(-1.1, 5.5, t0=.5) + adv(25.0, 5.5, t0=.65)
+    sc = [
+     (S1, S2, 'DEFESA', GREEN, ['Esticado?', '*Alto e fundo.*'], 'O lob alto e fundo <b>te dá tempo de voltar</b> pro meio da quadra.', S1 + 1.8,
+      P(13.4, 5.0, 'ADV.', W_) + AR([(-.2, 10.0), (22.2, 5.2)], LIME, dashed=True, t0=S1 + .3, dur=1.0) + BL([(-.2, 10.0), (22.2, 5.2)], S1 + .3, 1.0, r=.42)
+      + LB(16.0, 7.6, 'ALTO E FUNDO', LIME, .72, t0=S1 + 1.1)
+      + P(0, 0, 'VOCÊ', LIME, moves=[(S1, -0.6, 10.3), (S1 + 1.3, -0.6, 10.3), (S1 + 2.4, -1.0, 5.6)]) + LB(2.6, 8.2, 'VOLTA PRO MEIO', GREEN, .62, t0=S1 + 2.2)),
+     (S2, S3, 'ATAQUE', LIME, ['Ele colou na rede?', '*Por cima.*'], 'Lob mais baixo e rápido, <b>por cima do lado do backhand</b> dele.', S2 + 1.8,
+      you(-1.0, 5.5) + P(0, 0, 'ADV.', W_, moves=[(S2, 25.0, 5.5), (S2 + .8, 12.8, 5.4)])
+      + AR([(-.3, 5.5), (22.0, 8.6)], LIME, t0=S2 + 1.0, dur=.7) + BL([(-.3, 5.5), (22.0, 8.6)], S2 + 1.0, .7, r=.38) + LB(18.0, 10.4, 'POR CIMA DO BACKHAND', LIME, .62, t0=S2 + 1.6)),
+     (S3, S4, 'ERRO COMUM', RED, ['Lob curto', '*é smash dele.*'], 'Na dúvida, mire mais fundo: <b>a margem do lob é a profundidade</b>.', S3 + 1.6,
+      you(-1.0, 5.5) + P(0, 0, 'ADV.', W_, moves=[(S3, 12.8, 5.4), (S3 + .7, 15.0, 5.0)])
+      + AR([(-.3, 5.5), (15.0, 5.0)], RED, dashed=True, t0=S3 + .2, dur=.6) + LB(9.0, 4.2, 'CURTO', RED, .7, t0=S3 + .7)
+      + AR([(15.0, 5.0), (1.8, 9.0)], W_, t0=S3 + 1.0, dur=.35) + BL([(15.0, 5.0), (1.8, 9.0)], S3 + 1.0, .35) + LB(7.0, 9.9, 'SMASH', RED, .75, t0=S3 + 1.3)),
+    ]
+    return reel('D-R34', 'racket', (['Lob:', '*defesa ou ataque?*'], 120), base0, sc, ['Você usa', '*o lob?*'], T, '676', 0, only)
+
+RE = {'D-R31': r31, 'D-R32': r32, 'D-R33': r33, 'D-R34': r34}
 
 if __name__ == '__main__':
     what = sys.argv[1]; ids = sys.argv[2].split(',') if len(sys.argv) > 2 else None

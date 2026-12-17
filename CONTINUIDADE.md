@@ -63,4 +63,6 @@ O reel D-R21 (S05, "Meio metro pede volume") foi apagado e banido. Em SURF e RAC
 - Briefing: `growth/organico-sportdna-taticas-2026-12-16.md` (branch `claude/sweet-hypatia-43ca1s`).
 - **Gui na Mesa, 16/12:** as táticas também saem em carrossel ("vamos variar sempre posts de carrossel com essas táticas"): cada semana alterna reel e carrossel de tática. Trocar a música entre os reels (não repetir a mesma faixa Mixkit em sequência).
 - **Mesa, cards de AD e de conteúdo (Gui, 16/12, já pedido várias vezes):** cada peça e cada AD são aprovados numa tela só, sem rolar, e ao Aprovar/Não aprovar a Mesa pula na hora para a próxima. O card tem a altura da tela: mídia à esquerda, ficha no meio (rola por dentro) e Aprovar / Não aprovar / comentário fixos à direita. Não voltar ao card comprido.
+- **Sem "responde no direct" (Gui, 17/12):** nenhuma peça pede resposta por DM/direct ("Manda A ou B na DM", "responde no direct"). Enquete desenhada termina em "A resposta está no próximo story".
+- **Tênis: "winner", não "vencedor"** (Gui, 17/12), em arte, legenda e roteiro.
 - **Áudio dos vídeos:** conferir que o áudio vai até o fim (`ffprobe` mostra a duração de cada stream). Os ads RACKET v2 (16/12) saíram com o som parando no meio por causa da montagem; desde a v3 o áudio é gerado à parte e colado no vídeo pronto.

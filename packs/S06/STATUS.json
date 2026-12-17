@@ -871,7 +871,7 @@
    "dia": "dom 20/12",
    "hora": "12h",
    "liberado": false,
-   "status_mesa": "pendente"
+   "status_mesa": "reprovado (rodada 1 do S07, Mesa, 16/12)"
   },
   {
    "peca": "D-S42.2",
@@ -881,7 +881,7 @@
    "dia": "dom 20/12",
    "hora": "12h",
    "liberado": false,
-   "status_mesa": "pendente"
+   "status_mesa": "reprovado (rodada 1 do S07, Mesa, 16/12)"
   },
   {
    "peca": "D-S42.3",
@@ -891,7 +891,7 @@
    "dia": "dom 20/12",
    "hora": "12h",
    "liberado": false,
-   "status_mesa": "pendente"
+   "status_mesa": "reprovado (rodada 1 do S07, Mesa, 16/12)"
   },
   {
    "peca": "D-R23",

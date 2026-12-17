@@ -13,7 +13,7 @@ AUD = 'Música de banco (Mixkit) já no vídeo, sem narração; entrada e saída
 STORY_NOTE = 'Sequência de 3 sem adesivo: enquete desenhada → resposta → ponte pro teste. Estilo "Tática em 30 segundos" aprovado pelo Gui (16/12).'
 # decisões da Mesa (DB, coleção reviews, chave S07_<id>)
 DB = {}
-for f in glob.glob(str(SC / 'db/reviews/S07_*.json')):
+for f in glob.glob(str(SC / 'db2/reviews/S07_*.json')):
     d = json.load(open(f)); DB[Path(f).stem[4:]] = (d.get('status'), d.get('version'))
 def st_of(pid, ver):
     s, v = DB.get(pid, (None, None))
@@ -89,30 +89,48 @@ NEW7 = [  # dia, data, hora, id, fmt, esp, título, série, substitui
  ('sáb 26/12', '26/12/2026 (sáb)', '12h', 'D-S63', 'story', 'RACKET', 'Enquete Tática: ele está lá atrás, funda ou curta? · sequência de 3', 'tatica-enquete-curta', 'ALT:D-S48'),
  ('dom 27/12', '27/12/2026 (dom)', '12h', 'D-S64', 'story', 'RACKET', 'Enquete Tática: perdeu dois games seguidos · sequência de 3', 'tatica-enquete-dois-games', 'ALT:D-S49'),
  ('ter 29/12', '29/12/2026 (ter)', '12h', 'D-S65', 'story', 'RACKET', 'Enquete Tática: break point a seu favor · sequência de 3', 'tatica-enquete-ponto-importante', 'ALT:D-S51'),
+ ('dom 20/12', '20/12/2026 (dom)', '12h', 'D-S66', 'story', 'RACKET', 'Enquete Tática: chegou na quadra, e o aquecimento? · sequência de 3', 'tatica-enquete-aquecimento', 'D-S42'),
+ ('dom 27/12', '27/12/2026 (dom)', '12h30', 'D-C28', 'carrossel', 'RACKET', 'Duplas: onde ficar e quem pega a bola (guia salvável)', 'guia-salvavel-duplas', 'D-R28'),
+ ('ter 29/12', '29/12/2026 (ter)', '19h45', 'D-R34', 'reel', 'RACKET', 'Tática em 30 segundos · Lob: defesa ou ataque?', 'tatica-30s-lob', 'D-R29'),
 ]
+VER7 = {'D-S60': 2, 'D-S61': 2, 'D-S62': 2, 'D-S63': 2, 'D-S64': 2, 'D-S65': 2, 'D-C27': 2}
+CAPS = {'D-C28': ('Duplas: onde ficar e quem pega a bola. 🎾\nNo saque: um no fundo, um na rede. Andem juntos, como se estivessem ligados por uma corda.\n'
+  'A bola do meio: combinem antes. Uma regra comum: pega quem está com o forehand no meio.\nFala antes da bola chegar: "Minha!", "Sua!". Erro comum: ficar no meio da quadra, onde a bola cai no pé.\n\n'
+  'Manda pro seu parceiro de dupla. E você: joga mais simples ou duplas? 👇\nSeu estilo de jogo muda a raquete ideal. Teste grátis no link da bio.\n#tenis #tenisamador #duplas #taticadetenis #racketdna'),
+  'D-R34': ('Lob: defesa ou ataque? 🎾\nEsticado e fora da quadra? Lob alto e fundo: dá tempo de voltar pro meio.\nEle colou na rede? Lob de ataque, mais baixo e rápido, por cima do lado do backhand dele.\n'
+  'Erro comum: lob curto é smash dele. A margem do lob é a profundidade.\n\nE você: usa o lob? Conta aqui 👇\nSeu estilo de jogo muda a raquete ideal. Teste grátis no link da bio.\n#tenis #tenisamador #taticadetenis #lob #racketdna')}
+NOTES = {'D-C27': 'v2 (17/12): "winner" no lugar de "vencedor", pedido do Gui. Guia salvável: saque forte e fraco, largura, pra onde devolver, erro comum.',
+  'D-C28': 'No lugar do D-R28 (reprovado). Guia salvável de duplas, tática alternando com carrossel (pedido do Gui).',
+  'D-R34': 'No lugar do D-R29 (reprovado). Reel Tática em 30 segundos: lob de defesa e de ataque, erro comum. Mixkit sem voz, faixa diferente dos outros reels.'}
 CAP27 = ('Devolução de saque: onde ficar? 🎾\nSaque forte: um passo atrás da linha. Saque fraco: um passo pra dentro.\nNa largura, fique no meio entre o saque no T e o aberto.\n'
-         'Na dúvida, devolva fundo e no meio. Erro comum: querer o vencedor na devolução.\n\nSalve pro próximo jogo. E você: devolve atrás ou em cima da linha? 👇\n'
+         'Na dúvida, devolva fundo e no meio. Erro comum: querer o winner na devolução.\n\nSalve pro próximo jogo. E você: devolve atrás ou em cima da linha? 👇\n'
          'Seu estilo de jogo muda a raquete ideal. Teste grátis no link da bio.\n#tenis #tenisamador #taticadetenis #devolucao #racketdna')
 add = ''
 L = (PK / 'S07/sportdna/LEGENDAS.txt').read_text(encoding='utf-8')
 for dia, data, hora, pid, fmt, esp, tit, serie, sub in NEW7:
+    n = VER7.get(pid, 1)
     a = [r for r in a if not r['peca'].startswith(pid)]; s['pecas'] = [x for x in s['pecas'] if not x['peca'].startswith(pid)]
     if fmt == 'story':
         files = [f'{pid}-{i}.png' for i in (1, 2, 3)]
         for f in files: shutil.copy(OUT / f, PK / 'S07/sportdna/stories')
-        a += story_rows('S07', data, hora, pid, 1, tit, serie, files)
+        a += story_rows('S07', data, hora, pid, n, tit, serie, files)
         if sub.startswith('ALT:'):
             for r in a[-3:]: r['observacao'] = f'sequência de 3, mesmo horário · alternativa ao {sub[4:]}: sai só um dos dois'
-        if f'S07-{pid}.1-v1' not in L: add += leg_story('S07', pid, 1, dia, hora, tit, (f'Alternativa ao {sub[4:]} (sem decisão na rodada 1): sai só um dos dois no horário. ' if sub.startswith('ALT:') else f'No lugar do {sub} (reprovado na rodada 1). ') + STORY_NOTE)
-    else:
+        if f'S07-{pid}.1-v{n}' not in L: add += leg_story('S07', pid, n, dia, hora, tit, ('v2 (17/12): sem a linha "Manda A ou B na DM" (pedido do Gui). ' if n > 1 else '') + (f'Alternativa ao {sub[4:]} (sem decisão na rodada 1): sai só um dos dois no horário. ' if sub.startswith('ALT:') else f'No lugar do {sub} (reprovado na rodada 1). ') + STORY_NOTE)
+    elif fmt == 'carrossel':
         files = [f'{pid}-{i}.png' for i in range(1, 8)]
         for f in files: shutil.copy(OUT / f, PK / 'S07/sportdna/carrosseis')
-        a.append(dict(data=data, hora=hora, marca='SPORT DNA', formato='carrossel', peca=pid, versao=f'S07-{pid}-v1', onde='Instagram · carrossel', arquivos=', '.join(files),
+        a.append(dict(data=data, hora=hora, marca='SPORT DNA', formato='carrossel', peca=pid, versao=f'S07-{pid}-v{n}', onde='Instagram · carrossel', arquivos=', '.join(files),
                       links=' '.join(RAW + 'S07/sportdna/carrosseis/' + f for f in files), audio='', titulo=tit, como='postar.py', serie=serie, observacao='', quadro='', anterior=''))
-        if f'S07-{pid}-v1' not in L: add += leg_feed('S07', pid, 1, dia, hora, 'carrossel', esp, tit, ', '.join(files), CAP27,
-                                                      f'No lugar do {sub} (reprovado na rodada 1). Guia salvável da série Tática em 30 segundos: posição contra saque forte e fraco, na largura, pra onde devolver, erro comum. Regras em tom de tendência.', audio=False)
+        if f'S07-{pid}-v{n}' not in L: add += leg_feed('S07', pid, n, dia, hora, 'carrossel', esp, tit, ', '.join(files), CAPS.get(pid, CAP27), NOTES.get(pid, ''), audio=False)
+    else:
+        files = [f'{pid}.mp4', f'{pid}-capa.jpg', f'{pid}-capa45.jpg']
+        for f in files: shutil.copy(OUT / f, PK / 'S07/sportdna/reels')
+        a.append(dict(data=data, hora=hora, marca='SPORT DNA', formato='reel', peca=pid, versao=f'S07-{pid}-v{n}', onde='Instagram · reel', arquivos=', '.join(files),
+                      links=' '.join(RAW + 'S07/sportdna/reels/' + f for f in files), audio=AUD, titulo=tit, como='postar.py', serie=serie, observacao='', quadro='', anterior=''))
+        if f'S07-{pid}-v{n}' not in L: add += leg_feed('S07', pid, n, dia, hora, 'reel', esp, tit, ', '.join(files), CAPS[pid], NOTES.get(pid, ''))
     shutil.copy(OUT / f'{pid}.html', PK / 'S07/sportdna/editaveis')
-    s['pecas'] += st_rows('S07', dia, hora, pid, 1, fmt, f'S07-{pid}-v1')
+    s['pecas'] += st_rows('S07', dia, hora, pid, n, fmt, f'S07-{pid}-v{n}')
 a.sort(key=lambda r: (r['data'][6:10], r['data'][3:5], r['data'][:2], r['hora'].zfill(5)))
 wr('S07', a, s)
 if add: (PK / 'S07/sportdna/LEGENDAS.txt').write_text(L.rstrip('\n') + '\n\n' + '-' * 60 + '\n\n' + add, encoding='utf-8')
@@ -121,7 +139,7 @@ if add: (PK / 'S07/sportdna/LEGENDAS.txt').write_text(L.rstrip('\n') + '\n\n' + 
 src = (H / 'pack.py').read_text(); src = src[:src.rindex('\nmain()')]
 ns = {'__file__': str(H / 'pack.py')}; exec(src, ns); P, DAYS = ns['P'], ns['DAYS']
 man = {x['id']: x for x in json.loads(re.search(r'<script id="manifest" type="application/json">(.*?)</script>', (SC / 'mesa/index.html').read_text(), re.S).group(1))['pieces']}
-VER = {'D-R30': 2, 'D-R31': 2}
+VER = {'D-R30': 2, 'D-R31': 2, **{f'D-S5{i}': 2 for i in range(3, 10)}}
 a, s = rd('S08')
 for r in a:
     pid = r['peca'].split('.')[0]
@@ -131,12 +149,13 @@ for day, pid, fmt, slot, esp, tit, serie, cap, notes in P:
     dia = DAYS[day][0]; n = VER.get(pid, 1); mp = man.get(pid, {})
     s['pecas'] += st_rows('S08', dia, slot, pid, n, fmt, f'S08-{pid}-v{n}')
     if fmt == 'story':
-        leg.append(leg_story('S08', pid, n, dia, slot, tit, notes or STORY_NOTE))
+        leg.append(leg_story('S08', pid, n, dia, slot, tit, ('v2 (17/12): sem a linha "Manda A ou B na DM" (pedido do Gui). ' if n > 1 else '') + (notes or STORY_NOTE)))
     else:
         arqs = ', '.join(f'{pid}-{i}.png' for i in range(1, 8)) if fmt == 'carrossel' else f'{pid}.mp4, {pid}-capa.jpg, {pid}-capa45.jpg'
         leg.append(leg_feed('S08', pid, n, dia, slot, fmt, esp, tit, arqs, cap or mp.get('caption', ''), (notes or mp.get('notes', '')) + (' v2 (16/12): som novo (faixa Mixkit diferente), pedido do Gui na Mesa.' if pid == 'D-R31' else ''), audio=(fmt == 'reel')))
 wr('S08', a, s)
 (PK / 'S08/sportdna/LEGENDAS.txt').write_text(''.join(leg), encoding='utf-8')
+[shutil.copy(OUT / f'D-S5{i}-{k}.png', PK / 'S08/sportdna/stories') for i in range(3, 10) for k in (1, 2, 3)]; [shutil.copy(OUT / f'D-S5{i}.html', PK / 'S08/sportdna/editaveis') for i in range(3, 10)]
 shutil.copy(OUT / 'D-R31.mp4', PK / 'S08/sportdna/reels'); shutil.copy(OUT / 'D-R31-capa.jpg', PK / 'S08/sportdna/reels'); shutil.copy(OUT / 'D-R31-capa45.jpg', PK / 'S08/sportdna/reels')
 for pk in ('S06', 'S07', 'S08'):
     s = json.load(open(PK / pk / 'STATUS.json')); print(pk, 'liberadas', s['liberadas'], 'de', s['total'])

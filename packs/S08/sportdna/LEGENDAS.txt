@@ -3,24 +3,24 @@ Reels: 1080×1920, 30 fps, H.264, música de banco (Mixkit) sem narração. Feed
 
 ------------------------------------------------------------
 
-S08-D-S53.1-v1 · qua 30/12 · 12h · STORY (quadro 1 de 3) · Enquete Tática: o próximo saque (T2) · sequência de 3
+S08-D-S53.1-v2 · qua 30/12 · 12h · STORY (quadro 1 de 3) · Enquete Tática: o próximo saque (T2) · sequência de 3
 Arquivos: D-S53-1.png
 
-Notas: Quadro 1: cenário na quadra + enquete A/B desenhada (A: aberto de novo, B: no T ou no corpo). Quadro 2: resposta + regra (variar o lugar). Quadro 3: ponte pro carrossel do dia e pro teste.
+Notas: v2 (17/12): sem a linha "Manda A ou B na DM" (pedido do Gui). Quadro 1: cenário na quadra + enquete A/B desenhada (A: aberto de novo, B: no T ou no corpo). Quadro 2: resposta + regra (variar o lugar). Quadro 3: ponte pro carrossel do dia e pro teste.
 
 ------------------------------------------------------------
 
-S08-D-S53.2-v1 · qua 30/12 · 12h · STORY (quadro 2 de 3) · Enquete Tática: o próximo saque (T2) · sequência de 3
+S08-D-S53.2-v2 · qua 30/12 · 12h · STORY (quadro 2 de 3) · Enquete Tática: o próximo saque (T2) · sequência de 3
 Arquivos: D-S53-2.png
 
-Notas: Quadro 1: cenário na quadra + enquete A/B desenhada (A: aberto de novo, B: no T ou no corpo). Quadro 2: resposta + regra (variar o lugar). Quadro 3: ponte pro carrossel do dia e pro teste.
+Notas: v2 (17/12): sem a linha "Manda A ou B na DM" (pedido do Gui). Quadro 1: cenário na quadra + enquete A/B desenhada (A: aberto de novo, B: no T ou no corpo). Quadro 2: resposta + regra (variar o lugar). Quadro 3: ponte pro carrossel do dia e pro teste.
 
 ------------------------------------------------------------
 
-S08-D-S53.3-v1 · qua 30/12 · 12h · STORY (quadro 3 de 3) · Enquete Tática: o próximo saque (T2) · sequência de 3
+S08-D-S53.3-v2 · qua 30/12 · 12h · STORY (quadro 3 de 3) · Enquete Tática: o próximo saque (T2) · sequência de 3
 Arquivos: D-S53-3.png
 
-Notas: Quadro 1: cenário na quadra + enquete A/B desenhada (A: aberto de novo, B: no T ou no corpo). Quadro 2: resposta + regra (variar o lugar). Quadro 3: ponte pro carrossel do dia e pro teste.
+Notas: v2 (17/12): sem a linha "Manda A ou B na DM" (pedido do Gui). Quadro 1: cenário na quadra + enquete A/B desenhada (A: aberto de novo, B: no T ou no corpo). Quadro 2: resposta + regra (variar o lugar). Quadro 3: ponte pro carrossel do dia e pro teste.
 
 ------------------------------------------------------------
 
@@ -41,24 +41,24 @@ Notas: Guia salvável, um diagrama por quadro: T, corpo, aberto, quando variar, 
 
 ------------------------------------------------------------
 
-S08-D-S54.1-v1 · qui 31/12 · 12h · STORY (quadro 1 de 3) · Enquete Tática: contra quem joga melhor (T3) · sequência de 3
+S08-D-S54.1-v2 · qui 31/12 · 12h · STORY (quadro 1 de 3) · Enquete Tática: contra quem joga melhor (T3) · sequência de 3
 Arquivos: D-S54-1.png
 
-Notas: A: ganhar o ponto rápido; B: fazer ele jogar mais uma bola. Resposta B: tirar o ritmo (altura, velocidade, fundo e no meio). Quadro 3 chama o reel das 19h45.
+Notas: v2 (17/12): sem a linha "Manda A ou B na DM" (pedido do Gui). A: ganhar o ponto rápido; B: fazer ele jogar mais uma bola. Resposta B: tirar o ritmo (altura, velocidade, fundo e no meio). Quadro 3 chama o reel das 19h45.
 
 ------------------------------------------------------------
 
-S08-D-S54.2-v1 · qui 31/12 · 12h · STORY (quadro 2 de 3) · Enquete Tática: contra quem joga melhor (T3) · sequência de 3
+S08-D-S54.2-v2 · qui 31/12 · 12h · STORY (quadro 2 de 3) · Enquete Tática: contra quem joga melhor (T3) · sequência de 3
 Arquivos: D-S54-2.png
 
-Notas: A: ganhar o ponto rápido; B: fazer ele jogar mais uma bola. Resposta B: tirar o ritmo (altura, velocidade, fundo e no meio). Quadro 3 chama o reel das 19h45.
+Notas: v2 (17/12): sem a linha "Manda A ou B na DM" (pedido do Gui). A: ganhar o ponto rápido; B: fazer ele jogar mais uma bola. Resposta B: tirar o ritmo (altura, velocidade, fundo e no meio). Quadro 3 chama o reel das 19h45.
 
 ------------------------------------------------------------
 
-S08-D-S54.3-v1 · qui 31/12 · 12h · STORY (quadro 3 de 3) · Enquete Tática: contra quem joga melhor (T3) · sequência de 3
+S08-D-S54.3-v2 · qui 31/12 · 12h · STORY (quadro 3 de 3) · Enquete Tática: contra quem joga melhor (T3) · sequência de 3
 Arquivos: D-S54-3.png
 
-Notas: A: ganhar o ponto rápido; B: fazer ele jogar mais uma bola. Resposta B: tirar o ritmo (altura, velocidade, fundo e no meio). Quadro 3 chama o reel das 19h45.
+Notas: v2 (17/12): sem a linha "Manda A ou B na DM" (pedido do Gui). A: ganhar o ponto rápido; B: fazer ele jogar mais uma bola. Resposta B: tirar o ritmo (altura, velocidade, fundo e no meio). Quadro 3 chama o reel das 19h45.
 
 ------------------------------------------------------------
 
@@ -80,24 +80,24 @@ Notas: Molde aprovado do D-R30: gancho → o que ele quer (ritmo) → o que faze
 
 ------------------------------------------------------------
 
-S08-D-S55.1-v1 · sex 01/01 · 12h · STORY (quadro 1 de 3) · Enquete RUN: primeira corrida do ano, qual ritmo? · sequência de 3
+S08-D-S55.1-v2 · sex 01/01 · 12h · STORY (quadro 1 de 3) · Enquete RUN: primeira corrida do ano, qual ritmo? · sequência de 3
 Arquivos: D-S55-1.png
 
-Notas: Escala de esforço de 1 a 10 desenhada. A: forte; B: leve, dá pra conversar. Resposta B com o teste da conversa. Sem promessa de saúde ou de lesão. Quadro 3 chama o reel das 19h45 + ponte RUN DNA.
+Notas: v2 (17/12): sem a linha "Manda A ou B na DM" (pedido do Gui). Escala de esforço de 1 a 10 desenhada. A: forte; B: leve, dá pra conversar. Resposta B com o teste da conversa. Sem promessa de saúde ou de lesão. Quadro 3 chama o reel das 19h45 + ponte RUN DNA.
 
 ------------------------------------------------------------
 
-S08-D-S55.2-v1 · sex 01/01 · 12h · STORY (quadro 2 de 3) · Enquete RUN: primeira corrida do ano, qual ritmo? · sequência de 3
+S08-D-S55.2-v2 · sex 01/01 · 12h · STORY (quadro 2 de 3) · Enquete RUN: primeira corrida do ano, qual ritmo? · sequência de 3
 Arquivos: D-S55-2.png
 
-Notas: Escala de esforço de 1 a 10 desenhada. A: forte; B: leve, dá pra conversar. Resposta B com o teste da conversa. Sem promessa de saúde ou de lesão. Quadro 3 chama o reel das 19h45 + ponte RUN DNA.
+Notas: v2 (17/12): sem a linha "Manda A ou B na DM" (pedido do Gui). Escala de esforço de 1 a 10 desenhada. A: forte; B: leve, dá pra conversar. Resposta B com o teste da conversa. Sem promessa de saúde ou de lesão. Quadro 3 chama o reel das 19h45 + ponte RUN DNA.
 
 ------------------------------------------------------------
 
-S08-D-S55.3-v1 · sex 01/01 · 12h · STORY (quadro 3 de 3) · Enquete RUN: primeira corrida do ano, qual ritmo? · sequência de 3
+S08-D-S55.3-v2 · sex 01/01 · 12h · STORY (quadro 3 de 3) · Enquete RUN: primeira corrida do ano, qual ritmo? · sequência de 3
 Arquivos: D-S55-3.png
 
-Notas: Escala de esforço de 1 a 10 desenhada. A: forte; B: leve, dá pra conversar. Resposta B com o teste da conversa. Sem promessa de saúde ou de lesão. Quadro 3 chama o reel das 19h45 + ponte RUN DNA.
+Notas: v2 (17/12): sem a linha "Manda A ou B na DM" (pedido do Gui). Escala de esforço de 1 a 10 desenhada. A: forte; B: leve, dá pra conversar. Resposta B com o teste da conversa. Sem promessa de saúde ou de lesão. Quadro 3 chama o reel das 19h45 + ponte RUN DNA.
 
 ------------------------------------------------------------
 
@@ -119,24 +119,24 @@ Notas: Escala de esforço (ponteiro desce de 8 pra 3), semana com 3 leves + 1 fo
 
 ------------------------------------------------------------
 
-S08-D-S56.1-v1 · sáb 02/01 · 12h · STORY (quadro 1 de 3) · Enquete Tática: cruzada ou paralela (T5) · sequência de 3
+S08-D-S56.1-v2 · sáb 02/01 · 12h · STORY (quadro 1 de 3) · Enquete Tática: cruzada ou paralela (T5) · sequência de 3
 Arquivos: D-S56-1.png
 
-Notas: Veio cruzada rápida e funda: A cruzada, B paralela. Resposta A (mudar a direção de bola rápida é onde mais se erra). Quadro 3 chama o carrossel D-C24 do dia.
+Notas: v2 (17/12): sem a linha "Manda A ou B na DM" (pedido do Gui). Veio cruzada rápida e funda: A cruzada, B paralela. Resposta A (mudar a direção de bola rápida é onde mais se erra). Quadro 3 chama o carrossel D-C24 do dia.
 
 ------------------------------------------------------------
 
-S08-D-S56.2-v1 · sáb 02/01 · 12h · STORY (quadro 2 de 3) · Enquete Tática: cruzada ou paralela (T5) · sequência de 3
+S08-D-S56.2-v2 · sáb 02/01 · 12h · STORY (quadro 2 de 3) · Enquete Tática: cruzada ou paralela (T5) · sequência de 3
 Arquivos: D-S56-2.png
 
-Notas: Veio cruzada rápida e funda: A cruzada, B paralela. Resposta A (mudar a direção de bola rápida é onde mais se erra). Quadro 3 chama o carrossel D-C24 do dia.
+Notas: v2 (17/12): sem a linha "Manda A ou B na DM" (pedido do Gui). Veio cruzada rápida e funda: A cruzada, B paralela. Resposta A (mudar a direção de bola rápida é onde mais se erra). Quadro 3 chama o carrossel D-C24 do dia.
 
 ------------------------------------------------------------
 
-S08-D-S56.3-v1 · sáb 02/01 · 12h · STORY (quadro 3 de 3) · Enquete Tática: cruzada ou paralela (T5) · sequência de 3
+S08-D-S56.3-v2 · sáb 02/01 · 12h · STORY (quadro 3 de 3) · Enquete Tática: cruzada ou paralela (T5) · sequência de 3
 Arquivos: D-S56-3.png
 
-Notas: Veio cruzada rápida e funda: A cruzada, B paralela. Resposta A (mudar a direção de bola rápida é onde mais se erra). Quadro 3 chama o carrossel D-C24 do dia.
+Notas: v2 (17/12): sem a linha "Manda A ou B na DM" (pedido do Gui). Veio cruzada rápida e funda: A cruzada, B paralela. Resposta A (mudar a direção de bola rápida é onde mais se erra). Quadro 3 chama o carrossel D-C24 do dia.
 
 ------------------------------------------------------------
 
@@ -157,24 +157,24 @@ Notas: Prova de conceito do carrossel salvável: um diagrama por quadro. Número
 
 ------------------------------------------------------------
 
-S08-D-S57.1-v1 · dom 03/01 · 12h · STORY (quadro 1 de 3) · Enquete: você joga no fundo ou na rede? (ponte equipamento) · sequência de 3
+S08-D-S57.1-v2 · dom 03/01 · 12h · STORY (quadro 1 de 3) · Enquete: você joga no fundo ou na rede? (ponte equipamento) · sequência de 3
 Arquivos: D-S57-1.png
 
-Notas: Pilar B (ponte com o equipamento), em tom de tendência e sem desenho de raquete: no fundo pesa estabilidade e controle; na rede, equilíbrio mais perto do cabo vira mais rápido no voleio. Quadro 3: "183 raquetes medidas" (número da base do RACKET DNA, o mesmo dos ads).
+Notas: v2 (17/12): sem a linha "Manda A ou B na DM" (pedido do Gui). Pilar B (ponte com o equipamento), em tom de tendência e sem desenho de raquete: no fundo pesa estabilidade e controle; na rede, equilíbrio mais perto do cabo vira mais rápido no voleio. Quadro 3: "183 raquetes medidas" (número da base do RACKET DNA, o mesmo dos ads).
 
 ------------------------------------------------------------
 
-S08-D-S57.2-v1 · dom 03/01 · 12h · STORY (quadro 2 de 3) · Enquete: você joga no fundo ou na rede? (ponte equipamento) · sequência de 3
+S08-D-S57.2-v2 · dom 03/01 · 12h · STORY (quadro 2 de 3) · Enquete: você joga no fundo ou na rede? (ponte equipamento) · sequência de 3
 Arquivos: D-S57-2.png
 
-Notas: Pilar B (ponte com o equipamento), em tom de tendência e sem desenho de raquete: no fundo pesa estabilidade e controle; na rede, equilíbrio mais perto do cabo vira mais rápido no voleio. Quadro 3: "183 raquetes medidas" (número da base do RACKET DNA, o mesmo dos ads).
+Notas: v2 (17/12): sem a linha "Manda A ou B na DM" (pedido do Gui). Pilar B (ponte com o equipamento), em tom de tendência e sem desenho de raquete: no fundo pesa estabilidade e controle; na rede, equilíbrio mais perto do cabo vira mais rápido no voleio. Quadro 3: "183 raquetes medidas" (número da base do RACKET DNA, o mesmo dos ads).
 
 ------------------------------------------------------------
 
-S08-D-S57.3-v1 · dom 03/01 · 12h · STORY (quadro 3 de 3) · Enquete: você joga no fundo ou na rede? (ponte equipamento) · sequência de 3
+S08-D-S57.3-v2 · dom 03/01 · 12h · STORY (quadro 3 de 3) · Enquete: você joga no fundo ou na rede? (ponte equipamento) · sequência de 3
 Arquivos: D-S57-3.png
 
-Notas: Pilar B (ponte com o equipamento), em tom de tendência e sem desenho de raquete: no fundo pesa estabilidade e controle; na rede, equilíbrio mais perto do cabo vira mais rápido no voleio. Quadro 3: "183 raquetes medidas" (número da base do RACKET DNA, o mesmo dos ads).
+Notas: v2 (17/12): sem a linha "Manda A ou B na DM" (pedido do Gui). Pilar B (ponte com o equipamento), em tom de tendência e sem desenho de raquete: no fundo pesa estabilidade e controle; na rede, equilíbrio mais perto do cabo vira mais rápido no voleio. Quadro 3: "183 raquetes medidas" (número da base do RACKET DNA, o mesmo dos ads).
 
 ------------------------------------------------------------
 
@@ -192,28 +192,28 @@ E você: já perdeu jogo ganho? Conta aqui 👇
 Seu estilo de jogo muda a raquete ideal. Teste grátis no link da bio.
 #tenis #tenisamador #taticadetenis #racketdna
 
-Notas: Erro comum primeiro (vencedor demais: fora e na rede) → padrões (1 cruzada, 2 paralela, 3 termina na quadra aberta) → dica de margem. 18,5 s, Mixkit.
+Notas: Erro comum primeiro (winner demais: fora e na rede) → padrões (1 cruzada, 2 paralela, 3 termina na quadra aberta) → dica de margem. 18,5 s, Mixkit.
 
 ------------------------------------------------------------
 
-S08-D-S58.1-v1 · seg 04/01 · 12h · STORY (quadro 1 de 3) · Enquete Tática: sua bola saiu curta, e agora? (T1) · sequência de 3
+S08-D-S58.1-v2 · seg 04/01 · 12h · STORY (quadro 1 de 3) · Enquete Tática: sua bola saiu curta, e agora? (T1) · sequência de 3
 Arquivos: D-S58-1.png
 
-Notas: A: subo na rede; B: fico no fundo. Resposta B (bola curta sua dá tempo e ângulo pra passada ou lob). Quadro 3 chama o reel D-R30 das 19h45.
+Notas: v2 (17/12): sem a linha "Manda A ou B na DM" (pedido do Gui). A: subo na rede; B: fico no fundo. Resposta B (bola curta sua dá tempo e ângulo pra passada ou lob). Quadro 3 chama o reel D-R30 das 19h45.
 
 ------------------------------------------------------------
 
-S08-D-S58.2-v1 · seg 04/01 · 12h · STORY (quadro 2 de 3) · Enquete Tática: sua bola saiu curta, e agora? (T1) · sequência de 3
+S08-D-S58.2-v2 · seg 04/01 · 12h · STORY (quadro 2 de 3) · Enquete Tática: sua bola saiu curta, e agora? (T1) · sequência de 3
 Arquivos: D-S58-2.png
 
-Notas: A: subo na rede; B: fico no fundo. Resposta B (bola curta sua dá tempo e ângulo pra passada ou lob). Quadro 3 chama o reel D-R30 das 19h45.
+Notas: v2 (17/12): sem a linha "Manda A ou B na DM" (pedido do Gui). A: subo na rede; B: fico no fundo. Resposta B (bola curta sua dá tempo e ângulo pra passada ou lob). Quadro 3 chama o reel D-R30 das 19h45.
 
 ------------------------------------------------------------
 
-S08-D-S58.3-v1 · seg 04/01 · 12h · STORY (quadro 3 de 3) · Enquete Tática: sua bola saiu curta, e agora? (T1) · sequência de 3
+S08-D-S58.3-v2 · seg 04/01 · 12h · STORY (quadro 3 de 3) · Enquete Tática: sua bola saiu curta, e agora? (T1) · sequência de 3
 Arquivos: D-S58-3.png
 
-Notas: A: subo na rede; B: fico no fundo. Resposta B (bola curta sua dá tempo e ângulo pra passada ou lob). Quadro 3 chama o reel D-R30 das 19h45.
+Notas: v2 (17/12): sem a linha "Manda A ou B na DM" (pedido do Gui). A: subo na rede; B: fico no fundo. Resposta B (bola curta sua dá tempo e ângulo pra passada ou lob). Quadro 3 chama o reel D-R30 das 19h45.
 
 ------------------------------------------------------------
 
@@ -235,24 +235,24 @@ Notas: Prova de conceito da série nova (pedido do Gui via Growth, 16/12): o esp
 
 ------------------------------------------------------------
 
-S08-D-S59.1-v1 · ter 05/01 · 12h · STORY (quadro 1 de 3) · Enquete SURF: chegou na praia, e agora? · sequência de 3
+S08-D-S59.1-v2 · ter 05/01 · 12h · STORY (quadro 1 de 3) · Enquete SURF: chegou na praia, e agora? · sequência de 3
 Arquivos: D-S59-1.png
 
-Notas: Vista de cima do pico (onda, canal, areia). A: entra direto; B: olha o mar uns minutos. Resposta B: onde quebra, de quanto em quanto tempo vem a série e por onde se volta. Sem falar de prancha nem de volume.
+Notas: v2 (17/12): sem a linha "Manda A ou B na DM" (pedido do Gui). Vista de cima do pico (onda, canal, areia). A: entra direto; B: olha o mar uns minutos. Resposta B: onde quebra, de quanto em quanto tempo vem a série e por onde se volta. Sem falar de prancha nem de volume.
 
 ------------------------------------------------------------
 
-S08-D-S59.2-v1 · ter 05/01 · 12h · STORY (quadro 2 de 3) · Enquete SURF: chegou na praia, e agora? · sequência de 3
+S08-D-S59.2-v2 · ter 05/01 · 12h · STORY (quadro 2 de 3) · Enquete SURF: chegou na praia, e agora? · sequência de 3
 Arquivos: D-S59-2.png
 
-Notas: Vista de cima do pico (onda, canal, areia). A: entra direto; B: olha o mar uns minutos. Resposta B: onde quebra, de quanto em quanto tempo vem a série e por onde se volta. Sem falar de prancha nem de volume.
+Notas: v2 (17/12): sem a linha "Manda A ou B na DM" (pedido do Gui). Vista de cima do pico (onda, canal, areia). A: entra direto; B: olha o mar uns minutos. Resposta B: onde quebra, de quanto em quanto tempo vem a série e por onde se volta. Sem falar de prancha nem de volume.
 
 ------------------------------------------------------------
 
-S08-D-S59.3-v1 · ter 05/01 · 12h · STORY (quadro 3 de 3) · Enquete SURF: chegou na praia, e agora? · sequência de 3
+S08-D-S59.3-v2 · ter 05/01 · 12h · STORY (quadro 3 de 3) · Enquete SURF: chegou na praia, e agora? · sequência de 3
 Arquivos: D-S59-3.png
 
-Notas: Vista de cima do pico (onda, canal, areia). A: entra direto; B: olha o mar uns minutos. Resposta B: onde quebra, de quanto em quanto tempo vem a série e por onde se volta. Sem falar de prancha nem de volume.
+Notas: v2 (17/12): sem a linha "Manda A ou B na DM" (pedido do Gui). Vista de cima do pico (onda, canal, areia). A: entra direto; B: olha o mar uns minutos. Resposta B: onde quebra, de quanto em quanto tempo vem a série e por onde se volta. Sem falar de prancha nem de volume.
 
 ------------------------------------------------------------
 
