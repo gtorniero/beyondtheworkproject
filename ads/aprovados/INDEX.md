@@ -204,3 +204,15 @@ Cada pasta tem os arquivos nomeados por posicionamento e um LEIA-ME.md com copy,
 | retrozap | ADC-RZ-54 | v1 | atual | ADC-RZ-54-v1 · Grupo · Antes do Natal, manda isso no grupo | https://github.com/gtorniero/beyondtheworkproject/tree/social/ads/aprovados/retrozap/ADC-RZ-54-v1 |
 | retrozap | ADC-RZ-55 | v1 | atual | ADC-RZ-55-v1 · Casal · Quem manda mais áudio? Agora tem prova. | https://github.com/gtorniero/beyondtheworkproject/tree/social/ads/aprovados/retrozap/ADC-RZ-55-v1 |
 | retrozap | ADC-RZ-56 | v1 | atual | ADC-RZ-56-v1 · Casal · Fim da discussão: o WhatsApp responde | https://github.com/gtorniero/beyondtheworkproject/tree/social/ads/aprovados/retrozap/ADC-RZ-56-v1 |
+| sportdna | ADC-RK-33 | v3 | atual | ADC-RK-33-v3 · Joga tênis? Descubra a raquete que mais combina com o seu jogo. | https://github.com/gtorniero/beyondtheworkproject/tree/social/ads/aprovados/sportdna/ADC-RK-33-v3 |
+| sportdna | ADC-RK-34 | v3 | atual | ADC-RK-34-v3 · Quer jogar melhor? Comece pela raquete certa. | https://github.com/gtorniero/beyondtheworkproject/tree/social/ads/aprovados/sportdna/ADC-RK-34-v3 |
+| sportdna | ADC-RK-35 | v3 | atual | ADC-RK-35-v3 · Raquete custa R$ 2.000. Errar custa caro. | https://github.com/gtorniero/beyondtheworkproject/tree/social/ads/aprovados/sportdna/ADC-RK-35-v3 |
+| sportdna | ADC-RK-36 | v3 | atual | ADC-RK-36-v3 · Não erre na sua próxima raquete. | https://github.com/gtorniero/beyondtheworkproject/tree/social/ads/aprovados/sportdna/ADC-RK-36-v3 |
+| sportdna | ADC-RK-37 | v3 | atual | ADC-RK-37-v3 · A melhor raquete pro seu jogo. Em 3 minutos. | https://github.com/gtorniero/beyondtheworkproject/tree/social/ads/aprovados/sportdna/ADC-RK-37-v3 |
+| sportdna | ADC-RK-38 | v3 | atual | ADC-RK-38-v3 · Seu jogo pode render mais. A raquete certa ajuda. | https://github.com/gtorniero/beyondtheworkproject/tree/social/ads/aprovados/sportdna/ADC-RK-38-v3 |
+| sportdna | ADC-RK-39 | v3 | atual | ADC-RK-39-v3 · Joga tênis? Descubra a raquete que mais combina com o seu jogo. | https://github.com/gtorniero/beyondtheworkproject/tree/social/ads/aprovados/sportdna/ADC-RK-39-v3 |
+| sportdna | ADC-RK-40 | v3 | atual | ADC-RK-40-v3 · Quer jogar melhor? Comece pela raquete certa. | https://github.com/gtorniero/beyondtheworkproject/tree/social/ads/aprovados/sportdna/ADC-RK-40-v3 |
+| sportdna | ADC-RK-41 | v3 | atual | ADC-RK-41-v3 · Raquete custa R$ 2.000. Errar custa caro. | https://github.com/gtorniero/beyondtheworkproject/tree/social/ads/aprovados/sportdna/ADC-RK-41-v3 |
+| sportdna | ADC-RK-42 | v3 | atual | ADC-RK-42-v3 · Não erre na sua próxima raquete. | https://github.com/gtorniero/beyondtheworkproject/tree/social/ads/aprovados/sportdna/ADC-RK-42-v3 |
+| sportdna | ADC-RK-43 | v3 | atual | ADC-RK-43-v3 · A melhor raquete pro seu jogo. Em 3 minutos. | https://github.com/gtorniero/beyondtheworkproject/tree/social/ads/aprovados/sportdna/ADC-RK-43-v3 |
+| sportdna | ADC-RK-44 | v3 | atual | ADC-RK-44-v3 · Seu jogo pode render mais. A raquete certa ajuda. | https://github.com/gtorniero/beyondtheworkproject/tree/social/ads/aprovados/sportdna/ADC-RK-44-v3 |
