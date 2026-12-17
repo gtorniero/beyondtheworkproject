@@ -6516,6 +6516,57 @@
    "permalink": "https://www.instagram.com/p/DhA8ND_nP_A/",
    "container_id": "17933135097281754",
    "publicado_em": "2026-12-16T12:36:58-03:00"
+  },
+  {
+   "marca": "sportdna",
+   "peca": "D-S39.1",
+   "versao": "S06-D-S39.1-v2",
+   "pack": "S06",
+   "formato": "story",
+   "plataforma": "instagram",
+   "agendado": "2026-12-17T12:00:00-03:00",
+   "blobs": [
+    "9868cc30844ea9b42b82c4b4f700da40e9ff78d7"
+   ],
+   "status": "publicado",
+   "media_id": "18113592353222825",
+   "permalink": "https://www.instagram.com/stories/sportdna.app/4054211232500362297",
+   "container_id": "17933313579281754",
+   "publicado_em": "2026-12-17T12:01:08-03:00"
+  },
+  {
+   "marca": "sportdna",
+   "peca": "D-S39.2",
+   "versao": "S06-D-S39.2-v2",
+   "pack": "S06",
+   "formato": "story",
+   "plataforma": "instagram",
+   "agendado": "2026-12-17T12:00:00-03:00",
+   "blobs": [
+    "a211e44956b2236b0be28754f9e1dbb59925e496"
+   ],
+   "status": "publicado",
+   "media_id": "17970807168213375",
+   "permalink": "https://www.instagram.com/stories/sportdna.app/4054211293460319873",
+   "container_id": "17933313633281754",
+   "publicado_em": "2026-12-17T12:01:16-03:00"
+  },
+  {
+   "marca": "sportdna",
+   "peca": "D-S39.3",
+   "versao": "S06-D-S39.3-v2",
+   "pack": "S06",
+   "formato": "story",
+   "plataforma": "instagram",
+   "agendado": "2026-12-17T12:00:00-03:00",
+   "blobs": [
+    "97461d35c8dbf009668623ae3a6f995d8e89c3e8"
+   ],
+   "status": "publicado",
+   "media_id": "18065922503646031",
+   "permalink": "https://www.instagram.com/stories/sportdna.app/4054211358832226073",
+   "container_id": "17933313675281754",
+   "publicado_em": "2026-12-17T12:01:24-03:00"
   }
  ]
 }
