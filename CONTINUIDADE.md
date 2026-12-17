@@ -66,3 +66,12 @@ O reel D-R21 (S05, "Meio metro pede volume") foi apagado e banido. Em SURF e RAC
 - **Sem "responde no direct" (Gui, 17/12):** nenhuma peça pede resposta por DM/direct ("Manda A ou B na DM", "responde no direct"). Enquete desenhada termina em "A resposta está no próximo story".
 - **Tênis: "winner", não "vencedor"** (Gui, 17/12), em arte, legenda e roteiro.
 - **Áudio dos vídeos:** conferir que o áudio vai até o fim (`ffprobe` mostra a duração de cada stream). Os ads RACKET v2 (16/12) saíram com o som parando no meio por causa da montagem; desde a v3 o áudio é gerado à parte e colado no vídeo pronto.
+
+## Comunicação Estúdio ↔ Growth (Gui, 17/12: "para de me pedir autorização pra tudo")
+- Cada mensagem entre sessões gera um pedido de permissão pro Gui. Por isso: **nada de mensagem de rotina**. O Estúdio registra entregas e decisões no branch `social` (commit + linha aqui ou no STATUS/agenda do pack) e o Growth lê o `social` em toda rodada e na checagem diária.
+- Mensagem só em bloqueio real que precise do outro lado: no máximo uma por dia, agrupada.
+- Commits e pushes agrupados por lote, nunca um por arquivo.
+
+## Registro do Estúdio
+- 17/12: ADs dos briefs B1–B4 do Growth na Mesa v126, pendentes (`ads/em-aprovacao/sportdna/`: ADC-RK-20-D-v1, ADC-RK-20-E-v1, ADC-RK-20-F-v1, ADC-RK-02-v3, ADC-SF-13-v3). O relatório de hoje entrega "as 10 raquetes do seu perfil" (não 3); RK-20-A e RK-02-v2 no ar mostram a prévia e o preço antigos.
+- 17/12: S09 SPORT DNA (06–12/01) e D-C34 (seg 21/12, no lugar do D-R35 reprovado) pendentes na Mesa.
