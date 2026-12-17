@@ -69,4 +69,4 @@ O `postar.py` só publica uma peça se ela passar por todas estas travas:
 
 ## Pendências operacionais
 
-- **16/12 · pares 26/12, 27/12 e 29/12 (SPORT DNA):** o Estúdio fez stories de tática D-S63 (26/12), D-S64 (27/12) e D-S65 (29/12) como alternativa aos stories do S07 do mesmo dia (D-S48, D-S49, D-S51). Regra combinada: **sai só um dos dois por dia**. Se o Gui aprovar os dois, publicar o de tática e pôr o do S07 em `segurar.json` (motivo "reserva: par do dia saiu em tática"). Conferir na checagem diária depois da próxima rodada da Mesa. D-S53 (30/12), D-S54 (31/12) e D-R31 v2 (31/12) seguem sem decisão na Mesa, não reprovados.
+- **17/12 · fim de ano SPORT DNA:** o Gui fechou a rodada 2 da Mesa. Os stories de enquete D-S53 a D-S66 passaram a v2 (sem a linha "responde no direct"); as v1 não são mais aprovadas no STATUS e NÃO podem sair. D-S48, D-S49 e D-S51 foram reprovados, então a regra "par do dia" de 16/12 não vale mais: 26, 27 e 29/12 dependem só de D-S63, D-S64 e D-S65 v2. Cobertura conferida em 17/12: stories faltam de 20/12 em diante até o Gui aprovar as v2 (D-S66 em 20/12, D-S60 em 22/12, D-S61 em 24/12, D-S62 em 28/12, D-S53 em 30/12, D-S54 em 31/12).

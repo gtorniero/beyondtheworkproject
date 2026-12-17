@@ -21,3 +21,9 @@ O que quem opera as campanhas informou. O Claude só registra; não altera campa
 - Criado PAUSADO: campanha `120252564659410642` "RACKET DNA | Compra | Diário (cópia 16/12)" (OUTCOME_SALES, orçamento no conjunto), com 2 conjuntos: `120252564659550642` Brasil aberto · Reels+Stories · R$ 25/dia e `120252564659760642` Brasil · interesses de tênis · R$ 15/dia (mesma segmentação, pixel e exclusão de compradores 180d dos conjuntos originais).
 - Anúncios NÃO criados: a API recusou (subcode 1885183, "app em modo de desenvolvimento"). Falta o Gui colocar o app da Meta em modo público (developers.facebook.com → app → modo Live). Lista prevista: RK-20-A v1/v2 (oferta), RK-20-C v1/v2, RK-20-B no conjunto Reels; RK-02-v2, RK-02-v3 (dor), RK-19, RK-05-v1 no aberto. UTM `racket_diario_1612`.
 - Painel: SPORT DNA · Meta Ads (artifact https://claude.ai/artifact/Fzo2GEcbsBUJNSu13uYPXC), retrato de 16/11 a 15/12.
+
+## 17/12/2026 · RACKET v3 (RK-33 a RK-44) aprovados na Mesa
+
+- O Gui aprovou os 12 anúncios v3 (vídeos de 22,5 s com música, 6 estáticos). Arquivos em `ads/aprovados/sportdna/` no branch `social`; prompt pronto para o agente de anúncios em `ads/PROMPT-GPT-SUBIR-ADS-1712.md` (o Gui pediu "manda pro ChatGPT meter marcha").
+- Growth acrescentou as 12 linhas em `fila.csv` com status PAUSADO, conjunto sugerido "v3 · prévia nova · 17/12" na campanha de compra. Orçamento e ativação: só com ok do Gui. v1 e v2 nunca foram aprovadas: não usar.
+- Pela API daqui continua travado (app BTW Painel de Negócios em modo de desenvolvimento); quando destravar, o Growth sobe os mesmos 12 PAUSADOS se o ChatGPT ainda não tiver subido (conferir pelo nome `ADC-RK-NN-v3` antes, para não duplicar).
