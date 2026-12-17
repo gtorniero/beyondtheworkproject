@@ -216,3 +216,9 @@ Cada pasta tem os arquivos nomeados por posicionamento e um LEIA-ME.md com copy,
 | sportdna | ADC-RK-42 | v3 | atual | ADC-RK-42-v3 · Não erre na sua próxima raquete. | https://github.com/gtorniero/beyondtheworkproject/tree/social/ads/aprovados/sportdna/ADC-RK-42-v3 |
 | sportdna | ADC-RK-43 | v3 | atual | ADC-RK-43-v3 · A melhor raquete pro seu jogo. Em 3 minutos. | https://github.com/gtorniero/beyondtheworkproject/tree/social/ads/aprovados/sportdna/ADC-RK-43-v3 |
 | sportdna | ADC-RK-44 | v3 | atual | ADC-RK-44-v3 · Seu jogo pode render mais. A raquete certa ajuda. | https://github.com/gtorniero/beyondtheworkproject/tree/social/ads/aprovados/sportdna/ADC-RK-44-v3 |
+| sportdna | ADC-RK-45-P | v1 | atual | ADC-RK-45-P-v1 · A quadra decide (com preço) | https://github.com/gtorniero/beyondtheworkproject/tree/social/ads/aprovados/sportdna/ADC-RK-45-P-v1 |
+| sportdna | ADC-RK-45-S | v1 | atual | ADC-RK-45-S-v1 · A quadra decide (sem preço) | https://github.com/gtorniero/beyondtheworkproject/tree/social/ads/aprovados/sportdna/ADC-RK-45-S-v1 |
+| sportdna | ADC-RK-46-P | v1 | atual | ADC-RK-46-P-v1 · No corredor da loja (com preço) | https://github.com/gtorniero/beyondtheworkproject/tree/social/ads/aprovados/sportdna/ADC-RK-46-P-v1 |
+| sportdna | ADC-RK-46-S | v1 | atual | ADC-RK-46-S-v1 · No corredor da loja (sem preço) | https://github.com/gtorniero/beyondtheworkproject/tree/social/ads/aprovados/sportdna/ADC-RK-46-S-v1 |
+| sportdna | ADC-RK-47-P | v1 | atual | ADC-RK-47-P-v1 · A raquete que já está na bolsa (com preço) | https://github.com/gtorniero/beyondtheworkproject/tree/social/ads/aprovados/sportdna/ADC-RK-47-P-v1 |
+| sportdna | ADC-RK-47-S | v1 | atual | ADC-RK-47-S-v1 · A raquete que já está na bolsa (sem preço) | https://github.com/gtorniero/beyondtheworkproject/tree/social/ads/aprovados/sportdna/ADC-RK-47-S-v1 |

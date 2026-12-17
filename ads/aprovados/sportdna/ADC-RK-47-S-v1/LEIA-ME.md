@@ -1,6 +1,6 @@
 # ADC-RK-47-S-v1 · RACKET · A raquete que já está na bolsa (sem preço)
 
-Versão: ADC-RK-47-S-v1 · SPORT DNA · aguardando aprovação na Mesa (briefing de produção 16/12 · compra do relatório · par 3 de 3). Par P: ADC-RK-47-P-v1 (muda só a linha de preço, na arte e no fim do texto).
+Versão: ADC-RK-47-S-v1 · SPORT DNA · APROVADO pelo Gui na Mesa em 17/12 (briefing de produção 16/12 · compra do relatório · par 3 de 3). Par P: ADC-RK-47-P-v1 (muda só a linha de preço, na arte e no fim do texto).
 
 - **Campanha sugerida:** RACKET DNA | Compra | Escolher raquete (testar um par por vez contra o RK-20-A, na verba vigente; CPA alvo até R$ 15,62)
 - **Formato:** vídeo 12 s · 9:16, 4:5, 1:1 e 16:9 · capas separadas (9:16 e 4:5)

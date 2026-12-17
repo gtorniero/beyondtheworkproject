@@ -1,7 +1,7 @@
 {
  "pack": "S07",
- "liberadas": 35,
- "total": 122,
+ "liberadas": 36,
+ "total": 123,
  "pecas": [
   {
    "peca": "Q-C20",
@@ -1210,8 +1210,8 @@
    "formato": "carrossel",
    "dia": "sex 19/12",
    "hora": "12h30",
-   "liberado": false,
-   "status_mesa": "pendente"
+   "liberado": true,
+   "status_mesa": "aprovado (Mesa, 17/12)"
   },
   {
    "peca": "D-R35",
@@ -1220,6 +1220,16 @@
    "formato": "reel",
    "dia": "seg 21/12",
    "hora": "19h45",
+   "liberado": false,
+   "status_mesa": "reprovado (Mesa, 17/12, sem comentário); substituído pelo D-C34"
+  },
+  {
+   "peca": "D-C34",
+   "versao": "S07-D-C34-v1",
+   "marca": "SPORT DNA",
+   "formato": "carrossel",
+   "dia": "seg 21/12",
+   "hora": "12h30",
    "liberado": false,
    "status_mesa": "pendente"
   }
