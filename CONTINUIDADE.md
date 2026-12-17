@@ -79,3 +79,24 @@ O reel D-R21 (S05, "Meio metro pede volume") foi apagado e banido. Em SURF e RAC
 - 17/12: aprovados na Mesa: D-C34 (S07 liberado) e S09 menos D-S68, D-S69, D-C31, D-S72 (reprovados sem comentário; ficam sem peça: story de 07/01, story e feed de 08/01, story de 11/01). D-S67 sem decisão.
 - 17/12: os 5 ADs dos briefs B1–B4 aprovados → ads/aprovados + `ads/PROMPT-GPT-SUBIR-ADS-GROWTH-1712.md`.
 - Visão de ADs por status (em aprovação, aprovados fora do ar, ativos na Meta e no Google Ads): https://claude.ai/artifact/RB4dUj7SZqq5PK1Vfv1Eqa (retrato de 17/12 18h31; o Estúdio atualiza quando pedido).
+
+## Passagem do Estúdio (17/12, fim da sessão session_01CihTiD7RyBtRUWPorkw255)
+
+**Onde está cada coisa**
+- Mesa de Aprovação: https://claude.ai/artifact/KAwUuKVHZgYknpdquaTkwd (v127). Cópia do HTML publicado em `pipeline/mesa-atual/index.html`. O manifesto fica em `<script id="manifest" type="application/json">` (`pieces` = orgânico, `ads` = ADs, `adsLote` = avisos do topo da aba ADs). Mídia publicada em `media/<arquivo>`; a Mesa está perto do limite de 512 arquivos, então ao publicar mídia nova remova (null) a mídia que nenhuma peça usa mais.
+- Decisões do Gui ficam no banco da Mesa: coleção `reviews` com chave `S07_<id>` (todo o orgânico, até o S09, usa o prefixo S07 porque `pack`=S07) e coleção `ads` com chave `S02_<id>`. O estado vale só se `hash` e `version` do documento batem com a peça do manifesto (senão é "revisar").
+- Visão de ADs por status: https://claude.ai/artifact/RB4dUj7SZqq5PK1Vfv1Eqa (tipo Data). Arquivos: ativos_meta.csv (API da Meta, conta act_1471479281571654, `effective_status=ACTIVE` + insights `this_month`), google_campanhas.csv (Supermetrics AW, conta 4950328311; trial vencido, cota diária grátis), aprovados.csv e em_aprovacao.csv (manifesto + banco da Mesa). Para atualizar: subir os CSVs novos (asset) e trocar `url`/`updated` dos datasets. HTML em `pipeline/mesa-atual/ads-por-status.html`.
+- Scripts: orgânico em `pipeline/tatica/` (court.py quadra, kit.py story/carrossel/reel, s08.py e s09.py peças, pack.py/pack9.py pacotes, sync.py STATUS, c34.py). ADs em `pipeline/ads/estudio-1712/` (rk45/rk46 = briefing compra do relatório; b17 = briefs do Growth; fin*/apr* = pastas, Mesa e aprovados).
+
+**Como o sync da Mesa funcionava**
+1. Ler o banco (`reviews` e `ads`, list com limit 1000) e comparar com o manifesto.
+2. Aprovado → `liberado: true` no STATUS.json do pack (uma linha por quadro de story: `D-S67.1`, versão `S09-D-S67.1-v1`; o postar.py casa peça + versão). Reprovado → `liberado: false` e `status_mesa` reprovado; nada é apagado.
+3. AD aprovado → `git mv` de `ads/em-aprovacao/sportdna/<v>` para `ads/aprovados/sportdna/<v>`, LEIA-ME com "APROVADO pelo Gui na Mesa em <data>", linha no `ads/aprovados/INDEX.md` e um `ads/PROMPT-GPT-SUBIR-ADS-*.md` para o agente de anúncios.
+4. Um commit por lote, `[CF-Pages-Skip]`, branch `social`.
+
+**Pendências**
+- S09: D-S67 sem decisão; D-S68, D-S69, D-C31, D-S72 reprovados sem comentário. Sem peça: story de qui 07/01, story e feed de sex 08/01, story de seg 11/01.
+- ADs aprovados ainda fora do ar (23): RK-33 a RK-44 v3, RK-45/46/47 P/S, RK-20-D/E/F, RK-02-v3, SF-13-v3. Prompts em `ads/PROMPT-GPT-SUBIR-ADS-1712.md`, `-RELATORIO-1712.md` e `-GROWTH-1712.md`.
+- Formatos extras dos ADs aprovados (DIRECAO: o Estúdio entrega as outras dimensões depois da aprovação): RK-20-D/E e RK-20-F, RK-02-v3 e SF-13-v3 só têm o formato principal.
+- No ar com tela/preço antigos: RK-20-A (prévia antiga, "as 3 raquetes", DNA Score) e RK-02-v2 (R$ 19,99, 670 avaliações, 5 min). Hoje: R$ 24,99, 776 avaliações, 3 min, "as 10 raquetes do seu perfil".
+- Meta, dezembro até 17/12: 48 dos 63 anúncios ativos no prejuízo (maioria Retrozap). Perguntado ao Gui se pausa; sem resposta. O Estúdio não mexeu na conta.

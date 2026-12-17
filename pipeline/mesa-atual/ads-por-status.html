@@ -1,0 +1,205 @@
+<meta name="dash-one-writer">
+<meta name="dash-form" content="dashboard">
+<style>
+.ap{font-family:var(--font-anthropic-sans);color:var(--color-fg)}
+.ap h1{font-family:var(--font-anthropic-serif);font-weight:400;font-size:clamp(30px,4vw,44px);line-height:1.05;margin:0 0 var(--cds-gap-sm)}
+.ap .lead{font-size:17px;line-height:1.5;max-width:70ch;margin:0 0 var(--cds-gap-lg);color:var(--color-fg)}
+.ap .lead b{font-variant-numeric:tabular-nums}
+.ap .kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr));gap:var(--cds-gap-md);margin-bottom:var(--cds-gap-xl)}
+.ap .kpi{background:var(--color-panel);border:1px solid var(--color-border-line);border-radius:var(--cds-radius);padding:var(--cds-pad-lg);display:block;color:inherit;text-decoration:none}
+.ap .kpi .n{font-family:var(--font-anthropic-serif);font-size:44px;line-height:1;font-variant-numeric:tabular-nums;display:block;min-height:44px;margin:6px 0}
+.ap .kpi .l{font-size:var(--cds-font-size-body);font-weight:var(--cds-font-weight-medium)}
+.ap .kpi .s{font-size:var(--cds-font-size-caption);color:var(--color-fg-muted)}
+.ap .kpi.hot .n{color:var(--color-bad)}
+.ap section{margin-bottom:var(--cds-gap-xl)}
+.ap h2{font-size:var(--cds-font-size-title);margin:0 0 4px}
+.ap .sub{font-size:var(--cds-font-size-caption);color:var(--color-fg-muted);margin:0 0 var(--cds-gap-md);max-width:75ch}
+.ap .tw{overflow-x:auto;border:1px solid var(--color-border-line);border-radius:var(--cds-radius);background:var(--color-panel)}
+.ap table{border-collapse:collapse;width:100%;font-size:14px;font-variant-numeric:tabular-nums}
+.ap th{text-align:left;font-weight:var(--cds-font-weight-medium);color:var(--color-fg-muted);font-size:var(--cds-font-size-caption);padding:10px 12px;border-bottom:1px solid var(--color-border-line);white-space:nowrap}
+.ap td{padding:9px 12px;border-bottom:1px solid var(--color-border-line);vertical-align:top}
+.ap tr:last-child td{border-bottom:0}
+.ap td.num,.ap th.num{text-align:right;white-space:nowrap}
+.ap td .t{display:block;font-weight:var(--cds-font-weight-medium)}
+.ap td .c{display:block;font-size:var(--cds-font-size-caption);color:var(--color-fg-muted)}
+.ap .neg{color:var(--color-bad);font-weight:var(--cds-font-weight-medium)}
+.ap .pos{color:var(--color-ok);font-weight:var(--cds-font-weight-medium)}
+.ap .pill{display:inline-block;font-size:12px;padding:2px 9px;border-radius:999px;border:1px solid var(--color-border-line);white-space:nowrap}
+.ap .pill.no{color:var(--color-warn);border-color:currentColor}
+.ap .pill.ok{color:var(--color-ok);border-color:currentColor}
+.ap .empty{background:var(--color-panel);border:1px dashed var(--color-border-line);border-radius:var(--cds-radius);padding:var(--cds-pad-lg);font-size:var(--cds-font-size-body)}
+.ap .bar{display:flex;flex-wrap:wrap;gap:var(--cds-gap-sm);align-items:center;margin-bottom:var(--cds-gap-sm)}
+.ap .bar label{font-size:var(--cds-font-size-caption);color:var(--color-fg-muted)}
+.ap .pl{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+.ap .tag{font-size:12px;font-weight:var(--cds-font-weight-medium);padding:2px 10px;border-radius:999px;background:var(--color-fg);color:var(--color-bg)}
+.ap a{color:inherit}
+@media (max-width:600px){.ap .hide-s{display:none}}
+</style>
+<div class="ap">
+  <h1 id="titulo">Ads por status</h1>
+  <p class="lead" id="resumo-frase" data-read lang="pt-BR">Na Meta, <b data-draw="n-meta" data-source="resumo" data-field="ativos_meta" data-row="0">—</b> anúncios estão ativos, <b data-draw="n-neg" data-source="resumo" data-field="negativos" data-row="0">—</b> deles no prejuízo em dezembro. No Google Ads, <b data-draw="n-google" data-source="resumo" data-field="ativos_google" data-row="0">—</b> ativos. Aprovados e ainda fora do ar: <b data-draw="n-apr" data-source="resumo" data-field="aprovados_fora" data-row="0">—</b>. Esperando você na Mesa: <b data-draw="n-pend" data-source="resumo" data-field="em_aprovacao" data-row="0">—</b>.</p>
+
+  <div class="kpis" id="kpis">
+    <a class="kpi" href="#em-aprovacao" id="kpi-pend" data-embeddable><span class="l">Em aprovação</span><span class="n dash-skeleton" data-draw="k-pend" data-source="resumo" data-field="em_aprovacao" data-row="0"></span><span class="s">ADs esperando decisão na Mesa</span></a>
+    <a class="kpi" href="#aprovados" id="kpi-apr" data-embeddable><span class="l">Aprovados</span><span class="n dash-skeleton" data-draw="k-apr" data-source="resumo" data-field="aprovados_fora" data-row="0"></span><span class="s">aprovados por você, ainda fora do ar</span></a>
+    <a class="kpi" href="#ativos-meta" id="kpi-meta" data-embeddable><span class="l">Ativos na Meta</span><span class="n dash-skeleton" data-draw="k-meta" data-source="resumo" data-field="ativos_meta" data-row="0"></span><span class="s">gasto no mês: <b data-draw="k-gasto" data-source="resumo" data-field="gasto_meta" data-row="0">—</b></span></a>
+    <a class="kpi" href="#ativos-google" id="kpi-google" data-embeddable><span class="l">Ativos no Google Ads</span><span class="n dash-skeleton" data-draw="k-google" data-source="resumo" data-field="ativos_google" data-row="0"></span><span class="s">campanhas ligadas agora</span></a>
+  </div>
+
+  <section id="em-aprovacao">
+    <h2>Em aprovação</h2>
+    <p class="sub">ADs na Mesa de Aprovação esperando o seu Aprovar ou Não aprovar.</p>
+    <div class="empty" data-empty="pend" hidden>Nada esperando você. Todos os ADs da Mesa já foram decididos.</div>
+    <div class="tw" data-full="pend">
+      <table data-source="em_aprovacao" data-row-key="versao">
+        <thead><tr><th data-field="versao">AD</th><th data-field="marca">Marca</th><th data-field="formato" class="hide-s">Formato</th><th data-field="status">Status</th></tr></thead>
+        <tbody data-draw="t-pend"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="aprovados">
+    <h2>Aprovados, ainda fora do ar</h2>
+    <p class="sub">Aprovados na Mesa e entregues ao Growth, que sobe na Meta pelo agente de anúncios só com a sua ordem. Saem daqui quando aparecem ativos na Meta.</p>
+    <div class="tw">
+      <table data-source="aprovados" data-row-key="versao">
+        <thead><tr><th data-field="versao">AD</th><th data-field="marca">Marca</th><th data-field="formato" class="hide-s">Formato</th><th data-field="aprovado_em" class="hide-s">Aprovado em</th><th data-field="na_meta">Na Meta</th></tr></thead>
+        <tbody data-draw="t-apr"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="ativos-meta">
+    <div class="pl"><h2>Ativos na Meta</h2><span class="tag">Meta Ads</span></div>
+    <p class="sub">Anúncios rodando agora (anúncio, conjunto e campanha ligados). Resultado de dezembro até hoje, pelo pixel. Lucro = receita × 0,89 − gasto (0,89 tira as taxas, a mesma conta do Growth). Os no prejuízo aparecem primeiro.</p>
+    <div class="bar"><label for="f-marca">Marca</label>
+      <select class="dash-select" id="f-marca" aria-label="Marca"><option value="">Todas</option><option value="RACKET">RACKET</option><option value="Retrozap">Retrozap</option></select></div>
+    <div class="tw">
+      <table data-source="ativos_meta" data-row-key="anuncio_id">
+        <thead><tr><th data-field="criativo">AD</th><th data-field="campanha" class="hide-s">Campanha · conjunto</th><th data-field="gasto_mes" class="num">Gasto</th><th data-field="compras_mes" class="num">Compras</th><th data-field="receita_mes" class="num hide-s">Receita</th><th data-source="lucro" data-field="lucro" class="num">Lucro</th></tr></thead>
+        <tbody data-draw="t-meta"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="ativos-google">
+    <div class="pl"><h2>Ativos no Google Ads</h2><span class="tag">Google Ads</span></div>
+    <p class="sub" data-g="zero" hidden>Nenhum anúncio rodando no Google Ads: todas as campanhas estão pausadas. Abaixo, o que existe na conta e o que gastou em dezembro.</p>
+    <p class="sub" data-g="some" hidden>Campanhas da conta Google Ads e o que gastaram em dezembro.</p>
+    <div class="tw">
+      <table data-source="google_campanhas" data-row-key="campanha">
+        <thead><tr><th data-field="campanha">Campanha</th><th data-field="status">Status</th><th data-field="gasto_mes" class="num">Gasto</th><th data-field="conversoes_mes" class="num">Compras</th></tr></thead>
+        <tbody data-draw="t-google"></tbody>
+      </table>
+    </div>
+  </section>
+</div>
+<script>
+{
+  const N = (v) => Number(v) || 0;
+  dash.calc('lucro', {
+    inputs: ['ativos_meta'],
+    title: 'Lucro por anúncio (Meta, dezembro)',
+    description: 'Receita do pixel × 0,89 (sem taxas) menos o gasto, por anúncio.',
+    fn: (ativos) => ativos.map((r) => ({anuncio_id: r.anuncio_id, lucro: Math.round((N(r.receita_mes) * 0.89 - N(r.gasto_mes)) * 100) / 100}))
+  });
+  dash.calc('resumo', {
+    inputs: ['ativos_meta', 'google_campanhas', 'aprovados', 'em_aprovacao'],
+    title: 'Resumo por status',
+    description: 'Contagens de cada coluna e o gasto e o lucro somados da Meta no mês.',
+    fn: (meta, google, aprovados, pendentes) => [{
+      ativos_meta: meta.length,
+      negativos: meta.filter((r) => N(r.gasto_mes) > 0 && N(r.receita_mes) * 0.89 - N(r.gasto_mes) < 0).length,
+      ativos_google: google.filter((g) => g.status === 'Ativa').length,
+      aprovados_fora: aprovados.filter((a) => a.na_meta !== 'sim').length,
+      em_aprovacao: pendentes.length,
+      gasto_meta: Math.round(meta.reduce((s, r) => s + N(r.gasto_mes), 0) * 100) / 100
+    }]
+  });
+  window.apBRL = (v) => new Intl.NumberFormat('pt-BR', {style: 'currency', currency: 'BRL'}).format(N(v));
+  window.apDate = (s) => s ? s.split('-').reverse().slice(0, 2).join('/') : '';
+  window.apMarca = '';
+}
+</script>
+<script>
+{
+  const one = (id, field, fmt) => (el) => {
+    const r = dash.data('resumo');
+    el.classList.remove('dash-skeleton');
+    el.textContent = r.status === 'ok' && r.data[0] ? (fmt ? fmt(r.data[0][field]) : String(r.data[0][field])) : '—';
+  };
+  [['n-meta', 'ativos_meta'], ['n-neg', 'negativos'], ['n-google', 'ativos_google'], ['n-apr', 'aprovados_fora'], ['n-pend', 'em_aprovacao'],
+   ['k-pend', 'em_aprovacao'], ['k-apr', 'aprovados_fora'], ['k-meta', 'ativos_meta'], ['k-google', 'ativos_google']].forEach(([d, f]) => dash.draw(d, one(d, f)));
+  dash.draw('k-gasto', one('k-gasto', 'gasto_meta', (v) => window.apBRL(v)));
+
+  const cell = (tr, text, cls) => { const td = document.createElement('td'); if (cls) td.className = cls; td.textContent = text; tr.appendChild(td); return td; };
+  const two = (tr, a, b, cls) => { const td = document.createElement('td'); if (cls) td.className = cls; const x = document.createElement('span'); x.className = 't'; x.textContent = a; const y = document.createElement('span'); y.className = 'c'; y.textContent = b; td.append(x, y); tr.appendChild(td); return td; };
+  const fail = (tb, cols, msg) => { const tr = document.createElement('tr'); const td = cell(tr, msg); td.colSpan = cols; tb.replaceChildren(tr); };
+
+  dash.draw('t-pend', (tb) => {
+    const d = dash.data('em_aprovacao');
+    if (d.status === 'error') return fail(tb, 4, 'Não foi possível carregar a lista.');
+    if (d.status !== 'ok') return tb.replaceChildren();
+    tb.replaceChildren(...d.data.map((r) => { const tr = document.createElement('tr'); tr.dataset.key = encodeURIComponent(r.versao); two(tr, r.versao, r.titulo); cell(tr, r.marca); cell(tr, r.formato, 'hide-s'); cell(tr, r.status); return tr; }));
+  });
+
+  dash.draw('t-apr', (tb) => {
+    const d = dash.data('aprovados');
+    if (d.status === 'error') return fail(tb, 5, 'Não foi possível carregar os aprovados.');
+    if (d.status !== 'ok') return tb.replaceChildren();
+    const rows = d.data.filter((r) => r.na_meta !== 'sim');
+    if (!rows.length) return fail(tb, 5, 'Todos os aprovados já estão no ar.');
+    tb.replaceChildren(...rows.map((r) => {
+      const tr = document.createElement('tr'); tr.dataset.key = encodeURIComponent(r.versao);
+      const td = two(tr, r.versao, r.titulo);
+      if (/^https:\/\//.test(r.pasta)) { const a = document.createElement('a'); a.href = r.pasta; a.textContent = 'pasta'; a.className = 'c'; td.appendChild(a); }
+      cell(tr, r.marca); cell(tr, r.formato, 'hide-s'); cell(tr, window.apDate(r.aprovado_em), 'hide-s');
+      const s = document.createElement('td'); const p = document.createElement('span'); p.className = 'pill no'; p.textContent = 'fora do ar'; s.appendChild(p); tr.appendChild(s);
+      return tr;
+    }));
+  });
+
+  dash.draw('t-meta', (tb) => {
+    const d = dash.data('ativos_meta'), l = dash.data('lucro');
+    if (d.status === 'error') return fail(tb, 6, 'Não foi possível carregar os anúncios da Meta.');
+    if (d.status !== 'ok') return tb.replaceChildren();
+    const lu = new Map((l.status === 'ok' ? l.data : []).map((r) => [r.anuncio_id, r.lucro]));
+    const rows = d.data.filter((r) => !window.apMarca || r.marca === window.apMarca)
+      .sort((a, b) => (lu.get(a.anuncio_id) ?? 0) - (lu.get(b.anuncio_id) ?? 0) || Number(b.gasto_mes) - Number(a.gasto_mes));
+    tb.replaceChildren(...rows.map((r) => {
+      const tr = document.createElement('tr'); tr.dataset.key = encodeURIComponent(r.anuncio_id);
+      two(tr, r.criativo, r.titulo + ' · ' + r.marca);
+      two(tr, r.campanha, r.conjunto, 'hide-s');
+      cell(tr, window.apBRL(r.gasto_mes), 'num'); cell(tr, String(r.compras_mes), 'num'); cell(tr, window.apBRL(r.receita_mes), 'num hide-s');
+      const v = lu.get(r.anuncio_id);
+      cell(tr, v == null ? '—' : window.apBRL(v), 'num ' + (v < 0 ? 'neg' : v > 0 ? 'pos' : ''));
+      return tr;
+    }));
+  });
+
+  dash.draw('t-google', (tb) => {
+    const d = dash.data('google_campanhas');
+    if (d.status === 'error') return fail(tb, 4, 'Não foi possível carregar o Google Ads.');
+    if (d.status !== 'ok') return tb.replaceChildren();
+    tb.replaceChildren(...d.data.map((r) => {
+      const tr = document.createElement('tr'); tr.dataset.key = encodeURIComponent(r.campanha);
+      two(tr, r.campanha, r.grupos);
+      const s = document.createElement('td'); const p = document.createElement('span'); p.className = 'pill ' + (r.status === 'Ativa' ? 'ok' : ''); p.textContent = r.status; s.appendChild(p); tr.appendChild(s);
+      cell(tr, window.apBRL(r.gasto_mes), 'num'); cell(tr, String(r.conversoes_mes), 'num');
+      return tr;
+    }));
+  });
+
+  dash.onData(() => {
+    const p = dash.data('em_aprovacao'), g = dash.data('google_campanhas');
+    const vazio = p.status === 'ok' && p.data.length === 0;
+    document.querySelectorAll('[data-empty="pend"]').forEach((e) => { e.hidden = !vazio; });
+    document.querySelectorAll('[data-full="pend"]').forEach((e) => { e.hidden = vazio; });
+    const any = g.status === 'ok' && g.data.some((r) => r.status === 'Ativa');
+    document.querySelectorAll('[data-g="zero"]').forEach((e) => { e.hidden = !(g.status === 'ok' && !any); });
+    document.querySelectorAll('[data-g="some"]').forEach((e) => { e.hidden = !any; });
+  });
+
+  document.querySelectorAll('#f-marca').forEach((sel) => sel.addEventListener('change', () => { window.apMarca = sel.value; dash.draw('t-meta'); }));
+}
+</script>

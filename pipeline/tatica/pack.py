@@ -35,7 +35,7 @@ P = [
   'Pilar B (ponte com o equipamento), em tom de tendência e sem desenho de raquete: no fundo pesa estabilidade e controle; na rede, equilíbrio mais perto do cabo vira mais rápido no voleio. Quadro 3: "183 raquetes medidas" (número da base do RACKET DNA, o mesmo dos ads).'),
  (13, 'D-R33', 'reel', '19h45', 'RACKET', 'Tática em 30 segundos (T4) · Ele joga menos que você?', 'tatica-30s-t4',
   'Ele joga menos que você? 🎾\nErro comum: querer ganhar com uma bola só. É assim que jogo ganho vira perdido.\nJogue os seus padrões: pressione cedo, mova ele de um lado pro outro e termine quando a quadra abrir.\nMire dentro da quadra, com um metro de margem das linhas. Ele é quem vai ter que acertar várias seguidas.\n\nE você: já perdeu jogo ganho? Conta aqui 👇' + RK,
-  'Erro comum primeiro (vencedor demais: fora e na rede) → padrões (1 cruzada, 2 paralela, 3 termina na quadra aberta) → dica de margem. 18,5 s, Mixkit.'),
+  'Erro comum primeiro (winner demais: fora e na rede) → padrões (1 cruzada, 2 paralela, 3 termina na quadra aberta) → dica de margem. 18,5 s, Mixkit.'),
  (14, 'D-S58', 'story', '12h', 'RACKET', 'Enquete Tática: sua bola saiu curta, e agora? (T1) · sequência de 3', 'tatica-enquete-t1', STORY_CAP,
   'A: subo na rede; B: fico no fundo. Resposta B (bola curta sua dá tempo e ângulo pra passada ou lob). Quadro 3 chama o reel D-R30 das 19h45.'),
  (14, 'D-R30', 'reel', '19h45', 'RACKET', 'Tática em 30 segundos (T1) · Subo na rede agora?', 'tatica-30s-t1', None, None),

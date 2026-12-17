@@ -18,7 +18,7 @@ for x in D['pieces']:
 for k in ('S08-D-R31-v2.mp4', 'S08-D-R31-v2-capa.jpg', 'S08-D-R31-v2-capa45.jpg'): files[f'media/{k}'] = f'mesa/media/{k}'
 ED = 'https://github.com/gtorniero/beyondtheworkproject/blob/social/packs/S07/sportdna/editaveis/'
 CAP27 = ('Devolução de saque: onde ficar? 🎾\nSaque forte: um passo atrás da linha. Saque fraco: um passo pra dentro.\nNa largura, fique no meio entre o saque no T e o aberto.\n'
-         'Na dúvida, devolva fundo e no meio. Erro comum: querer o vencedor na devolução.\n\nSalve pro próximo jogo. E você: devolve atrás ou em cima da linha? 👇\n'
+         'Na dúvida, devolva fundo e no meio. Erro comum: querer o winner na devolução.\n\nSalve pro próximo jogo. E você: devolve atrás ou em cima da linha? 👇\n'
          'Seu estilo de jogo muda a raquete ideal. Teste grátis no link da bio.\n#tenis #tenisamador #taticadetenis #devolucao #racketdna')
 SC_ = '(story, sem legenda; postar os 3 quadros em sequência, no mesmo horário)'
 NEW = [(1, 'ter 22/12', '12h', 'D-S60', 'story', 'Enquete Tática: lob alto ou passada? · sequência de 3', 'D-S44', SC_,
