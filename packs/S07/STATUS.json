@@ -1,7 +1,7 @@
 {
  "pack": "S07",
  "liberadas": 35,
- "total": 120,
+ "total": 122,
  "pecas": [
   {
    "peca": "Q-C20",
@@ -1202,6 +1202,26 @@
    "hora": "19h45",
    "liberado": true,
    "status_mesa": "aprovado (rodada 1 do S07, Mesa, 16/12)"
+  },
+  {
+   "peca": "D-C29",
+   "versao": "S07-D-C29-v1",
+   "marca": "SPORT DNA",
+   "formato": "carrossel",
+   "dia": "sex 19/12",
+   "hora": "12h30",
+   "liberado": false,
+   "status_mesa": "pendente"
+  },
+  {
+   "peca": "D-R35",
+   "versao": "S07-D-R35-v1",
+   "marca": "SPORT DNA",
+   "formato": "reel",
+   "dia": "seg 21/12",
+   "hora": "19h45",
+   "liberado": false,
+   "status_mesa": "pendente"
   }
  ]
 }

@@ -58,6 +58,23 @@ def scale(val=None, t0=None, t1=None, frm=1, acc='#FF8A3D'):
                   f'<g style="transform:translate({X(frm):.2f}px,{y}px);animation:{nm} {t1 - t0:.2f}s cubic-bezier(.3,.7,.2,1) {t0:.2f}s both">{needle}</g>')
     return f'<rect width="{VW}" height="{VH}" fill="#141414"/>' + s
 
+
+def pace(lines, t0=None, acc='#FF8A3D'):
+    """gráfico de ritmo por km (1 a 10); lines: [(lista de ritmos em s/km, cor, rótulo)]. Mais alto = mais rápido."""
+    x0, x1, y0, y1 = 3.0, 27.0, 2.0, 11.0; lo, hi = 300, 360
+    X = lambda i: x0 + (x1 - x0) * i / 9; Y = lambda v: y0 + (y1 - y0) * (v - lo) / (hi - lo)
+    s = f'<rect width="{VW}" height="{VH}" fill="#141414"/>'
+    s += ''.join(f'<text x="{X(i):.2f}" y="12.6" text-anchor="middle" font-family="JB" font-weight="700" font-size=".62" fill="#8E8A85">{i + 1}</text>' for i in range(10))
+    s += f'<text x="{x0}" y="13.9" font-family="JB" font-weight="700" font-size=".6" fill="#8E8A85" letter-spacing=".04em">KM DA PROVA</text>'
+    s += f'<text x="1.0" y="2.2" font-family="JB" font-weight="700" font-size=".6" fill="#8E8A85">RÁPIDO</text><text x="1.0" y="11.2" font-family="JB" font-weight="700" font-size=".6" fill="#8E8A85">LENTO</text>'
+    s += f'<line x1="{x0}" y1="{y1 + .3}" x2="{x1}" y2="{y1 + .3}" stroke="#3A3A38" stroke-width=".06"/>'
+    for k_, (vals, cor, lab) in enumerate(lines):
+        d = 'M' + ' L'.join(f'{X(i):.2f},{Y(v):.2f}' for i, v in enumerate(vals))
+        an = f'stroke-dasharray:1 1;stroke-dashoffset:1;animation:draw 1.2s ease {t0 + k_ * .6:.2f}s both' if t0 is not None else ''
+        s += f'<path d="{d}" pathLength="1" fill="none" stroke="{cor}" stroke-width=".22" stroke-linecap="round" stroke-linejoin="round" style="{an}"/>'
+        s += f'<text x="{X(9) - .2:.2f}" y="{Y(vals[-1]) - .5:.2f}" text-anchor="end" font-family="JB" font-weight="700" font-size=".66" fill="{cor}">{lab}</text>'
+    return s
+
 DIAS = ['SEG', 'TER', 'QUA', 'QUI', 'SEX', 'SÁB', 'DOM']
 def week(plan, t0=None, acc='#FF8A3D', legend=True):
     """plan: 7 itens (altura 0–8, tipo 'leve'|'forte'|'off'|'erro', texto)."""

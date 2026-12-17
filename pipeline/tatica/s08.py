@@ -3,7 +3,7 @@ Uso: python3 s08.py stories|carrosseis|reels [IDs]"""
 import sys
 import court as C
 from court import player as P, arrow as AR, ball as BL, zone as Z, xmark as X, label as LB
-from kit import story, carousel, reel, scale, week, sea, PEAK, GREEN, RED, LIME, INK
+from kit import story, carousel, reel, scale, week, sea, pace, PEAK, GREEN, RED, LIME, INK
 SURF, RUN = '#6CCFF6', '#FF8A3D'
 W_ = '#FFFFFF'
 you = lambda x=-1.1, y=2.4, **k: P(x, y, 'VOCÊ', LIME, **k)
@@ -189,6 +189,21 @@ CA = {
         body='Entre a linha de saque e a de fundo, a bola costuma <b>cair no pé</b>. Ou rede, ou fundo: escolham e vão juntos.'),
    dict(kind='fecho', title='Dupla boa joga junto.', fs=118, qtop=560, q='E você: joga mais simples ou duplas? Conta nos comentários.'),
  ]),
+ 'D-C29': lambda: carousel('D-C29', 'run', [
+   dict(kind='capa', title='Prova: largue mais devagar.', fs=120, subtop=470, sub='O erro mais comum dos primeiros quilômetros.',
+        d=pace([([300, 305, 312, 320, 328, 336, 342, 348, 352, 356], RED, 'LARGOU RÁPIDO'), ([322, 321, 320, 320, 319, 318, 317, 316, 314, 310], GREEN, 'LARGOU NO RITMO')])),
+   dict(kind='diag', tag='A LARGADA ENGANA', tagc=RUN, title='Adrenalina *acelera.*', d=pace([([300, 305, 312, 320, 328, 336, 342, 348, 352, 356], RED, 'LARGOU RÁPIDO')]),
+        body='Com a multidão e a empolgação, os primeiros quilômetros <b>costumam sair mais rápidos</b> do que o ritmo que você treinou.'),
+   dict(kind='diag', tag='ERRO COMUM', tagc=RED, title='A conta *chega no fim.*', d=pace([([300, 305, 312, 320, 328, 336, 342, 348, 352, 356], RED, 'PERDEU NO FIM')]),
+        body='Quem sai acima do ritmo costuma <b>perder no fim mais tempo</b> do que ganhou no começo.'),
+   dict(kind='diag', tag='O QUE FAZER', tagc=GREEN, title='Ritmo igual, *ou terminando melhor.*', d=pace([([322, 321, 320, 320, 319, 318, 317, 316, 314, 310], GREEN, 'TERMINOU MAIS FORTE')]),
+        body='Ritmo constante ou o fim <b>um pouco mais rápido que o começo</b> costuma render o melhor tempo e a prova mais gostosa.'),
+   dict(kind='texto', tag='1º QUILÔMETRO', big='1º KM', bigfs=150, title='Segure *no ritmo de treino.*',
+        body='No primeiro quilômetro, corra no ritmo que você treinou, não no da emoção. <b>Confira o relógio cedo</b> e ajuste nos primeiros km.'),
+   dict(kind='texto', tag='DEPOIS DA METADE', big='½', title='Sobrou perna? *Aí acelera.*',
+        body='Da metade pra frente, se estiver bem, aumente aos poucos. Ultrapassar no fim <b>é melhor do que ser ultrapassado</b>.'),
+   dict(kind='fecho', title='Prova boa se ganha no fim.', fs=116, qtop=560, prox='treino', q='E você: costuma largar rápido demais? Conta nos comentários.'),
+ ]),
 }
 
 # ======================= REELS =======================
@@ -268,7 +283,34 @@ def r34(only=None):  # T7 · lob: defesa ou ataque
     ]
     return reel('D-R34', 'racket', (['Lob:', '*defesa ou ataque?*'], 120), base0, sc, ['Você usa', '*o lob?*'], T, '676', 0, only)
 
-RE = {'D-R31': r31, 'D-R32': r32, 'D-R33': r33, 'D-R34': r34}
+def wind(dirx, t0=None, n=5):
+    """setas de vento na quadra (dirx=+1: das suas costas pro adversário)."""
+    out = ''
+    for k in range(n):
+        y = 1.6 + k * 2.0; x0, x1 = (2.0, 8.0) if dirx > 0 else (22.0, 16.0)
+        x0 += (k % 2) * 6 * dirx; x1 += (k % 2) * 6 * dirx
+        out += AR([(x0, y), (x1, y)], '#9FD8FF', dashed=True, w=.1, t0=(t0 + k * .08) if t0 is not None else None, dur=.5)
+    return out
+
+def r35(only=None):  # jogando com vento
+    S1, S2, S3, S4, T = 2.8, 7.4, 11.8, 15.2, 18.4
+    base0 = you(-1.1, 5.5, t0=.5) + adv(25.0, 5.5, t0=.65)
+    sc = [
+     (S1, S2, 'VENTO A FAVOR', '#9FD8FF', ['Vento nas costas?', '*Mais spin.*'], 'A bola costuma <b>passar do fundo</b>. Mais efeito e menos força seguram ela dentro.', S1 + 1.9,
+      you(-1.1, 5.5) + adv(25.0, 5.5) + wind(+1, S1 + .1) + LB(5.0, 0.95, 'VENTO', '#9FD8FF', .65, t0=S1 + .3)
+      + AR([(-.4, 5.5), (25.2, 4.0)], RED, t0=S1 + .8, dur=.5) + X(25.2, 4.0, t0=S1 + 1.3) + LB(22.0, 2.9, 'FORA', RED, .65, t0=S1 + 1.3)
+      + AR([(-.4, 5.5), (21.0, 6.6)], LIME, t0=S1 + 1.8, dur=.6) + LB(14.0, 7.8, 'COM SPIN', LIME, .7, t0=S1 + 2.3)),
+     (S2, S3, 'VENTO CONTRA', '#9FD8FF', ['Vento contra?', '*Mire mais fundo.*'], 'A bola <b>encurta e morre antes</b>. Bata mais firme e mire mais longe.', S2 + 1.9,
+      you(-1.1, 5.5) + adv(25.0, 5.5) + wind(-1, S2 + .1) + LB(19.0, 0.95, 'VENTO', '#9FD8FF', .65, t0=S2 + .3)
+      + AR([(-.4, 5.5), (15.0, 4.6)], RED, t0=S2 + .8, dur=.5) + LB(15.0, 3.6, 'CURTA', RED, .65, t0=S2 + 1.3)
+      + AR([(-.4, 5.5), (21.8, 6.4)], LIME, t0=S2 + 1.8, dur=.6) + LB(14.0, 7.6, 'MAIS FUNDO', LIME, .7, t0=S2 + 2.3)),
+     (S3, S4, 'DICA', LIME, ['Contra o vento:', '*lob e curta.*'], 'O vento contra <b>segura o lob dentro</b> e faz a curta parar mais rápido.', S3 + 1.6,
+      you(-1.1, 5.5) + P(13.4, 5.0, 'ADV.', W_) + wind(-1, S3 + .1)
+      + AR([(-.4, 5.5), (21.6, 4.2)], LIME, dashed=True, t0=S3 + .6, dur=.8) + LB(16.5, 3.0, 'LOB', LIME, .7, t0=S3 + 1.2)),
+    ]
+    return reel('D-R35', 'racket', (['Ventou?', '*Muda o jogo.*'], 128), base0, sc, ['O vento te', '*atrapalha?*'], T, '783', 20, only)
+
+RE = {'D-R35': r35, 'D-R31': r31, 'D-R32': r32, 'D-R33': r33, 'D-R34': r34}
 
 if __name__ == '__main__':
     what = sys.argv[1]; ids = sys.argv[2].split(',') if len(sys.argv) > 2 else None

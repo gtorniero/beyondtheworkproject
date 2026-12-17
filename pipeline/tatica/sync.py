@@ -92,6 +92,8 @@ NEW7 = [  # dia, data, hora, id, fmt, esp, título, série, substitui
  ('dom 20/12', '20/12/2026 (dom)', '12h', 'D-S66', 'story', 'RACKET', 'Enquete Tática: chegou na quadra, e o aquecimento? · sequência de 3', 'tatica-enquete-aquecimento', 'D-S42'),
  ('dom 27/12', '27/12/2026 (dom)', '12h30', 'D-C28', 'carrossel', 'RACKET', 'Duplas: onde ficar e quem pega a bola (guia salvável)', 'guia-salvavel-duplas', 'D-R28'),
  ('ter 29/12', '29/12/2026 (ter)', '19h45', 'D-R34', 'reel', 'RACKET', 'Tática em 30 segundos · Lob: defesa ou ataque?', 'tatica-30s-lob', 'D-R29'),
+ ('sex 19/12', '19/12/2026 (sex)', '12h30', 'D-C29', 'carrossel', 'RUN', 'Dica de corrida · Prova: largue mais devagar (guia salvável)', 'run-dica-largada', 'FEED-19/12'),
+ ('seg 21/12', '21/12/2026 (seg)', '19h45', 'D-R35', 'reel', 'RACKET', 'Tática em 30 segundos · Ventou? Muda o jogo', 'tatica-30s-vento', 'FEED-21/12'),
 ]
 VER7 = {'D-S60': 2, 'D-S61': 2, 'D-S62': 2, 'D-S63': 2, 'D-S64': 2, 'D-S65': 2, 'D-C27': 2}
 CAPS = {'D-C28': ('Duplas: onde ficar e quem pega a bola. 🎾\nNo saque: um no fundo, um na rede. Andem juntos, como se estivessem ligados por uma corda.\n'
@@ -99,7 +101,11 @@ CAPS = {'D-C28': ('Duplas: onde ficar e quem pega a bola. 🎾\nNo saque: um no 
   'Manda pro seu parceiro de dupla. E você: joga mais simples ou duplas? 👇\nSeu estilo de jogo muda a raquete ideal. Teste grátis no link da bio.\n#tenis #tenisamador #duplas #taticadetenis #racketdna'),
   'D-R34': ('Lob: defesa ou ataque? 🎾\nEsticado e fora da quadra? Lob alto e fundo: dá tempo de voltar pro meio.\nEle colou na rede? Lob de ataque, mais baixo e rápido, por cima do lado do backhand dele.\n'
   'Erro comum: lob curto é smash dele. A margem do lob é a profundidade.\n\nE você: usa o lob? Conta aqui 👇\nSeu estilo de jogo muda a raquete ideal. Teste grátis no link da bio.\n#tenis #tenisamador #taticadetenis #lob #racketdna')}
-NOTES = {'D-C27': 'v2 (17/12): "winner" no lugar de "vencedor", pedido do Gui. Guia salvável: saque forte e fraco, largura, pra onde devolver, erro comum.',
+CAPS.update({'D-C29': 'Prova: largue mais devagar. 🏃\nCom a multidão e a empolgação, os primeiros quilômetros costumam sair mais rápidos do que o ritmo treinado.\nQuem sai acima do ritmo costuma perder no fim mais tempo do que ganhou no começo.\nSegure o 1º km no ritmo de treino e, se sobrar perna depois da metade, acelere aos poucos.\n\nSalve antes da próxima prova. E você: costuma largar rápido demais? 👇\nO RUN DNA mostra o tênis certo pro seu jeito de correr. Link na bio.\n#corrida #corridaderua #provadecorrida #rundna',
+ 'D-R35': 'Ventou? Muda o jogo. 🎾\nVento nas costas: a bola costuma passar do fundo. Mais spin e menos força.\nVento contra: a bola encurta. Bata mais firme e mire mais fundo.\nDica: contra o vento, o lob segura dentro e a curta para mais rápido.\n\nE você: o vento te atrapalha? Conta aqui 👇\nSeu estilo de jogo muda a raquete ideal. Teste grátis no link da bio.\n#tenis #tenisamador #taticadetenis #racketdna'})
+NOTES = {'D-C29': 'Cobre o feed de 19/12, que estava vazio (o Growth apontou). RUN: largada de prova, ritmo por km desenhado. Sem promessa de saúde.',
+  'D-R35': 'Cobre o feed de 21/12, que estava vazio (o Growth apontou). Reel tática: vento a favor, contra e dica de lob/curta. Mixkit sem voz, faixa diferente.',
+'D-C27': 'v2 (17/12): "winner" no lugar de "vencedor", pedido do Gui. Guia salvável: saque forte e fraco, largura, pra onde devolver, erro comum.',
   'D-C28': 'No lugar do D-R28 (reprovado). Guia salvável de duplas, tática alternando com carrossel (pedido do Gui).',
   'D-R34': 'No lugar do D-R29 (reprovado). Reel Tática em 30 segundos: lob de defesa e de ataque, erro comum. Mixkit sem voz, faixa diferente dos outros reels.'}
 CAP27 = ('Devolução de saque: onde ficar? 🎾\nSaque forte: um passo atrás da linha. Saque fraco: um passo pra dentro.\nNa largura, fique no meio entre o saque no T e o aberto.\n'
