@@ -32,3 +32,7 @@ O que quem opera as campanhas informou. O Claude só registra; não altera campa
 
 - O Gui aprovou os 6 anúncios do briefing de 16/12: ADC-RK-45-P/S-v1 (estático "A quadra decide"), ADC-RK-46-P/S-v1 (vídeo 15 s) e ADC-RK-47-P/S-v1 (vídeo 12 s). P = com preço, S = sem preço. Arquivos em `ads/aprovados/sportdna/`; prompt para o ChatGPT em `ads/PROMPT-GPT-SUBIR-ADS-RELATORIO-1712.md` (um par por vez contra o RK-20-A, CPA alvo R$ 15,62, verba e status para o Gui preencher).
 - Growth acrescentou as 6 linhas em `fila.csv` como PAUSADO. Ativação e verba só com ok do Gui.
+
+
+## 18/12/2026 · Fila: ADs dos briefs B1–B4
+- Gui aprovou na Mesa (17/12, noite) os 5 ADs dos briefs da revisão de 17/12: ADC-RK-20-D-v1, ADC-RK-20-E-v1 (variações de gancho do RK-20-A, vídeo 15 s), ADC-RK-20-F-v1 (estático 1:1, Feed vs Reels), ADC-RK-02-v3 (substitui o v2, números de hoje) e ADC-SF-13-v3 (com oferta, só quando o SURF tiver verba). Entraram na `fila.csv` como PAUSADO. ADC-RK-02-v2 e ADC-SF-13-v2 viraram NÃO USAR (substituídos). Prompt do Estúdio: `ads/PROMPT-GPT-SUBIR-ADS-GROWTH-1712.md` (branch social).
