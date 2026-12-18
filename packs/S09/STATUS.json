@@ -1,6 +1,6 @@
 {
  "pack": "S09",
- "liberadas": 15,
+ "liberadas": 16,
  "total": 38,
  "pecas": [
   {
@@ -350,8 +350,8 @@
    "formato": "carrossel",
    "dia": "sex 08/01",
    "hora": "12h30",
-   "liberado": false,
-   "status_mesa": "pendente"
+   "liberado": true,
+   "status_mesa": "aprovado (rodada 2 do S09, Mesa, 17/12)"
   },
   {
    "peca": "D-S76.1",
