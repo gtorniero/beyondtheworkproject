@@ -36,3 +36,8 @@ O que quem opera as campanhas informou. O Claude só registra; não altera campa
 
 ## 18/12/2026 · Fila: ADs dos briefs B1–B4
 - Gui aprovou na Mesa (17/12, noite) os 5 ADs dos briefs da revisão de 17/12: ADC-RK-20-D-v1, ADC-RK-20-E-v1 (variações de gancho do RK-20-A, vídeo 15 s), ADC-RK-20-F-v1 (estático 1:1, Feed vs Reels), ADC-RK-02-v3 (substitui o v2, números de hoje) e ADC-SF-13-v3 (com oferta, só quando o SURF tiver verba). Entraram na `fila.csv` como PAUSADO. ADC-RK-02-v2 e ADC-SF-13-v2 viraram NÃO USAR (substituídos). Prompt do Estúdio: `ads/PROMPT-GPT-SUBIR-ADS-GROWTH-1712.md` (branch social).
+
+
+## 20/12/2026 · Ads em inglês (EUA) em espera
+- Análise: RACKET DNA em inglês no ar desde 18/11 a US$ 9,99; 0 vendas nos EUA. Projeção de custo por venda US$ 40 a 70, contra receita de US$ 9,40; retorno de 0,15 a 0,25 por dólar. Teste sugerido: preço US$ 19,99, 3 ou 4 criativos adaptados, teto de US$ 150 em janeiro.
+- Gui, 20/12: não fazer por enquanto. Não criar campanha nem criativo em inglês até ele pedir.
