@@ -11,7 +11,7 @@
    "dia": "qua 06/01",
    "hora": "12h",
    "liberado": false,
-   "status_mesa": "pendente"
+   "status_mesa": "reprovado (Mesa, 19/12)"
   },
   {
    "peca": "D-S67.2",
@@ -21,7 +21,7 @@
    "dia": "qua 06/01",
    "hora": "12h",
    "liberado": false,
-   "status_mesa": "pendente"
+   "status_mesa": "reprovado (Mesa, 19/12)"
   },
   {
    "peca": "D-S67.3",
@@ -31,7 +31,7 @@
    "dia": "qua 06/01",
    "hora": "12h",
    "liberado": false,
-   "status_mesa": "pendente"
+   "status_mesa": "reprovado (Mesa, 19/12)"
   },
   {
    "peca": "D-R36",
@@ -291,7 +291,7 @@
    "dia": "qui 07/01",
    "hora": "12h",
    "liberado": false,
-   "status_mesa": "pendente"
+   "status_mesa": "reprovado (Mesa, 19/12)"
   },
   {
    "peca": "D-S74.2",
@@ -301,7 +301,7 @@
    "dia": "qui 07/01",
    "hora": "12h",
    "liberado": false,
-   "status_mesa": "pendente"
+   "status_mesa": "reprovado (Mesa, 19/12)"
   },
   {
    "peca": "D-S74.3",
@@ -311,7 +311,7 @@
    "dia": "qui 07/01",
    "hora": "12h",
    "liberado": false,
-   "status_mesa": "pendente"
+   "status_mesa": "reprovado (Mesa, 19/12)"
   },
   {
    "peca": "D-S75.1",
@@ -321,7 +321,7 @@
    "dia": "sex 08/01",
    "hora": "12h",
    "liberado": false,
-   "status_mesa": "pendente"
+   "status_mesa": "reprovado (Mesa, 19/12)"
   },
   {
    "peca": "D-S75.2",
@@ -331,7 +331,7 @@
    "dia": "sex 08/01",
    "hora": "12h",
    "liberado": false,
-   "status_mesa": "pendente"
+   "status_mesa": "reprovado (Mesa, 19/12)"
   },
   {
    "peca": "D-S75.3",
@@ -341,7 +341,7 @@
    "dia": "sex 08/01",
    "hora": "12h",
    "liberado": false,
-   "status_mesa": "pendente"
+   "status_mesa": "reprovado (Mesa, 19/12)"
   },
   {
    "peca": "D-C35",
@@ -361,7 +361,7 @@
    "dia": "seg 11/01",
    "hora": "12h",
    "liberado": false,
-   "status_mesa": "pendente"
+   "status_mesa": "reprovado (Mesa, 19/12)"
   },
   {
    "peca": "D-S76.2",
@@ -371,7 +371,7 @@
    "dia": "seg 11/01",
    "hora": "12h",
    "liberado": false,
-   "status_mesa": "pendente"
+   "status_mesa": "reprovado (Mesa, 19/12)"
   },
   {
    "peca": "D-S76.3",
@@ -381,7 +381,7 @@
    "dia": "seg 11/01",
    "hora": "12h",
    "liberado": false,
-   "status_mesa": "pendente"
+   "status_mesa": "reprovado (Mesa, 19/12)"
   }
  ]
 }

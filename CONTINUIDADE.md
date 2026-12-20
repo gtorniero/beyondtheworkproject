@@ -102,3 +102,4 @@ O reel D-R21 (S05, "Meio metro pede volume") foi apagado e banido. Em SURF e RAC
 - Formatos extras dos ADs aprovados: feitos em 17/12 à noite (`pipeline/ads/estudio-1712/fmt17.py`); as 5 pastas em ads/aprovados estão completas.
 - No ar com tela/preço antigos: RK-20-A (prévia antiga, "as 3 raquetes", DNA Score) e RK-02-v2 (R$ 19,99, 670 avaliações, 5 min). Hoje: R$ 24,99, 776 avaliações, 3 min, "as 10 raquetes do seu perfil".
 - Meta, dezembro até 17/12: 48 dos 63 anúncios ativos no prejuízo (maioria Retrozap). Perguntado ao Gui se pausa; sem resposta. O Estúdio não mexeu na conta.
+- 19/12 (rotina diária): Mesa sem rodada nova (S07 ultimaRodada=1, já processada). D-S67, D-S74, D-S75 e D-S76 reprovados sem comentário em 19/12 → S09 todo decidido (16/38 quadros liberados; sem story em 06, 07, 08 e 11/01). STATUS do S07 marca como reprovados os Q/R decididos em 17/12. Backlog: 3 packs à frente (S07, S08, S09), nada produzido.

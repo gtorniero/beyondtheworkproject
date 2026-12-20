@@ -16,3 +16,4 @@ SURF e RUN em dias não seguidos; sábado e domingo são RACKET. As táticas alt
 Total: 10 RACKET, 2 RUN, 2 SURF. Sem preço, sem DM, sem voz, sem pessoa gerada. Stories terminam com "A resposta está no próximo story →".
 Mesa, 17/12 18h: aprovados D-R36, D-R37, D-R38, D-C30, D-C32, D-C33, D-S70, D-S71, D-S73 (15 quadros liberados). Reprovados sem comentário: D-C31, D-S68, D-S69, D-S72 (ficam no STATUS com liberado=false). D-S67 sem decisão.
 Rodada 2 (17/12, noite): substitutos D-S74, D-S75, D-C35 e D-S76 na Mesa, pendentes (temas novos; os reprovados não são republicados). Gerado por `pipeline/tatica/` (s09.py + s09b.py, kit.py, court.py, pack9.py + pack9b.py).
+Mesa, 19/12 10h31: D-S67, D-S74, D-S75 e D-S76 reprovados sem comentário (STATUS com liberado=false). Ficam sem story: qua 06/01, qui 07/01, sex 08/01 e seg 11/01. Feed do S09 completo e liberado.
