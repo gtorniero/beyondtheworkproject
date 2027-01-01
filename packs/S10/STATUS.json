@@ -1,0 +1,287 @@
+{
+ "pack": "S10",
+ "liberadas": 0,
+ "total": 28,
+ "pecas": [
+  {
+   "peca": "D-S77.1",
+   "versao": "S10-D-S77.1-v1",
+   "marca": "SPORT DNA",
+   "formato": "story",
+   "dia": "qua 13/01",
+   "hora": "12h",
+   "liberado": false,
+   "status_mesa": "pendente"
+  },
+  {
+   "peca": "D-S77.2",
+   "versao": "S10-D-S77.2-v1",
+   "marca": "SPORT DNA",
+   "formato": "story",
+   "dia": "qua 13/01",
+   "hora": "12h",
+   "liberado": false,
+   "status_mesa": "pendente"
+  },
+  {
+   "peca": "D-S77.3",
+   "versao": "S10-D-S77.3-v1",
+   "marca": "SPORT DNA",
+   "formato": "story",
+   "dia": "qua 13/01",
+   "hora": "12h",
+   "liberado": false,
+   "status_mesa": "pendente"
+  },
+  {
+   "peca": "D-R39",
+   "versao": "S10-D-R39-v1",
+   "marca": "SPORT DNA",
+   "formato": "reel",
+   "dia": "qua 13/01",
+   "hora": "19h45",
+   "liberado": false,
+   "status_mesa": "pendente"
+  },
+  {
+   "peca": "D-S78.1",
+   "versao": "S10-D-S78.1-v1",
+   "marca": "SPORT DNA",
+   "formato": "story",
+   "dia": "qui 14/01",
+   "hora": "12h",
+   "liberado": false,
+   "status_mesa": "pendente"
+  },
+  {
+   "peca": "D-S78.2",
+   "versao": "S10-D-S78.2-v1",
+   "marca": "SPORT DNA",
+   "formato": "story",
+   "dia": "qui 14/01",
+   "hora": "12h",
+   "liberado": false,
+   "status_mesa": "pendente"
+  },
+  {
+   "peca": "D-S78.3",
+   "versao": "S10-D-S78.3-v1",
+   "marca": "SPORT DNA",
+   "formato": "story",
+   "dia": "qui 14/01",
+   "hora": "12h",
+   "liberado": false,
+   "status_mesa": "pendente"
+  },
+  {
+   "peca": "D-C36",
+   "versao": "S10-D-C36-v1",
+   "marca": "SPORT DNA",
+   "formato": "carrossel",
+   "dia": "qui 14/01",
+   "hora": "12h30",
+   "liberado": false,
+   "status_mesa": "pendente"
+  },
+  {
+   "peca": "D-S79.1",
+   "versao": "S10-D-S79.1-v1",
+   "marca": "SPORT DNA",
+   "formato": "story",
+   "dia": "sex 15/01",
+   "hora": "12h",
+   "liberado": false,
+   "status_mesa": "pendente"
+  },
+  {
+   "peca": "D-S79.2",
+   "versao": "S10-D-S79.2-v1",
+   "marca": "SPORT DNA",
+   "formato": "story",
+   "dia": "sex 15/01",
+   "hora": "12h",
+   "liberado": false,
+   "status_mesa": "pendente"
+  },
+  {
+   "peca": "D-S79.3",
+   "versao": "S10-D-S79.3-v1",
+   "marca": "SPORT DNA",
+   "formato": "story",
+   "dia": "sex 15/01",
+   "hora": "12h",
+   "liberado": false,
+   "status_mesa": "pendente"
+  },
+  {
+   "peca": "D-C37",
+   "versao": "S10-D-C37-v1",
+   "marca": "SPORT DNA",
+   "formato": "carrossel",
+   "dia": "sex 15/01",
+   "hora": "12h30",
+   "liberado": false,
+   "status_mesa": "pendente"
+  },
+  {
+   "peca": "D-S80.1",
+   "versao": "S10-D-S80.1-v1",
+   "marca": "SPORT DNA",
+   "formato": "story",
+   "dia": "sáb 16/01",
+   "hora": "12h",
+   "liberado": false,
+   "status_mesa": "pendente"
+  },
+  {
+   "peca": "D-S80.2",
+   "versao": "S10-D-S80.2-v1",
+   "marca": "SPORT DNA",
+   "formato": "story",
+   "dia": "sáb 16/01",
+   "hora": "12h",
+   "liberado": false,
+   "status_mesa": "pendente"
+  },
+  {
+   "peca": "D-S80.3",
+   "versao": "S10-D-S80.3-v1",
+   "marca": "SPORT DNA",
+   "formato": "story",
+   "dia": "sáb 16/01",
+   "hora": "12h",
+   "liberado": false,
+   "status_mesa": "pendente"
+  },
+  {
+   "peca": "D-R40",
+   "versao": "S10-D-R40-v1",
+   "marca": "SPORT DNA",
+   "formato": "reel",
+   "dia": "sáb 16/01",
+   "hora": "19h45",
+   "liberado": false,
+   "status_mesa": "pendente"
+  },
+  {
+   "peca": "D-S81.1",
+   "versao": "S10-D-S81.1-v1",
+   "marca": "SPORT DNA",
+   "formato": "story",
+   "dia": "dom 17/01",
+   "hora": "12h",
+   "liberado": false,
+   "status_mesa": "pendente"
+  },
+  {
+   "peca": "D-S81.2",
+   "versao": "S10-D-S81.2-v1",
+   "marca": "SPORT DNA",
+   "formato": "story",
+   "dia": "dom 17/01",
+   "hora": "12h",
+   "liberado": false,
+   "status_mesa": "pendente"
+  },
+  {
+   "peca": "D-S81.3",
+   "versao": "S10-D-S81.3-v1",
+   "marca": "SPORT DNA",
+   "formato": "story",
+   "dia": "dom 17/01",
+   "hora": "12h",
+   "liberado": false,
+   "status_mesa": "pendente"
+  },
+  {
+   "peca": "D-C38",
+   "versao": "S10-D-C38-v1",
+   "marca": "SPORT DNA",
+   "formato": "carrossel",
+   "dia": "dom 17/01",
+   "hora": "12h30",
+   "liberado": false,
+   "status_mesa": "pendente"
+  },
+  {
+   "peca": "D-S82.1",
+   "versao": "S10-D-S82.1-v1",
+   "marca": "SPORT DNA",
+   "formato": "story",
+   "dia": "seg 18/01",
+   "hora": "12h",
+   "liberado": false,
+   "status_mesa": "pendente"
+  },
+  {
+   "peca": "D-S82.2",
+   "versao": "S10-D-S82.2-v1",
+   "marca": "SPORT DNA",
+   "formato": "story",
+   "dia": "seg 18/01",
+   "hora": "12h",
+   "liberado": false,
+   "status_mesa": "pendente"
+  },
+  {
+   "peca": "D-S82.3",
+   "versao": "S10-D-S82.3-v1",
+   "marca": "SPORT DNA",
+   "formato": "story",
+   "dia": "seg 18/01",
+   "hora": "12h",
+   "liberado": false,
+   "status_mesa": "pendente"
+  },
+  {
+   "peca": "D-C39",
+   "versao": "S10-D-C39-v1",
+   "marca": "SPORT DNA",
+   "formato": "carrossel",
+   "dia": "seg 18/01",
+   "hora": "12h30",
+   "liberado": false,
+   "status_mesa": "pendente"
+  },
+  {
+   "peca": "D-S83.1",
+   "versao": "S10-D-S83.1-v1",
+   "marca": "SPORT DNA",
+   "formato": "story",
+   "dia": "ter 19/01",
+   "hora": "12h",
+   "liberado": false,
+   "status_mesa": "pendente"
+  },
+  {
+   "peca": "D-S83.2",
+   "versao": "S10-D-S83.2-v1",
+   "marca": "SPORT DNA",
+   "formato": "story",
+   "dia": "ter 19/01",
+   "hora": "12h",
+   "liberado": false,
+   "status_mesa": "pendente"
+  },
+  {
+   "peca": "D-S83.3",
+   "versao": "S10-D-S83.3-v1",
+   "marca": "SPORT DNA",
+   "formato": "story",
+   "dia": "ter 19/01",
+   "hora": "12h",
+   "liberado": false,
+   "status_mesa": "pendente"
+  },
+  {
+   "peca": "D-R41",
+   "versao": "S10-D-R41-v1",
+   "marca": "SPORT DNA",
+   "formato": "reel",
+   "dia": "ter 19/01",
+   "hora": "19h45",
+   "liberado": false,
+   "status_mesa": "pendente"
+  }
+ ]
+}
